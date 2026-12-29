@@ -1,4 +1,4 @@
-[![DOI](https://shields.io)](https://doi.org/10.5281/zenodo.25755274)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25755275.svg)](https://doi.org/10.5281/zenodo.25755275)
 
 # Structural-Functional Model of the Voynich Manuscript (MS 408)
 
@@ -17,6 +17,10 @@ Rather than claiming a sensational "phonetic decryption" (which our own cryptogr
 ## Key Findings
 
 1. **The "Uncorrected Scribal Error" Key (95.9% Corpus Decomposition):**
+  *  **Null-Model Control (`scripts/null_model_test.py`):** Running the same $d \le 2$ reduction toward the top 200 tokens on a character-shuffled baseline (preserving exact word lengths and glyph frequencies) collapses only **42.10%** of tokens versus **92.99%** in real MS 408 (**+50.89%** structural signal).
+
+   ![Null Model Comparison](null_model_chart.png)
+
    * Because MS 408 has almost no strikethroughs or erasures, all **8,058 unique EVA forms** were traditionally treated as separate words.
    * Assuming the scribe wrote cleanly on expensive vellum without fixing minor slips ($d \le 2$), vowel fluctuations (`o/e`, `i/ii`), and missing spaces, **95.9% of all 38,350 tokens** collapse into **200 base operators (54.0%)**, scribal variations with strong page-level motor inertia (**38.8%**), and fused word pairs (**3.1%**).
    * The remaining **4.1%** (`1,511` unique terms) represent pure content anchors (plants, roots, vessels, and targets).
@@ -47,6 +51,12 @@ Rather than claiming a sensational "phonetic decryption" (which our own cryptogr
 * `voynich_pharma_catalog_decoded.txt` — Trilingual (Latin / North Italian / Early New High German) consonant-skeleton catalog of pharmaceutical labels (`f88r–f102v`).
 * `/scripts` — Python scripts for corpus denoising, graph matching, triangulation, and translation.
 
+### Reproducibility & Zero Dependencies
+All analysis scripts in `/scripts` use the **Python 3.8+ standard library only** (`re`, `collections`, `random`, `math`)—no external packages are required. Download `ZL_ivtff_2b.txt` from [voynich.nu](https://voynich.nu "voynich.nu transliteration"), place it in the repository root, and run:
+```bash
+python scripts/null_model_test.py
+```
+
 *Note: Raw transliteration data (`ZL_ivtff_2b.txt`) is not redistributed here; please obtain the latest version directly from René Zandbergen's [voynich.nu](https://voynich.nu).*
 
 ---
@@ -67,6 +77,7 @@ Rather than claiming a sensational "phonetic decryption" (which our own cryptogr
 ## Основные результаты
 
 1. **Ключ «неотредактированных описок писца» (декомпозиция 95.9% текста):**
+   * **Контрольный тест на нулевой модели (`scripts/null_model_test.py`):** прогон того же сжатия ($d \le 2$ к Топ-200 слов) на случайно перемешанном тексте с сохранением длин слов и частот символов сжимает лишь **42.10%** токенов против **92.99%** в реальном MS 408 (**+50.89%** чистого структурного сигнала).
    * Из-за отсутствия зачёркиваний на дорогом пергаменте все **8 058 уникальных словоформ EVA** традиционно считались отдельными словами.
    * Учёт неисправленных описок ($d \le 2$), колебаний гласных (`o/e`, `i/ii`) и слитных пар слов сжимает **95.9% всех 38 350 токенов** до ядра из **200 базовых операторов (54.0%)**, скрибальных вариаций с эффектом моторной инерции (**38.8%**) и слитных биграмм (**3.1%**).
    * Оставшиеся **4.1%** (`1 511` уникальных слов) образуют чистые предметные якоря.
