@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org)](https://doi.org)
+
 # Structural-Functional Model of the Voynich Manuscript (MS 408)
 
 > **[Русская версия описания ниже / Russian version below](#структурно-функциональная-модель-манускрипта-войнича-ms-408)**
