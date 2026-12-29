@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org)](https://doi.org)
+[![DOI](https://shields.io)](https://doi.org/10.5281/zenodo.25755274)
 
 # Structural-Functional Model of the Voynich Manuscript (MS 408)
 
