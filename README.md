@@ -96,3 +96,5 @@ Rather than claiming a sensational "phonetic decryption" (which our own cryptogr
 * `/scripts` — Python-скрипты для очистки корпуса, графового анализа, триангуляции и перевода.
 
 *Примечание: исходный файл транскрипции (`ZL_ivtff_2b.txt`) в репозитории не размещается; актуальную версию можно скачать на сайте Рене Цандбергена [voynich.nu](https://voynich.nu).*
+
+Author: Andrey Balashov (@xetland1), 2026
