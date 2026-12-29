@@ -1,0 +1,596 @@
+=== МОСТЫ ТРАВНИК (f17r-f57r) <-> РЕЦЕПТЫ (f103r-f116r): 142 ===
+
+МОСТ #001: [ychekchy] <---> [ycheechy] [d=1 (ychekchy <-> ycheechy)]
+  Травник f17r.5 (Л:5 Ц:4 К:5 | Сух:1 Гор:4 Нар:5): [ychekchy] cthy chor shor ~chor [cphaldy] dair cthey ~qoky
+  Рецепт  f104v.17: [ycheechy] cheey cheos s ~otchedy [cholkchy] ~qotchy qotol sheedy or ain cheol
+
+МОСТ #002: [ychekchy] <---> [ycheochy] [d=1 (ychekchy <-> ycheochy)]
+  Травник f17r.5 (Л:5 Ц:4 К:5 | Сух:1 Гор:4 Нар:5): [ychekchy] cthy chor shor ~chor [cphaldy] dair cthey ~qoky
+  Рецепт  f105r.32: [ycheochy] ~okeol daiin ~~qokain ~okchey dar ~qokchdy dair otar ar ~~dam
+
+МОСТ #003: [chypcham] <---> [chepcham] [d=1 (chypcham <-> chepcham)]
+  Травник f17r.9 (Л:5 Ц:4 К:5 | Сух:1 Гор:4 Нар:5): ~shy ~chckhy o ~dar [chypcham]
+  Рецепт  f111r.48: [poeokeey] lkeedy ~~dain ~sheckhy qokeedy chckhy ~~chy cheal [chepcham] ~dain
+
+МОСТ #004: [oteeeon] <---> [oteeeos] [d=1 (oteeeon <-> oteeeos)]
+  Травник f17r.13 (Л:5 Ц:4 К:5 | Сух:1 Гор:4 Нар:5): [oteeeon] ~oiin
+  Рецепт  f105r.16: ~oteody [oteeeos] aiin ~dal ~oiin okeedy ~okal
+
+МОСТ #005: [chockhol] <---> [chocphol] [d=1 (chockhol <-> chocphol)]
+  Травник f17v.3 (Л:18 Ц:8 К:3 | Сух:4 Гор:0 Нар:6): ~~olkain odaiin okal ~odaiin [chockhol] ~otol
+  Рецепт  f106r.9: ~chor chol qokain [chocphol] lchedy ~~cheo qokar
+
+МОСТ #006: [chockhol] <---> [shockhol] [d=1 (chockhol <-> shockhol)]
+  Травник f17v.3 (Л:18 Ц:8 К:3 | Сух:4 Гор:0 Нар:6): ~~olkain odaiin okal ~odaiin [chockhol] ~otol
+  Рецепт  f113v.7: [fcheshd] ~oteody ~lkeedy oteedy [lchealaim] [shockhol] opchedy qotaiin otar ar al ~otal
+
+МОСТ #007: [cholchom] <---> [cholcham] [d=1 (cholchom <-> cholcham)]
+  Травник f17v.19 (Л:18 Ц:8 К:3 | Сух:4 Гор:0 Нар:6): dain chey ~qokaiin cthor [cholchom]
+  Рецепт  f104r.31: ~qokeey aiin okeey ~~okchey ~~cheey oteey ~~lchedy qokaiin chedar [cholcham]
+
+МОСТ #008: [sotchaiin] <---> [sotchdaiin] [d=1 (sotchaiin <-> sotchdaiin)]
+  Травник f18r.11 (Л:7 Ц:8 К:7 | Сух:7 Гор:4 Нар:2): [sotchaiin] ~~chckhy ~~chckhy chor ~s
+  Рецепт  f106r.46: [sotchdaiin] ~chodaiin otedy qokeedy qokaiin ykar qokain cheedy lol
+
+МОСТ #009: [chpcheos] <---> [chpcheor] [d=1 (chpcheos <-> chpcheor)]
+  Травник f19v.1 (Л:6 Ц:6 К:3 | Сух:5 Гор:2 Нар:12): ~~chaiin cthor [chpcheos] opchey ~y kchy
+  Рецепт  f104v.19: ~cheor chol [chpcheor] [cholkshedy] qotol sheedy qokchy ~~qotchy sho ~chor ~ol aiin ~cheal
+
+МОСТ #010: [chpcheos] <---> [chpcheod] [d=1 (chpcheos <-> chpcheod)]
+  Травник f19v.1 (Л:6 Ц:6 К:3 | Сух:5 Гор:2 Нар:12): ~~chaiin cthor [chpcheos] opchey ~y kchy
+  Рецепт  f115v.24: ~cheo ~cheody [qoteeotchy] ~sain ~~opchedy [chpcheod] ~chl cho ~chdy [qopcham]
+
+МОСТ #011: [tcheodal] <---> [pcheodal] [d=1 (tcheodal <-> pcheodal)]
+  Травник f20r.3 (Л:7 Ц:5 К:2 | Сух:1 Гор:0 Нар:6): qoteey cho chodaiin sho ~qokchy chey [tcheodal] ~~dar
+  Травник f57r.6 (Л:1 Ц:0 К:0 | Сух:0 Гор:1 Нар:1): [tcheodal] okam chckhey ~qokchdy [doctho] opchey dy ~~daiin [oforam]
+  Рецепт  f114v.26: [pcheodal] [chopcheod] ~qoty s ~raiin ~qoty l cheo ~~chal ~qokeedy ~chcthy
+
+МОСТ #012: [fchodees] <---> [dchodees] [d=1 (fchodees <-> dchodees)]
+  Травник f20r.9 (Л:7 Ц:5 К:2 | Сух:1 Гор:0 Нар:6): [fchodees] shody ~qotchy ~qokchy ~~qokchy [chokoldy]
+  Рецепт  f104r.7: [dchodees] ~sheol odaiin otchedy ~qokain shedy chedy ~qokain okar ar ~okain
+
+МОСТ #013: [tolshy] <---> [teolshy] [d=1 (tolshy <-> teolshy)]
+  Травник f20v.3 (Л:6 Ц:3 К:1 | Сух:4 Гор:4 Нар:9): ~qokchy sho ~chol shol chcthy qoty chy [tolshy] qotchy
+  Рецепт  f103r.10: daiin ol ~dain okeol chol okam ~chedy shedy otaiin shedy [teolshy] oteedy sor ain
+
+МОСТ #014: [tolshy] <---> [tolshey] [d=1 (tolshy <-> tolshey)]
+  Травник f20v.3 (Л:6 Ц:3 К:1 | Сух:4 Гор:4 Нар:9): ~qokchy sho ~chol shol chcthy qoty chy [tolshy] qotchy
+  Рецепт  f108v.34: [tolshey] ~chey qokeey qotedy [choteechy] qokey ~~olkeedy ~okedy lchedy qokeey
+
+МОСТ #015: [tolshy] <---> [polshy] [d=1 (tolshy <-> polshy)]
+  Травник f20v.3 (Л:6 Ц:3 К:1 | Сух:4 Гор:4 Нар:9): ~qokchy sho ~chol shol chcthy qoty chy [tolshy] qotchy
+  Рецепт  f111v.45: ~~olaiin okain ~sheol ~~chedaiin opchey [polshy] ~okchey opchedy [qopchair] ~~al
+
+МОСТ #016: [chofchy] <---> [chopchy] [d=1 (chofchy <-> chopchy)]
+  Травник f21v.1 (Л:6 Ц:1 К:0 | Сух:3 Гор:0 Нар:1): [toldshy] [chofchy] [qofshey] ~~shckhy odaiin shey ~~chol
+  Рецепт  f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт  f106v.26: tar air [kshdain] okal chdy lchedy ~shar [chopchy] ~otchey ~~ar ~opchedy
+
+МОСТ #017: [choldchy] <---> [cholkchy] [d=1 (choldchy <-> cholkchy)]
+  Травник f22r.5 (Л:7 Ц:7 К:3 | Сух:4 Гор:4 Нар:8): ol daiin qokchy dar daiin chor ~~dor oky y [choldchy]
+  Рецепт  f104v.17: [ycheechy] cheey cheos s ~otchedy [cholkchy] ~qotchy qotol sheedy or ain cheol
+
+МОСТ #018: [lolchor] <---> [polchor] [d=1 (lolchor <-> polchor)]
+  Травник f23r.2 (Л:3 Ц:3 К:3 | Сух:1 Гор:3 Нар:9): ~o ar chor daiin ~chy dain otchy [lolchor] daiin dam ~otchol dain ~s
+  Рецепт  f113r.13: [polchor] cheody qotedy [lkeches] l ~~cheol ~~cheol ~lchedy ~qotchy ~lchedy qopchedy ~o
+
+МОСТ #019: [daiidal] <---> [daiiral] [d=1 (daiidal <-> daiiral)]
+  Травник f23r.6 (Л:3 Ц:3 К:3 | Сух:1 Гор:3 Нар:9): ~shol y ~or qokaiin ~oky dar okol ~chey [daiidal] dam ~~cho ~~dal
+  Рецепт  f106r.43: [daiiral] sheol daiin otedy qokain okar cheor al taiin ~cheal ~~otar
+  Рецепт  f114r.43: ~cheedy ~qodaiin [daiiral] ~chedar chos ~okal tedy ~qotchy qotar cheo dain
+
+МОСТ #020: [dalory] <---> [daloky] [d=1 (dalory <-> daloky)]
+  Травник f23r.11 (Л:3 Ц:3 К:3 | Сух:1 Гор:3 Нар:9): [ykykao] [dalory]
+  Рецепт  f103r.2: dain ~shey chdy [daloky] opchedy ~~shol ~chey ar otchy sal lkeey sar ain ~ol chedy
+
+МОСТ #021: [oaldary] <---> [oaldar] [d=1 (oaldary <-> oaldar)]
+  Травник f23v.5 (Л:2 Ц:4 К:5 | Сух:0 Гор:1 Нар:12): dor chear shor dol [oaldary]
+  Рецепт  f105v.29: ~dol ~or [oaldar] ~aiin ~~qokeedy [karody] ~qokeedy sho qopchedy daiin [opairam]
+
+МОСТ #022: [oeeeos] <---> [oteeeos] [d=1 (oeeeos <-> oteeeos)]
+  Травник f24r.6 (Л:6 Ц:3 К:1 | Сух:4 Гор:2 Нар:3): [oeeeos] cthor otal ~~cthol qoky
+  Травник f31v.10 (Л:2 Ц:1 К:1 | Сух:0 Гор:0 Нар:6): dar ~chor al kar [oeeeos] cheos aiin o ~chey ~okeol ~or okeol ain
+  Рецепт  f105r.16: ~oteody [oteeeos] aiin ~dal ~oiin okeedy ~okal
+
+МОСТ #023: [cheokeey] <---> [cheokeey] [ТОЧНЫЙ]
+  Травник f27r.12 (Л:12 Ц:2 К:3 | Сух:1 Гор:0 Нар:4): dain [cheokeey] chey cthey otal
+  Рецепт  f104r.19: ~taiin ~char otar ~sho qotar ~olchedy [cheokeey] ~kar ~~otar otor ~~air ~~sho
+  Рецепт  f108r.37: tchedy qokey okeey lkeey chedy [cheokeey] qokeey ~chedy al ~lkain ~olkeedy ~dam
+  Рецепт  f111r.28: ~qokeol shedy ~qokeol [cheokeey] ~~sheor ~~sheey ~qoteey al dain chedy qotain ~~al
+
+МОСТ #024: [cheokeey] <---> [cheekeey] [d=1 (cheokeey <-> cheekeey)]
+  Травник f27r.12 (Л:12 Ц:2 К:3 | Сух:1 Гор:0 Нар:4): dain [cheokeey] chey cthey otal
+  Рецепт  f108v.44: y shey qol lchey shey ~qokar shey qokeey ~sheey oteey sheey qol [cheekeey] ~~chy
+
+МОСТ #025: [cheokeey] <---> [cheolkeey] [d=1 (cheokeey <-> cheolkeey)]
+  Травник f27r.12 (Л:12 Ц:2 К:3 | Сух:1 Гор:0 Нар:4): dain [cheokeey] chey cthey otal
+  Рецепт  f111v.9: ~shey ~~shedy ~okar l kedy [cheolkeey] ~okey okeey qokeey qokey qokain am
+
+МОСТ #026: [cheokeey] <---> [pcheokeey] [d=1 (cheokeey <-> pcheokeey)]
+  Травник f27r.12 (Л:12 Ц:2 К:3 | Сух:1 Гор:0 Нар:4): dain [cheokeey] chey cthey otal
+  Рецепт  f112v.7: [pcheokeey] ~~okeey qoteedy ~~okeey aiin ~oteol [opchdar] ~~otar
+
+МОСТ #027: [kchoror] <---> [pchoror] [d=1 (kchoror <-> pchoror)]
+  Травник f28r.5 (Л:2 Ц:3 К:1 | Сух:2 Гор:1 Нар:12): ~~sho ~~otchy [kchoror] chodaiin sho ~chody ~oky
+  Рецепт  f104v.27: [pchoror] shor sheol sheol sheol qokchedy ~chor sho r aiin [chpchs] aiin al
+
+МОСТ #028: [tshoiin] <---> [yshoiin] [d=1 (tshoiin <-> yshoiin)]
+  Травник f28v.4 (Л:5 Ц:6 К:1 | Сух:1 Гор:1 Нар:1): [tshoiin] cheor chor o ~chey qotol sheol shor daiin qoty
+  Рецепт  f104r.35: [yshoiin] ~~cheol chedaiin ~qokal chey chol cheol ~~okal
+
+МОСТ #029: [shorchey] <---> [shorchdy] [d=1 (shorchey <-> shorchdy)]
+  Травник f30r.1 (Л:1 Ц:5 К:2 | Сух:2 Гор:1 Нар:1): ~~okeey chey [shorchey] ~cheody shey ~chy ~cheor d o shey
+  Рецепт  f103v.9: ~chal ~shol [shorchdy] ~okeol okaiin shedy pchedy ~qokchedy qotar ol lkar
+
+МОСТ #030: [keeodol] <---> [keeodal] [d=1 (keeodol <-> keeodal)]
+  Травник f30r.2 (Л:1 Ц:5 К:2 | Сух:2 Гор:1 Нар:1): ~chody chey ~cheey ~sho ~~cheor cheor shey ~shey [keeodol] sy
+  Рецепт  f111r.33: ~~qokeey ~s ain ar ol keey ~lkain ~chedy ~chal [keeodal] ~~keey chody qokeedy ~ol
+
+МОСТ #031: [chokchaiin] <---> [chokchaiin] [ТОЧНЫЙ]
+  Травник f30r.10 (Л:1 Ц:5 К:2 | Сух:2 Гор:1 Нар:1): [chokchaiin] ~chor [chkchean] qotchy ~chcthy ~chody
+  Рецепт  f115r.33: y cheey qotaiin [chokeeey] chckhey qoky aiin cheey lkeedy oky [chokchaiin]
+
+МОСТ #032: [ychdain] <---> [yshdain] [d=1 (ychdain <-> yshdain)]
+  Травник f30r.12 (Л:1 Ц:5 К:2 | Сух:2 Гор:1 Нар:1): ~cheey ~chey ~chey daiin ~~chaiin dar chor [ychdain]
+  Рецепт  f103r.3: [yshdain] ~sheey ~cheody ~~qokal chedy chckhy or ~otol okaiin ~~al ~ol kar otar chal
+
+МОСТ #033: [ychdain] <---> [ycheain] [d=1 (ychdain <-> ycheain)]
+  Травник f30r.12 (Л:1 Ц:5 К:2 | Сух:2 Гор:1 Нар:1): ~cheey ~chey ~chey daiin ~~chaiin dar chor [ychdain]
+  Рецепт  f107r.25: [ycheain] chal ~al chedy qokaiin chody qokchdy qokal char [chdalal] ~ol
+  Рецепт  f108v.42: [ycheain] chey ~cheal ykeey ~~qokchedy qokeedy okeedy qokey qokeedy qoteedy
+
+МОСТ #034: [ychdain] <---> [lchdain] [d=1 (ychdain <-> lchdain)]
+  Травник f30r.12 (Л:1 Ц:5 К:2 | Сух:2 Гор:1 Нар:1): ~cheey ~chey ~chey daiin ~~chaiin dar chor [ychdain]
+  Рецепт  f108r.39: ~~or l ~tedy [lchdain] qokar otedy ~~otar ~oty sho qotedy oteedy okedy
+
+МОСТ #035: [chokcheey] <---> [cholcheey] [d=1 (chokcheey <-> cholcheey)]
+  Травник f30v.11 (Л:3 Ц:5 К:0 | Сух:3 Гор:0 Нар:3): sol [chokcheey] daiin ~~chedy
+  Рецепт  f108r.20: dain chey qokeedy [cholcheey] ~~lkar okedy
+
+МОСТ #036: [aiicthy] <---> [aiichy] [d=1 (aiicthy <-> aiichy)]
+  Травник f31r.16 (Л:4 Ц:0 К:4 | Сух:0 Гор:1 Нар:2): ~oteol [aiicthy]
+  Рецепт  f105v.31: [ychtaiir] [aiichy] dol aiin otaiin ~~aiin ~~qokchy otar daiin
+
+МОСТ #037: [chefchol] <---> [chfchol] [d=1 (chefchol <-> chfchol)]
+  Травник f31v.6 (Л:2 Ц:1 К:1 | Сух:0 Гор:0 Нар:6): ~~cheody ~qol ~chedar ~checkhy [chefchol] or ~cheey ~olaiin ~okal sheo otar
+  Рецепт  f113r.25: ~~chedar ~~shedy ~qopchedy [chfchol] ~~chaiin [chpchshdy] ~dair shedy ~qokchy ~~saiin
+
+МОСТ #038: [chetchey] <---> [cheotchey] [d=1 (chetchey <-> cheotchey)]
+  Травник f31v.9 (Л:2 Ц:1 К:1 | Сух:0 Гор:0 Нар:6): [ytecheol] ~~sheey ~okeol aiin ~~chedy ~chaiin [chetchey] ~cheey ~okar
+  Рецепт  f107r.7: ytaiin [cheotchey] okaiin chckhy okeedy ~otchedy
+
+МОСТ #039: [daiiody] <---> [dairody] [d=1 (daiiody <-> dairody)]
+  Травник f32r.1 (Л:3 Ц:5 К:2 | Сух:3 Гор:2 Нар:6): ~chaiin ~~sheody [daiiody] dain sho ~chy oty ~qoky
+  Рецепт  f105v.1: [polairy] ~dair ~~opchedy ykaiin ~opchedy ~~chedaiin [dairody] ~~opchedy ~~saiin
+
+МОСТ #040: [daiiody] <---> [daiiidy] [d=1 (daiiody <-> daiiidy)]
+  Травник f32r.1 (Л:3 Ц:5 К:2 | Сух:3 Гор:2 Нар:6): ~chaiin ~~sheody [daiiody] dain sho ~chy oty ~qoky
+  Рецепт  f105v.6: ~cheo ~~cheody ~cheey dar aiin al dar ar [daiiidy] otedy oteody ykaiin ~am
+
+МОСТ #041: [dshodar] <---> [dsheodar] [d=1 (dshodar <-> dsheodar)]
+  Травник f32r.2 (Л:3 Ц:5 К:2 | Сух:3 Гор:2 Нар:6): okor ~~chor sheor ckhy dal [dshodar] ~otchol
+  Рецепт  f115r.30: [dsheodar] sheo [qokecheos] cheos r char ~~qokar ~~qokchedy ~okedy qotal
+
+МОСТ #042: [dcheodain] <---> [ycheodain] [d=1 (dcheodain <-> ycheodain)]
+  Травник f32r.3 (Л:3 Ц:5 К:2 | Сух:3 Гор:2 Нар:6): ~~qokchy chor cthol chol dol [dcheodain] daiin
+  Рецепт  f107r.44: [ycheodain] okeey ~qokeedy qokaiin
+
+МОСТ #043: [dcheodain] <---> [pcheodain] [d=1 (dcheodain <-> pcheodain)]
+  Травник f32r.3 (Л:3 Ц:5 К:2 | Сух:3 Гор:2 Нар:6): ~~qokchy chor cthol chol dol [dcheodain] daiin
+  Рецепт  f115r.19: [pcheodain] ~qokchy ~qokchedy [darailchedy] ~olchedy chol ~chody ~qokchedy ~qokchedy ~dam
+
+МОСТ #044: [choddal] <---> [chodaal] [d=1 (choddal <-> chodaal)]
+  Травник f32r.4 (Л:3 Ц:5 К:2 | Сух:3 Гор:2 Нар:6): ~chor ~~shor ~~sho dain daiin [choddal]
+  Рецепт  f108v.23: ~~qokeey okeey ~qokeey [chodaal] daiin ~~checthy ~cheey otar aiin chckhy ~oteedy
+
+МОСТ #045: [chcthaiin] <---> [chckhaiin] [d=1 (chcthaiin <-> chckhaiin)]
+  Травник f35v.6 (Л:5 Ц:8 К:1 | Сух:4 Гор:1 Нар:2): shol ~cheey [chkcheeu] [chcthaiin]
+  Рецепт  f111r.54: ~dair [chckhaiin] dair qokal otain okal
+  Рецепт  f113v.31: ~daiin cheol [teeoar] ~shey lchedy okaiin [chckhaiin] otaiin otaiin [araral]
+
+МОСТ #046: [chcthaiin] <---> [chcthain] [d=1 (chcthaiin <-> chcthain)]
+  Травник f35v.6 (Л:5 Ц:8 К:1 | Сух:4 Гор:1 Нар:2): shol ~cheey [chkcheeu] [chcthaiin]
+  Рецепт  f114v.13: sheedy ~qoteey s ~aiiin [chcthain]
+
+МОСТ #047: [tcheain] <---> [ycheain] [d=1 (tcheain <-> ycheain)]
+  Травник f35v.14 (Л:5 Ц:8 К:1 | Сух:4 Гор:1 Нар:2): [tcheain] shy tar dain
+  Рецепт  f107r.25: [ycheain] chal ~al chedy qokaiin chody qokchdy qokal char [chdalal] ~ol
+  Рецепт  f108v.42: [ycheain] chey ~cheal ykeey ~~qokchedy qokeedy okeedy qokey qokeedy qoteedy
+
+МОСТ #048: [chokeeoy] <---> [chokeeey] [d=1 (chokeeoy <-> chokeeey)]
+  Травник f35v.18 (Л:5 Ц:8 К:1 | Сух:4 Гор:1 Нар:2): daiin ~~qokeey [chokeeoy] r
+  Рецепт  f115r.33: y cheey qotaiin [chokeeey] chckhey qoky aiin cheey lkeedy oky [chokchaiin]
+
+МОСТ #049: [qopchor] <---> [qopchar] [d=1 (qopchor <-> qopchar)]
+  Травник f36v.3 (Л:1 Ц:5 К:0 | Сух:3 Гор:2 Нар:13): [dchytchy] ~otor s otaiin [qopchor] otar ~~otaiin s
+  Рецепт  f104r.36: ~sheody qotar ~~chor ~qotal [qotsheod] ~qotchy kaiin okar [qopchar] ~otam
+
+МОСТ #050: [qotomody] <---> [qotokody] [d=1 (qotomody <-> qotokody)]
+  Травник f37r.6 (Л:3 Ц:7 К:1 | Сух:1 Гор:0 Нар:6): shor shol qokchy [qotomody] ~chol daiin
+  Рецепт  f106v.30: otaiin ~okchey ~qoky [oeesysarx] ~okeey oteedy ~sheody qokeedy [qotokody]
+
+МОСТ #051: [daiinody] <---> [paiinody] [d=1 (daiinody <-> paiinody)]
+  Травник f37v.18 (Л:5 Ц:7 К:2 | Сух:3 Гор:0 Нар:2): ~oteey daiin [daiinody]
+  Рецепт  f115r.40: [paiinody] ~~cheo ~chy qokchedy ~qokal sheedy qokar ~aiin ar [opchdain]
+
+МОСТ #052: [sheolkedy] <---> [sheolkeedy] [d=1 (sheolkedy <-> sheolkeedy)]
+  Травник f39r.13 (Л:5 Ц:1 К:6 | Сух:0 Гор:4 Нар:5): ~otor ~char shey qokaiin chor kar [sheolkedy] otedy tedy s aiin
+  Рецепт  f115v.21: ~shedy [sheolkeedy] ~~lkeedy ~cheey lor ~~keey aiin ~opchedy ~qopchedy ~oky
+
+МОСТ #053: [cholkal] <---> [cholkar] [d=1 (cholkal <-> cholkar)]
+  Травник f39r.16 (Л:5 Ц:1 К:6 | Сух:0 Гор:4 Нар:5): oteol [cholkal] qokal dar ~~dy
+  Рецепт  f104r.42: y lshedy [cholkar]
+
+МОСТ #054: [cholkal] <---> [cholkal] [ТОЧНЫЙ]
+  Травник f39r.16 (Л:5 Ц:1 К:6 | Сух:0 Гор:4 Нар:5): oteol [cholkal] qokal dar ~~dy
+  Рецепт  f105v.18: ~chor chedaiin okaiin [cholkal] ~qokaiin ~~otchy ~~qopchedy ~~otar ~~otar [karaim]
+
+МОСТ #055: [cholkal] <---> [pcholkal] [d=1 (cholkal <-> pcholkal)]
+  Травник f39r.16 (Л:5 Ц:1 К:6 | Сух:0 Гор:4 Нар:5): oteol [cholkal] qokal dar ~~dy
+  Рецепт  f107v.20: [palar] or air [kalkal] okaiin ~chal cheody qopchedy [pcholkal] [opalkam]
+
+МОСТ #056: [ralos] <---> [kalos] [d=1 (ralos <-> kalos)]
+  Травник f40r.2 (Л:0 Ц:0 К:5 | Сух:0 Гор:2 Нар:1): qokar okar okedy dar ~okchey kaiin ~~okal chedy okar ~ar [ralos]
+  Рецепт  f106v.43: chedy okeey qokeedy okeey sheey qokaiin al al [kalos] chedy ~daiin chcthy
+
+МОСТ #057: [ralos] <---> [ralom] [d=1 (ralos <-> ralom)]
+  Травник f40r.2 (Л:0 Ц:0 К:5 | Сух:0 Гор:2 Нар:1): qokar okar okedy dar ~okchey kaiin ~~okal chedy okar ~ar [ralos]
+  Рецепт  f115v.19: ~shedy qokeedy ~lor ~oiin ~choty ~keedy ~qotedy dain qokchedy [ralom]
+
+МОСТ #058: [ycheekeey] <---> [cheekeey] [d=1 (ycheekeey <-> cheekeey)]
+  Травник f40v.12 (Л:0 Ц:0 К:2 | Сух:0 Гор:4 Нар:2): [ycheekeey] daiin okaiin
+  Рецепт  f108v.44: y shey qol lchey shey ~qokar shey qokeey ~sheey oteey sheey qol [cheekeey] ~~chy
+
+МОСТ #059: [dchdaldy] <---> [kchdaldy] [d=1 (dchdaldy <-> kchdaldy)]
+  Травник f41r.10 (Л:1 Ц:0 К:1 | Сух:0 Гор:2 Нар:7): ~~shol shedy ~qokchdy [dchdaldy] ~okedy qokeedy qokedy ~qokey
+  Рецепт  f105v.25: [kchdaldy] ~~al ~~lchedy [ofoiir] opchey ~chedy ~qotar [oeeeodr] ~qokar y ~ol
+
+МОСТ #060: [dchdaldy] <---> [chdaldy] [d=1 (dchdaldy <-> chdaldy)]
+  Травник f41r.10 (Л:1 Ц:0 К:1 | Сух:0 Гор:2 Нар:7): ~~shol shedy ~qokchdy [dchdaldy] ~okedy qokeedy qokedy ~qokey
+  Рецепт  f106r.40: ~saiin ar aiin sheey lkaiin sheedy shedy qokal chey okaiin [chdaldy]
+
+МОСТ #061: [chepchefy] <---> [chepchedy] [d=1 (chepchefy <-> chepchedy)]
+  Травник f41v.2 (Л:2 Ц:0 К:1 | Сух:0 Гор:0 Нар:5): ~cheody [qofcheepy] ~~chdy [cfhekchdy] ~opchedy [chepchefy] [shdchdy] qotal dar
+  Рецепт  f111r.1: [kcholchdar] shar ~aiin [chepchedy] [chetalshy] ~sheey ~chear shey ~or am shey
+
+МОСТ #062: [chotaisr] <---> [chotair] [d=1 (chotaisr <-> chotair)]
+  Травник f42r.4 (Л:9 Ц:5 К:3 | Сух:3 Гор:3 Нар:11): shor ~chear [chotaisr] dar ~chaiin
+  Рецепт  f113v.11: ~~sheor ~oteey cheey olkeey otal [chotair] otar qotar okar ~oky [lkedal] ~dam
+
+МОСТ #063: [cthochy] <---> [cphochy] [d=1 (cthochy <-> cphochy)]
+  Травник f42r.18 (Л:9 Ц:5 К:3 | Сух:3 Гор:3 Нар:11): ~qoky [cthochy] otaiin shy ~~shey ~~chodaiin
+  Рецепт  f114r.24: ~chedaiin ~~dal chor [chpcheey] ~chckhey [cphochy] chos ~aiin ~chey ~~chol ~dair ~chy dair
+
+МОСТ #064: [kalchdy] <---> [okalchdy] [d=1 (kalchdy <-> okalchdy)]
+  Травник f43r.4 (Л:0 Ц:0 К:9 | Сух:0 Гор:2 Нар:24): ~dar ar ~otey tedy kar ~~ar ~shey [kalchdy] ~choky ~qotal chedy oty otam
+  Рецепт  f113v.28: ~~daiin oteey l kaiin [oox] [arash] ~keey ~chedy ~opchedy [okalchdy] qotol oky
+
+МОСТ #065: [kalchdy] <---> [dalchdy] [d=1 (kalchdy <-> dalchdy)]
+  Травник f43r.4 (Л:0 Ц:0 К:9 | Сух:0 Гор:2 Нар:24): ~dar ar ~otey tedy kar ~~ar ~shey [kalchdy] ~choky ~qotal chedy oty otam
+  Рецепт  f114r.20: ~dair chedaiin [dalchdy] ~~daiin olchedy chedaiin oteedy ~qotedy aiin otar otedy ~dy ~ol
+  Рецепт  f115v.3: ~sheol qokchedy ~qokchedy ~qotchy otaiin qotedy ~~lkain [dalchdy] [okchedam]
+
+МОСТ #066: [shochol] <---> [shockhol] [d=1 (shochol <-> shockhol)]
+  Травник f43r.13 (Л:0 Ц:0 К:9 | Сух:0 Гор:2 Нар:24): ~~shedy [qosheckhey] ~~okeedy ~qokeey qotedy daiin ~~shody [shochol] chckhy y ~~keedy
+  Рецепт  f113v.7: [fcheshd] ~oteody ~lkeedy oteedy [lchealaim] [shockhol] opchedy qotaiin otar ar al ~otal
+
+МОСТ #067: [pdsairy] <---> [posairy] [d=1 (pdsairy <-> posairy)]
+  Травник f43v.1 (Л:2 Ц:0 К:5 | Сух:4 Гор:3 Нар:14): [pdsairy] [dalteoshy] ~~dal ~sheey or [arodl] ~~cheo r ~raiin otedy [opolde]
+  Рецепт  f104v.37: [posairy] ~~chedar chedy [shoefcheey] ~kchy sar ~ol air shey ~qopchedy sol ain [arodam]
+
+МОСТ #068: [arodl] <---> [arodly] [d=1 (arodl <-> arodly)]
+  Травник f43v.1 (Л:2 Ц:0 К:5 | Сух:4 Гор:3 Нар:14): [pdsairy] [dalteoshy] ~~dal ~sheey or [arodl] ~~cheo r ~raiin otedy [opolde]
+  Рецепт  f104r.29: [ysheodaiin] shody ~oteedy ~chedar or air [cheoltar] [arodly]
+
+МОСТ #069: [arodl] <---> [arodl] [ТОЧНЫЙ]
+  Травник f43v.1 (Л:2 Ц:0 К:5 | Сух:4 Гор:3 Нар:14): [pdsairy] [dalteoshy] ~~dal ~sheey or [arodl] ~~cheo r ~raiin otedy [opolde]
+  Рецепт  f107r.42: ~~choky ~qokeey aiin oteey ~okchey [paichy] okeey ~dain ar [arodl] [kairam]
+
+МОСТ #070: [daldar] <---> [oaldar] [d=1 (daldar <-> oaldar)]
+  Травник f43v.10 (Л:2 Ц:0 К:5 | Сух:4 Гор:3 Нар:14): [tarchor] ar ~~dar chdy [daldar] ~chedy ~oteedy s ~opchey pchedy ~~or
+  Рецепт  f105v.29: ~dol ~or [oaldar] ~aiin ~~qokeedy [karody] ~qokeedy sho qopchedy daiin [opairam]
+
+МОСТ #071: [dykeedain] <---> [ykeedain] [d=1 (dykeedain <-> ykeedain)]
+  Травник f43v.14 (Л:2 Ц:0 К:5 | Сух:4 Гор:3 Нар:14): [dykeedain] chedy okeedy ~chedar ~okey cheky ~~chol chedy [oteorom]
+  Рецепт  f112v.14: sain air [ykeedain] qokeedy chedaiin ~~olkain
+
+МОСТ #072: [darody] <---> [dairody] [d=1 (darody <-> dairody)]
+  Травник f43v.15 (Л:2 Ц:0 К:5 | Сух:4 Гор:3 Нар:14): ~oteody ~qokeey ~~keedy chy [darody] qokeey kol ~dar ~~tar
+  Рецепт  f105v.1: [polairy] ~dair ~~opchedy ykaiin ~opchedy ~~chedaiin [dairody] ~~opchedy ~~saiin
+
+МОСТ #073: [darody] <---> [karody] [d=1 (darody <-> karody)]
+  Травник f43v.15 (Л:2 Ц:0 К:5 | Сух:4 Гор:3 Нар:14): ~oteody ~qokeey ~~keedy chy [darody] qokeey kol ~dar ~~tar
+  Рецепт  f105v.29: ~dol ~or [oaldar] ~aiin ~~qokeedy [karody] ~qokeedy sho qopchedy daiin [opairam]
+
+МОСТ #074: [oaiiriin] <---> [yaiiriin] [d=1 (oaiiriin <-> yaiiriin)]
+  Травник f45v.8 (Л:5 Ц:6 К:1 | Сух:2 Гор:3 Нар:8): ~~sheor ~dal sho dy ~~chol otor [oaiiriin]
+  Рецепт  f105r.12: [yaiiriin] ~yteey dy ~qokeody ~qokeedy ~chedy ~qotchy ~otchedy chey ~~cheor ~okedy ~y
+
+МОСТ #075: [qotsheod] <---> [qotsheod] [ТОЧНЫЙ]
+  Травник f46r.5 (Л:4 Ц:1 К:2 | Сух:2 Гор:5 Нар:7): okeedy ~~sheey ~okey shedy chdy ~shey [qotsheod] ~otedy ~otey ~cheor
+  Рецепт  f104r.36: ~sheody qotar ~~chor ~qotal [qotsheod] ~qotchy kaiin okar [qopchar] ~otam
+
+МОСТ #076: [pchdair] <---> [pchdair] [ТОЧНЫЙ]
+  Травник f46r.11 (Л:4 Ц:1 К:2 | Сух:2 Гор:5 Нар:7): [pchdair] ~sho ~shey daiin shdy ~otedy ~qokchdy ~dy ~chear [opdarshdy] s
+  Рецепт  f104r.5: ~~chal qotaiin ~~shedy ol chl ol ~chedy al ~lol [pchdair] ~opchedy ~qol
+  Рецепт  f114v.29: [pchdair] sho ~qopchedy ~~otchedy chedy ~~qopchedy r ~~cheody ~opchedy [qopairam]
+  Рецепт  f115v.31: [pchdair] opchedy ~qokor [iirchal] sheey qotain ~chedy ~odaiin ~opchedy ~~qokchy
+
+МОСТ #077: [okalshdy] <---> [okalchdy] [d=1 (okalshdy <-> okalchdy)]
+  Травник f46v.3 (Л:2 Ц:0 К:0 | Сух:2 Гор:3 Нар:13): ~otchey ~keedy ~~chckhy ~~chol [okalshdy] shdy qokar oty qoty shedy chedy dam
+  Рецепт  f113v.28: ~~daiin oteey l kaiin [oox] [arash] ~keey ~chedy ~opchedy [okalchdy] qotol oky
+
+МОСТ #078: [tolshey] <---> [tolkshey] [d=1 (tolshey <-> tolkshey)]
+  Травник f46v.11 (Л:2 Ц:0 К:0 | Сух:2 Гор:3 Нар:13): [tolshey] otedy [chocpheod] oty dam
+  Рецепт  f104v.15: [tolkshey] ~chcthy ~~qokchy qokchy ~~qotchy ~~qotchy [dlchd] chedy ~chdy ~qotchy ~dam
+
+МОСТ #079: [tolshey] <---> [tolshey] [ТОЧНЫЙ]
+  Травник f46v.11 (Л:2 Ц:0 К:0 | Сух:2 Гор:3 Нар:13): [tolshey] otedy [chocpheod] oty dam
+  Рецепт  f108v.34: [tolshey] ~chey qokeey qotedy [choteechy] qokey ~~olkeedy ~okedy lchedy qokeey
+
+МОСТ #080: [chokchol] <---> [chkchol] [d=1 (chokchol <-> chkchol)]
+  Травник f47r.2 (Л:14 Ц:2 К:1 | Сух:1 Гор:2 Нар:2): [chokchol] chol ~chody dair ~~chedy aiin
+  Травник f49r.19 (Л:8 Ц:11 К:3 | Сух:4 Гор:3 Нар:6): ~cheo r cheey [keolchey] [chokchol] ~~choky
+  Травник f56r.3 (Л:13 Ц:7 К:0 | Сух:2 Гор:1 Нар:5): ~lchey [chokchol] chey keey qokeey ~~qokeey ~choky
+  Травник f56v.6 (Л:15 Ц:6 К:0 | Сух:0 Гор:2 Нар:5): [chokchol] chor ~chos
+  Рецепт  f115v.11: ~~chor [shorail] chodaiin ~chol [chkchol] ~~qotchy ~qotchy ~opchedy ~qotar
+
+МОСТ #081: [chopchy] <---> [chopchdy] [d=1 (chopchy <-> chopchdy)]
+  Травник f47v.1 (Л:5 Ц:2 К:2 | Сух:2 Гор:2 Нар:4): ~~sheol cheor [cholsho] [chopchy] sal ~sar
+  Рецепт  f105v.20: [porair] [chopchdy] ~chedaiin ~otar ~otchol aiin ~lol cheo ~opchedy [kairodl] ~~lkain
+
+МОСТ #082: [chopchy] <---> [chopchy] [ТОЧНЫЙ]
+  Травник f47v.1 (Л:5 Ц:2 К:2 | Сух:2 Гор:2 Нар:4): ~~sheol cheor [cholsho] [chopchy] sal ~sar
+  Рецепт  f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт  f106v.26: tar air [kshdain] okal chdy lchedy ~shar [chopchy] ~otchey ~~ar ~opchedy
+
+МОСТ #083: [chotcho] <---> [chotchs] [d=1 (chotcho <-> chotchs)]
+  Травник f47v.10 (Л:5 Ц:2 К:2 | Сух:2 Гор:2 Нар:4): [chotcho] ~lchey ~ol ~cho ~chy dy chol chody dar
+  Рецепт  f104v.12: [polchechy] ~otedy [chotchs] ~~cheey [oteeeechy] oteedy qoty ~chedy l cheol ~ar ~otedy ~chedar
+
+МОСТ #084: [pshdaiin] <---> [lshdaiin] [d=1 (pshdaiin <-> lshdaiin)]
+  Травник f48r.1 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): [pshdaiin] ~~chdy opchey y dal ~~chodaiin [sheokeol] ~ykeedy olaiin ~~oldy
+  Рецепт  f113r.34: [palshsar] [lshdaiin] [otshsaiin] ~~shckhy ~~qopchedy ~~shar ~qokchdy qoteedy ~chedy ~dy
+
+МОСТ #085: [sheokeol] <---> [cheokeol] [d=1 (sheokeol <-> cheokeol)]
+  Травник f48r.1 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): [pshdaiin] ~~chdy opchey y dal ~~chodaiin [sheokeol] ~ykeedy olaiin ~~oldy
+  Рецепт  f113r.40: ~~tar cheey [cheokeol] ~~cheey ~cthey aiin ~cheey [ctharad] ~shey qo ~chey ~~tar
+
+МОСТ #086: [oteodaiin] <---> [qoteodaiin] [d=1 (oteodaiin <-> qoteodaiin)]
+  Травник f48r.3 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): sheody ~shey ~~oteey [oteodaiin] ody ~~qokey l kedy dol ~dal qotar ~opchedy ~dy
+  Рецепт  f104v.43: chey ~keedy ~~qokeey lkeey o ~keedy qokeey okchey [qoteodaiin] okain ~~or
+
+МОСТ #087: [oteodaiin] <---> [oteodaiin] [ТОЧНЫЙ]
+  Травник f48r.3 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): sheody ~shey ~~oteey [oteodaiin] ody ~~qokey l kedy dol ~dal qotar ~opchedy ~dy
+  Рецепт  f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт  f111r.26: ~saiin ~sheckhy [oteodaiin] chedy ~~otedy air ykeey ~~chedaiin l chedy qokeedy [qoteedaiin]
+
+МОСТ #088: [oteodaiin] <---> [oteedaiin] [d=1 (oteodaiin <-> oteedaiin)]
+  Травник f48r.3 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): sheody ~shey ~~oteey [oteodaiin] ody ~~qokey l kedy dol ~dal qotar ~opchedy ~dy
+  Рецепт  f111r.11: ~shey lkeedy lkeedy cheedy [oteedaiin] sheedy ar ~ar ~~qokaiin chey daiin ~~dar
+  Рецепт  f111v.6: ~okeey [okchoar] oteedy cheal qokeey lkeey chol l kaiin [oteedaiin] ~ar ~~olkeedy
+
+МОСТ #089: [oteodaiin] <---> [oteodain] [d=1 (oteodaiin <-> oteodain)]
+  Травник f48r.3 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): sheody ~shey ~~oteey [oteodaiin] ody ~~qokey l kedy dol ~dal qotar ~opchedy ~dy
+  Рецепт  f111r.24: sain chckhey cheos ~chal ~~lchey okeey ~~lchedy [oteodain] char ~oky ~~chor
+
+МОСТ #090: [cholkar] <---> [sholkar] [d=1 (cholkar <-> sholkar)]
+  Травник f48r.5 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): yteey ~tol okeody ~checkhy ~~sheey ~qokaiin ~cthey [cholkar] aiin ~char ~ol
+  Рецепт  f103r.16: ~shol [sholkar] ~~daiin [cheeeeeey] ~ar okeey [shcfhedy] ~~cheol oteedy ~chey ~shey
+
+МОСТ #091: [cholkar] <---> [chalkar] [d=1 (cholkar <-> chalkar)]
+  Травник f48r.5 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): yteey ~tol okeody ~checkhy ~~sheey ~qokaiin ~cthey [cholkar] aiin ~char ~ol
+  Рецепт  f103v.19: daiin chey lkeey [chalkar] ~cheey l [chealainor]
+
+МОСТ #092: [cholkar] <---> [cholkar] [ТОЧНЫЙ]
+  Травник f48r.5 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): yteey ~tol okeody ~checkhy ~~sheey ~qokaiin ~cthey [cholkar] aiin ~char ~ol
+  Рецепт  f104r.42: y lshedy [cholkar]
+
+МОСТ #093: [cholkar] <---> [cholkal] [d=1 (cholkar <-> cholkal)]
+  Травник f48r.5 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): yteey ~tol okeody ~checkhy ~~sheey ~qokaiin ~cthey [cholkar] aiin ~char ~ol
+  Рецепт  f105v.18: ~chor chedaiin okaiin [cholkal] ~qokaiin ~~otchy ~~qopchedy ~~otar ~~otar [karaim]
+
+МОСТ #094: [cholkar] <---> [choltar] [d=1 (cholkar <-> choltar)]
+  Травник f48r.5 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): yteey ~tol okeody ~checkhy ~~sheey ~qokaiin ~cthey [cholkar] aiin ~char ~ol
+  Рецепт  f113v.8: ~cheody ~~qokeey [choltar] ~okam ~~choky ~dal sheckhy qokchedy otor otar ~qoky
+
+МОСТ #095: [otchdain] <---> [otlchdain] [d=1 (otchdain <-> otlchdain)]
+  Травник f48r.8 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): [otchdain] shol oteol ~oteody ykeey dam ~ar
+  Рецепт  f107r.38: [poaral] ~otar ~otchey qoteedy qotaiin opchedy ~qokchy [otlchdain] ~al
+
+МОСТ #096: [otchdain] <---> [otchedain] [d=1 (otchdain <-> otchedain)]
+  Травник f48r.8 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): [otchdain] shol oteol ~oteody ykeey dam ~ar
+  Рецепт  f114r.32: ~~chodaiin chaiin qokaiin otaiin ~~olkain [otchedain] ~qotchy chdy dair qotar
+
+МОСТ #097: [otchdain] <---> [opchdain] [d=1 (otchdain <-> opchdain)]
+  Травник f48r.8 (Л:0 Ц:0 К:0 | Сух:1 Гор:0 Нар:11): [otchdain] shol oteol ~oteody ykeey dam ~ar
+  Рецепт  f115r.40: [paiinody] ~~cheo ~chy qokchedy ~qokal sheedy qokar ~aiin ar [opchdain]
+
+МОСТ #098: [choolkeey] <---> [cheolkeey] [d=1 (choolkeey <-> cheolkeey)]
+  Травник f48v.2 (Л:1 Ц:1 К:1 | Сух:0 Гор:1 Нар:25): chey tedy ~otchedy ykeedy otar ~otedy ~chdy okain ~chedy [choolkeey]
+  Рецепт  f111v.9: ~shey ~~shedy ~okar l kedy [cheolkeey] ~okey okeey qokeey qokey qokain am
+
+МОСТ #099: [fcheodal] <---> [pcheodal] [d=1 (fcheodal <-> pcheodal)]
+  Травник f48v.7 (Л:1 Ц:1 К:1 | Сух:0 Гор:1 Нар:25): ~chedar chey ~opchedy otedy ~shey ~keedy al shedy otedy [fcheodal] ~~cheey
+  Рецепт  f114v.26: [pcheodal] [chopcheod] ~qoty s ~raiin ~qoty l cheo ~~chal ~qokeedy ~chcthy
+
+МОСТ #100: [qopchar] <---> [qopchar] [ТОЧНЫЙ]
+  Травник f49r.2 (Л:8 Ц:11 К:3 | Сух:4 Гор:3 Нар:6): ~qotar sho ~~chcthy ~~chckhy [qopchar] qo dor daiin
+  Рецепт  f104r.36: ~sheody qotar ~~chor ~qotal [qotsheod] ~qotchy kaiin okar [qopchar] ~otam
+
+МОСТ #101: [qopchar] <---> [qopchair] [d=1 (qopchar <-> qopchair)]
+  Травник f49r.2 (Л:8 Ц:11 К:3 | Сух:4 Гор:3 Нар:6): ~qotar sho ~~chcthy ~~chckhy [qopchar] qo dor daiin
+  Рецепт  f111v.45: ~~olaiin okain ~sheol ~~chedaiin opchey [polshy] ~okchey opchedy [qopchair] ~~al
+
+МОСТ #102: [qopchar] <---> [qopcham] [d=1 (qopchar <-> qopcham)]
+  Травник f49r.2 (Л:8 Ц:11 К:3 | Сух:4 Гор:3 Нар:6): ~qotar sho ~~chcthy ~~chckhy [qopchar] qo dor daiin
+  Рецепт  f115v.24: ~cheo ~cheody [qoteeotchy] ~sain ~~opchedy [chpcheod] ~chl cho ~chdy [qopcham]
+
+МОСТ #103: [fchochor] <---> [fchocthor] [d=1 (fchochor <-> fchocthor)]
+  Травник f49v.28 (Л:12 Ц:8 К:2 | Сух:6 Гор:3 Нар:2): [fchochor] shol ~chol [opcheodal] ~~chey ~~chcthy
+  Рецепт  f113v.18: [pychdar] ~chckhey ~otchedy [tcheepchey] ~oky ~~lchey ~qokedy ~~lkeedy [fchocthor] ~otam
+
+МОСТ #104: [opcheodal] <---> [pcheodal] [d=1 (opcheodal <-> pcheodal)]
+  Травник f49v.28 (Л:12 Ц:8 К:2 | Сух:6 Гор:3 Нар:2): [fchochor] shol ~chol [opcheodal] ~~chey ~~chcthy
+  Рецепт  f114v.26: [pcheodal] [chopcheod] ~qoty s ~raiin ~qoty l cheo ~~chal ~qokeedy ~chcthy
+
+МОСТ #105: [otchodar] <---> [otchodar] [ТОЧНЫЙ]
+  Травник f49v.32 (Л:12 Ц:8 К:2 | Сух:6 Гор:3 Нар:2): [tchotchey] [chokeeodol] ~cheey [otchodar] ~cho ~~chol
+  Рецепт  f106r.24: ~~dshedy qokchedy [lkechor] [otchodar] cho ~oky chedar otaiin [chkchedaram]
+
+МОСТ #106: [chotchody] <---> [chotchdy] [d=1 (chotchody <-> chotchdy)]
+  Травник f49v.36 (Л:12 Ц:8 К:2 | Сух:6 Гор:3 Нар:2): ~qotchy cheol chol s cho ~chcthy ~cheol [chotchody]
+  Рецепт  f115r.26: [ksheoary] otchey ~qoteey s ar aiiin [chotchdy] ~~qokain sheol pchedy dal ~~dal
+  Рецепт  f115r.42: ~~cheol raiin ~char qokol ~chdy ~~qokchy qokain qokain ~chey [chotchdy]
+
+МОСТ #107: [cheokchet] <---> [cheokcheo] [d=1 (cheokchet <-> cheokcheo)]
+  Травник f49v.38 (Л:12 Ц:8 К:2 | Сух:6 Гор:3 Нар:2): ~~cheo sho cheor [cheokchet] chor daiin dy daiin ~~qokedy
+  Рецепт  f104v.29: ~kchy ~chodaiin qokeey [cheokcheo] lol kaiin ~qotchy ~cheo l chedy l ~cheey ~~char
+
+МОСТ #108: [chefchdy] <---> [chefchedy] [d=1 (chefchdy <-> chefchedy)]
+  Травник f50r.1 (Л:0 Ц:0 К:1 | Сух:0 Гор:3 Нар:3): ~sheor ~olkain ~olchedy [qopeeechedar] opchey dair o ~daiin [chefchdy]
+  Рецепт  f105r.23: ~chees opchey [aeeodcheey] [chefchedy]
+
+МОСТ #109: [sheekar] <---> [sheekar] [ТОЧНЫЙ]
+  Травник f50r.8 (Л:0 Ц:0 К:1 | Сух:0 Гор:3 Нар:3): ~y ykaiin [sheekar] ~otchy dar kar ~~chedaiin [taipar] ~~olkain
+  Рецепт  f111v.43: ~cheo daiin ~sheey ~~cheal [sheekar] okaiin otain chear ~al ~daiin [chotagm]
+
+МОСТ #110: [sheekar] <---> [sheekasr] [d=1 (sheekar <-> sheekasr)]
+  Травник f50r.8 (Л:0 Ц:0 К:1 | Сух:0 Гор:3 Нар:3): ~y ykaiin [sheekar] ~otchy dar kar ~~chedaiin [taipar] ~~olkain
+  Рецепт  f114r.35: ~cheos air ~ol sheo ~qokchy [sheekasr] ~ar ~~otchedy ~~okedy o ~~char otal kar
+
+МОСТ #111: [shotchdy] <---> [shorchdy] [d=1 (shotchdy <-> shorchdy)]
+  Травник f50v.1 (Л:1 Ц:1 К:2 | Сух:0 Гор:3 Нар:5): ~chy ~dy ~dar [shotchdy] qokchdy opchedy qokol shor ~otar [fardam]
+  Рецепт  f103v.9: ~chal ~shol [shorchdy] ~okeol okaiin shedy pchedy ~qokchedy qotar ol lkar
+
+МОСТ #112: [shotchdy] <---> [chotchdy] [d=1 (shotchdy <-> chotchdy)]
+  Травник f50v.1 (Л:1 Ц:1 К:2 | Сух:0 Гор:3 Нар:5): ~chy ~dy ~dar [shotchdy] qokchdy opchedy qokol shor ~otar [fardam]
+  Рецепт  f115r.26: [ksheoary] otchey ~qoteey s ar aiiin [chotchdy] ~~qokain sheol pchedy dal ~~dal
+  Рецепт  f115r.42: ~~cheol raiin ~char qokol ~chdy ~~qokchy qokain qokain ~chey [chotchdy]
+
+МОСТ #113: [oteiodaiin] <---> [oteodaiin] [d=1 (oteiodaiin <-> oteodaiin)]
+  Травник f51r.11 (Л:3 Ц:0 К:1 | Сух:0 Гор:3 Нар:5): ~chodaiin ~cheody qokol [oteiodaiin] kol ~otam
+  Рецепт  f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт  f111r.26: ~saiin ~sheckhy [oteodaiin] chedy ~~otedy air ykeey ~~chedaiin l chedy qokeedy [qoteedaiin]
+
+МОСТ #114: [pchodal] <---> [pcheodal] [d=1 (pchodal <-> pcheodal)]
+  Травник f51r.12 (Л:3 Ц:0 К:1 | Сух:0 Гор:3 Нар:5): ~~ykeey ~cheey kol ~cheal ~okeol ~~qokeey [pchodal]
+  Рецепт  f114v.26: [pcheodal] [chopcheod] ~qoty s ~raiin ~qoty l cheo ~~chal ~qokeedy ~chcthy
+
+МОСТ #115: [shopchy] <---> [shdpchy] [d=1 (shopchy <-> shdpchy)]
+  Травник f52r.4 (Л:0 Ц:3 К:3 | Сух:0 Гор:4 Нар:11): l [shopchy] qoky qotchy oty dar oty dam [ychcthod]
+  Рецепт  f103v.33: ~shey lkeey qokain okey okaiin cheody otey [shdpchy] opchey oly
+
+МОСТ #116: [shopchy] <---> [sheopchy] [d=1 (shopchy <-> sheopchy)]
+  Травник f52r.4 (Л:0 Ц:3 К:3 | Сух:0 Гор:4 Нар:11): l [shopchy] qoky qotchy oty dar oty dam [ychcthod]
+  Рецепт  f106r.18: ~~shedy ~sheol qokeedy otol okeedy ~~lkeedy [sheopchy] ~qokchy ~~qotchy qoty chdy
+
+МОСТ #117: [shopchy] <---> [chopchy] [d=1 (shopchy <-> chopchy)]
+  Травник f52r.4 (Л:0 Ц:3 К:3 | Сух:0 Гор:4 Нар:11): l [shopchy] qoky qotchy oty dar oty dam [ychcthod]
+  Рецепт  f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт  f106v.26: tar air [kshdain] okal chdy lchedy ~shar [chopchy] ~otchey ~~ar ~opchedy
+
+МОСТ #118: [cheeokam] <---> [cheokam] [d=1 (cheeokam <-> cheokam)]
+  Травник f52r.6 (Л:0 Ц:3 К:3 | Сух:0 Гор:4 Нар:11): daiin ~chedaiin ~qokal dy [cheeokam] ~~otchedy ~otchol ~dy
+  Рецепт  f106r.47: ~~cheor okain qokain char oky [cheokam]
+
+МОСТ #119: [chcphol] <---> [chocphol] [d=1 (chcphol <-> chocphol)]
+  Травник f52v.1 (Л:9 Ц:5 К:1 | Сух:5 Гор:0 Нар:5): ~chor [chcphol] ~~chaiin ~~cheor ~otor kol [chocphaor]
+  Рецепт  f106r.9: ~chor chol qokain [chocphol] lchedy ~~cheo qokar
+
+МОСТ #120: [chochar] <---> [chockhar] [d=1 (chochar <-> chockhar)]
+  Травник f52v.3 (Л:9 Ц:5 К:1 | Сух:5 Гор:0 Нар:5): ~or chor [chochar] ~lor ~~cheor ~otol sheol otam
+  Рецепт  f104r.18: [dcheeokeody] qokain ~qokar or [chockhar] [otalkshedy]
+
+МОСТ #121: [chochar] <---> [chpchar] [d=1 (chochar <-> chpchar)]
+  Травник f52v.3 (Л:9 Ц:5 К:1 | Сух:5 Гор:0 Нар:5): ~or chor [chochar] ~lor ~~cheor ~otol sheol otam
+  Рецепт  f115r.35: [posheos] ~~ar chaiin ~~qokchedy ~otain ~chy [chpchar] ar al odaiin ~chckhy dy
+
+МОСТ #122: [chocthody] <---> [chocthedy] [d=1 (chocthody <-> chocthedy)]
+  Травник f53r.1 (Л:2 Ц:1 К:3 | Сух:0 Гор:1 Нар:13): [koadam] [chocthody] oty
+  Рецепт  f112v.20: ~~chodaiin ar ~lchedy olkeedy qokedy qotaiin [chocthedy] [saisal]
+
+МОСТ #123: [okeodain] <---> [oeeodain] [d=1 (okeodain <-> oeeodain)]
+  Травник f54r.5 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): sar ~s [okeodain] ~choky
+  Рецепт  f104v.5: ~cheol ~cheey [oeeodain] s ~~air ~chedar
+
+МОСТ #124: [okeodain] <---> [okeedain] [d=1 (okeodain <-> okeedain)]
+  Травник f54r.5 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): sar ~s [okeodain] ~choky
+  Рецепт  f108r.42: okeey qokeey qokeedy qokeey ~chedar chedy qokeey [okeedain] otain [oolals]
+  Рецепт  f115r.17: qol cheey qotchy daiin daiin ~checthy ~olkeedy qotaiin chol [oteeedchey] [okeedain]
+
+МОСТ #125: [okeodain] <---> [okeodain] [ТОЧНЫЙ]
+  Травник f54r.5 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): sar ~s [okeodain] ~choky
+  Рецепт  f111r.16: [dchedshey] qokeedy [okeodain] ~shey [sheotaim] ~otal ~otey lkeey sheedy ~shar keedy
+
+МОСТ #126: [okeodain] <---> [oteodain] [d=1 (okeodain <-> oteodain)]
+  Травник f54r.5 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): sar ~s [okeodain] ~choky
+  Рецепт  f111r.24: sain chckhey cheos ~chal ~~lchey okeey ~~lchedy [oteodain] char ~oky ~~chor
+
+МОСТ #127: [okeodain] <---> [okeokain] [d=1 (okeodain <-> okeokain)]
+  Травник f54r.5 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): sar ~s [okeodain] ~choky
+  Рецепт  f111v.30: ~~qokar [okeokain] [sheekain] qokain ~~cheey qokeey ~qotain otain ar lkain ~oky
+
+МОСТ #128: [okeodain] <---> [lkeodain] [d=1 (okeodain <-> lkeodain)]
+  Травник f54r.5 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): sar ~s [okeodain] ~choky
+  Рецепт  f115r.15: y cheo [lkeodain] ~~chcthy qokar chedy qotain chody qotain cheol lkar air ~ol
+
+МОСТ #129: [toashey] <---> [tolshey] [d=1 (toashey <-> tolshey)]
+  Травник f54r.8 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): [toashey] ~kol ~cho dar [sheekal] s aiin ~okam ~~chal
+  Рецепт  f108v.34: [tolshey] ~chey qokeey qotedy [choteechy] qokey ~~olkeedy ~okedy lchedy qokeey
+
+МОСТ #130: [sheekal] <---> [sheykal] [d=1 (sheekal <-> sheykal)]
+  Травник f54r.8 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): [toashey] ~kol ~cho dar [sheekal] s aiin ~okam ~~chal
+  Рецепт  f107r.31: daiin sheol chdy okaiin [sheykal] shy ~ol al ~al chdy r aiin ~chaiin ~~ol
+
+МОСТ #131: [sheekal] <---> [sheekar] [d=1 (sheekal <-> sheekar)]
+  Травник f54r.8 (Л:14 Ц:3 К:2 | Сух:0 Гор:1 Нар:5): [toashey] ~kol ~cho dar [sheekal] s aiin ~okam ~~chal
+  Рецепт  f111v.43: ~cheo daiin ~sheey ~~cheal [sheekar] okaiin otain chear ~al ~daiin [chotagm]
+
+МОСТ #132: [dcheain] <---> [ycheain] [d=1 (dcheain <-> ycheain)]
+  Травник f54v.2 (Л:9 Ц:1 К:2 | Сух:1 Гор:2 Нар:3): [dcheain] ~chaiin s ar cheor qodaiin [cthaildy] ~~chal
+  Рецепт  f107r.25: [ycheain] chal ~al chedy qokaiin chody qokchdy qokal char [chdalal] ~ol
+  Рецепт  f108v.42: [ycheain] chey ~cheal ykeey ~~qokchedy qokeedy okeedy qokey qokeedy qoteedy
+
+МОСТ #133: [keechody] <---> [keeshody] [d=1 (keechody <-> keeshody)]
+  Травник f54v.6 (Л:9 Ц:1 К:2 | Сух:1 Гор:2 Нар:3): tol cheol ~shcthy qodaiin [keechody]
+  Рецепт  f111r.23: ~shey ~sheckhy ~~qokeey [keeshody] qokeey qokedy okain ~~sheol ~~okeedy ~qokchedy
+
+МОСТ #134: [darchd] <---> [dalchd] [d=1 (darchd <-> dalchd)]
+  Травник f55r.10 (Л:4 Ц:1 К:3 | Сух:0 Гор:4 Нар:5): dair okal qokar or o ar odaiin okeey [darchd] ol
+  Рецепт  f112r.18: saiin al ~okey chey [dalchd] aiin okal chody chedy ~char
+
+МОСТ #135: [chorchy] <---> [chopchy] [d=1 (chorchy <-> chopchy)]
+  Травник f56r.1 (Л:13 Ц:7 К:0 | Сух:2 Гор:1 Нар:5): oty ~~chedy chy [ychocphy] [chorchy] chy
+  Рецепт  f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт  f106v.26: tar air [kshdain] okal chdy lchedy ~shar [chopchy] ~otchey ~~ar ~opchedy
+
+МОСТ #136: [chokcheo] <---> [cheokcheo] [d=1 (chokcheo <-> cheokcheo)]
+  Травник f56r.13 (Л:13 Ц:7 К:0 | Сух:2 Гор:1 Нар:5): ~qokchy [chokcheo] ~chal
+  Рецепт  f104v.29: ~kchy ~chodaiin qokeey [cheokcheo] lol kaiin ~qotchy ~cheo l chedy l ~cheey ~~char
+
+МОСТ #137: [qoteeeechy] <---> [oteeeechy] [d=1 (qoteeeechy <-> oteeeechy)]
+  Травник f56v.2 (Л:15 Ц:6 К:0 | Сух:0 Гор:2 Нар:5): [shodshey] [qoteeeechy] qoteey daiin qoteey ~char
+  Рецепт  f104v.12: [polchechy] ~otedy [chotchs] ~~cheey [oteeeechy] oteedy qoty ~chedy l cheol ~ar ~otedy ~chedar
+
+МОСТ #138: [choteeey] <---> [chokeeey] [d=1 (choteeey <-> chokeeey)]
+  Травник f56v.3 (Л:15 Ц:6 К:0 | Сух:0 Гор:2 Нар:5): ~chey chol chol ~qotchy daiin [choteeey] dal
+  Рецепт  f115r.33: y cheey qotaiin [chokeeey] chckhey qoky aiin cheey lkeedy oky [chokchaiin]
+
+МОСТ #139: [rkedam] <---> [dkedam] [d=1 (rkedam <-> dkedam)]
+  Травник f57v.2 (Л:0 Ц:2 К:5 | Сух:0 Гор:1 Нар:8): ~s sal y ~~sheol ~s ar ~okeey o d [soefchees] l ~s ~sol okey [defo] ~s o [rkedam] ~s ~otol sar ~dal ~oty s y ~daiin otey ~shdy [dkalsr] oty ~~chckhy ~ar r ~okaiin dal [karody] ~s r okeey ~~dar qokar okal okal d o l ~~sheol dy ~dar o ~s ~shey s aiin
+  Рецепт  f108r.21: ~~qokchy ~qokeedy [lkealshedy] ~~qokal keedy qotedy qopchedy otal [dkedam]
+
+МОСТ #140: [karody] <---> [karody] [ТОЧНЫЙ]
+  Травник f57v.2 (Л:0 Ц:2 К:5 | Сух:0 Гор:1 Нар:8): ~s sal y ~~sheol ~s ar ~okeey o d [soefchees] l ~s ~sol okey [defo] ~s o [rkedam] ~s ~otol sar ~dal ~oty s y ~daiin otey ~shdy [dkalsr] oty ~~chckhy ~ar r ~okaiin dal [karody] ~s r okeey ~~dar qokar okal okal d o l ~~sheol dy ~dar o ~s ~shey s aiin
+  Рецепт  f105v.29: ~dol ~or [oaldar] ~aiin ~~qokeedy [karody] ~qokeedy sho qopchedy daiin [opairam]
+
+МОСТ #141: [ofcheeeey] <---> [okcheeeey] [d=1 (ofcheeeey <-> okcheeeey)]
+  Травник f57v.4 (Л:0 Ц:2 К:5 | Сух:0 Гор:1 Нар:8): daiin otey [ofcheeeey] ~shey o d ~~okeey l o ~~okeol ~~chedar ~y ~~ar s y chedaiin ~s ~~keedy ~s [deeodal] ~o ~chor ~~dar dal daiin aiin otal ~dar ~s
+  Рецепт  f107r.6: ~okchey qokeedy ~~otchedy ~~daiin oteey ~oteey chedaiin [okcheeeey] otaiin am
+  Рецепт  f108r.7: [okcheeeey] okedy qokchedy chedy qokedy okar chdy okar char ~chaiin ~chey
+
+МОСТ #142: [deeodal] <---> [keeodal] [d=1 (deeodal <-> keeodal)]
+  Травник f57v.4 (Л:0 Ц:2 К:5 | Сух:0 Гор:1 Нар:8): daiin otey [ofcheeeey] ~shey o d ~~okeey l o ~~okeol ~~chedar ~y ~~ar s y chedaiin ~s ~~keedy ~s [deeodal] ~o ~chor ~~dar dal daiin aiin otal ~dar ~s
+  Рецепт  f111r.33: ~~qokeey ~s ain ar ol keey ~lkain ~chedy ~chal [keeodal] ~~keey chody qokeedy ~ol
+

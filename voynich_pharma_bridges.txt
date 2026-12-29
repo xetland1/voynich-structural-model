@@ -1,0 +1,482 @@
+=== МОСТЫ АПТЕКА (f87r-f102v) <-> РЕЦЕПТЫ (f103r-f116r): 114 ===
+
+МОСТ #001: [qockhos] <---> [qockheos] [d=1 (qockhos <-> qockheos)]
+  Аптека (ТЕКСТ) f87r.4 (Л:6 Ц:4 К:2 | Сух:2 Гор:1 Нар:4): ~oraiin [qockhos] ~~cheor [ckheokey] ~~chcthy s ~dar
+  Рецепт f115r.3: qol cheol chor ~ol qol chedy [qockheos] ~~chol ~dar ~~otar
+
+МОСТ #002: [teeodal] <---> [keeodal] [d=1 (teeodal <-> keeodal)]
+  Аптека (ТЕКСТ) f87r.7 (Л:6 Ц:4 К:2 | Сух:2 Гор:1 Нар:4): y [teeodal] cho ~keedy shy ~kol ~sol ~cheol
+  Рецепт f111r.33: ~~qokeey ~s ain ar ol keey ~lkain ~chedy ~chal [keeodal] ~~keey chody qokeedy ~ol
+
+МОСТ #003: [teeodal] <---> [teedal] [d=1 (teeodal <-> teedal)]
+  Аптека (ТЕКСТ) f87r.7 (Л:6 Ц:4 К:2 | Сух:2 Гор:1 Нар:4): y [teeodal] cho ~keedy shy ~kol ~sol ~cheol
+  Рецепт f112v.37: [teedal] sain ar otaiin shedy ~~qokaiin ar qokaiin chol kedy ~qokal
+
+МОСТ #004: [qockheo] <---> [qockhed] [d=1 (qockheo <-> qockhed)]
+  Аптека (ТЕКСТ) f87r.15 (Л:6 Ц:4 К:2 | Сух:2 Гор:1 Нар:4): ~shol cheol cheos ~chey saiin [qockheo] ~daiin
+  Рецепт f114v.9: ~~shey ~~okeol aiin olkeey ~okeol ~~qoteedy [qockhed] ~okaiin sheedy qotal chedy
+
+МОСТ #005: [qockheo] <---> [qockheos] [d=1 (qockheo <-> qockheos)]
+  Аптека (ТЕКСТ) f87r.15 (Л:6 Ц:4 К:2 | Сух:2 Гор:1 Нар:4): ~shol cheol cheos ~chey saiin [qockheo] ~daiin
+  Рецепт f115r.3: qol cheol chor ~ol qol chedy [qockheos] ~~chol ~dar ~~otar
+
+МОСТ #006: [yteodaiin] <---> [oteodaiin] [d=1 (yteodaiin <-> oteodaiin)]
+  Аптека (ТЕКСТ) f87v.8 (Л:4 Ц:1 К:2 | Сух:3 Гор:1 Нар:3): ~sheey cthey qo ~~cthol [yteodaiin] sheol
+  Рецепт f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт f111r.26: ~saiin ~sheckhy [oteodaiin] chedy ~~otedy air ykeey ~~chedaiin l chedy qokeedy [qoteedaiin]
+
+МОСТ #007: [yteodaiin] <---> [ykeodaiin] [d=1 (yteodaiin <-> ykeodaiin)]
+  Аптека (ТЕКСТ) f87v.8 (Л:4 Ц:1 К:2 | Сух:3 Гор:1 Нар:3): ~sheey cthey qo ~~cthol [yteodaiin] sheol
+  Рецепт f114r.36: ~chedar ~dy otar ain [ykeodaiin] ~~qodaiin qokal sain otchedy qokar
+
+МОСТ #008: [arolor] <---> [aralor] [d=1 (arolor <-> aralor)]
+  Аптека (ТЕКСТ) f87v.15 (Л:4 Ц:1 К:2 | Сух:3 Гор:1 Нар:3): ~~sho ~qol [arolor] or al [daraiing]
+  Рецепт f108v.10: ol cheey ~~chedaiin [shckhaiin] ~okal okar [aralor] ~ol ~shey ~kar ~~checthy
+
+МОСТ #009: [teodal] <---> [teedal] [d=1 (teodal <-> teedal)]
+  Аптека (ТЕКСТ) f88v.6 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): [teodal] ~~cheo cheor ~~shckhy [sorshy] aiin ~~cheol [saldaiin]
+  Рецепт f112v.37: [teedal] sain ar otaiin shedy ~~qokaiin ar qokaiin chol kedy ~qokal
+
+МОСТ #010: [cheokam] <---> [cheokam] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f88v.8 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): ~qokaiin ~chedy ~olchedy ~qokeol cho chckhy ~qokeey ~okey [cheokam]
+  Рецепт f106r.47: ~~cheor okain qokain char oky [cheokam]
+
+МОСТ #011: [sairal] <---> [fairal] [d=1 (sairal <-> fairal)]
+  Аптека (ТЕКСТ) f88v.9 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): ~cheey ~~keedy y s aiin chody [okearcheol] ~~cheey [sairal]
+  Рецепт f107r.48: [fairal] ~chal ~oky otain ar [kalkal] qotain oty ~oky otaiin ytaiin ~ol
+
+МОСТ #012: [sairal] <---> [saisal] [d=1 (sairal <-> saisal)]
+  Аптека (ТЕКСТ) f88v.9 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): ~cheey ~~keedy y s aiin chody [okearcheol] ~~cheey [sairal]
+  Рецепт f112v.20: ~~chodaiin ar ~lchedy olkeedy qokedy qotaiin [chocthedy] [saisal]
+
+МОСТ #013: [sairal] <---> [sairol] [d=1 (sairal <-> sairol)]
+  Аптека (ТЕКСТ) f88v.9 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): ~cheey ~~keedy y s aiin chody [okearcheol] ~~cheey [sairal]
+  Рецепт f116r.21: [sairol] sheey qokain chal qol chl l ~dain okain shckhy ~dal [orchcthdy] ~oty
+
+МОСТ #014: [toairy] <---> [soairy] [d=1 (toairy <-> soairy)]
+  Аптека (ТЕКСТ) f88v.21 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): [toairy] ~oteedy ~cheody ~okchey dam cheor ~chal ~~qokain
+  Рецепт f111v.49: [soairy] cheey ~~qokain chal lor sheey qokain okain chey qokain o keey
+
+МОСТ #015: [ykeodain] <---> [okeodain] [d=1 (ykeodain <-> okeodain)]
+  Аптека (ТЕКСТ) f88v.22 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): [dairodain] [ykeodain] dain shedy ~~qokey ~chdy ~qokey r ain
+  Рецепт f111r.16: [dchedshey] qokeedy [okeodain] ~shey [sheotaim] ~otal ~otey lkeey sheedy ~shar keedy
+
+МОСТ #016: [ykeodain] <---> [ykeedain] [d=1 (ykeodain <-> ykeedain)]
+  Аптека (ТЕКСТ) f88v.22 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): [dairodain] [ykeodain] dain shedy ~~qokey ~chdy ~qokey r ain
+  Рецепт f112v.14: sain air [ykeedain] qokeedy chedaiin ~~olkain
+
+МОСТ #017: [ykeodain] <---> [ykeodaiin] [d=1 (ykeodain <-> ykeodaiin)]
+  Аптека (ТЕКСТ) f88v.22 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): [dairodain] [ykeodain] dain shedy ~~qokey ~chdy ~qokey r ain
+  Рецепт f114r.36: ~chedar ~dy otar ain [ykeodaiin] ~~qodaiin qokal sain otchedy qokar
+
+МОСТ #018: [ykeodain] <---> [lkeodain] [d=1 (ykeodain <-> lkeodain)]
+  Аптека (ТЕКСТ) f88v.22 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): [dairodain] [ykeodain] dain shedy ~~qokey ~chdy ~qokey r ain
+  Рецепт f115r.15: y cheo [lkeodain] ~~chcthy qokar chedy qotain chody qotain cheol lkar air ~ol
+
+МОСТ #019: [keeodaiin] <---> [eeeodaiin] [d=1 (keeodaiin <-> eeeodaiin)]
+  Аптека (ТЕКСТ) f88v.23 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): tol [keeodaiin] qoky sheol daiin chees aiin ~~chor [daimdg]
+  Рецепт f105r.4: ykaiin olkeedy odaiin okar [eeeodaiin] yteey ~chedy ~qokeey ~ol ~oteedy ~qotar
+
+МОСТ #020: [keeodaiin] <---> [keeodaiin] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f88v.23 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): tol [keeodaiin] qoky sheol daiin chees aiin ~~chor [daimdg]
+  Рецепт f105v.32: ~~ar [keeodaiin] ~~qokain ar [aey] [qoeedeody] qokaiin [qotedair] [apo] [rairapy]
+
+МОСТ #021: [keeodaiin] <---> [teeodaiin] [d=1 (keeodaiin <-> teeodaiin)]
+  Аптека (ТЕКСТ) f88v.23 (Л:5 Ц:4 К:1 | Сух:1 Гор:4 Нар:10): tol [keeodaiin] qoky sheol daiin chees aiin ~~chor [daimdg]
+  Рецепт f115v.32: ~~chedy okar chedar [rolsheedy] ~~chdy ~chedy [chcphcthedy] cheey [teeodaiin]
+
+МОСТ #022: [cheocphey] <---> [cheocphey] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f89r1.15 (Л:9 Ц:2 К:2 | Сух:1 Гор:3 Нар:5): ~cheol ~~qokain sheol [qocphey] saiin [cheocphey] dal [darolg]
+  Рецепт f104v.32: pchedy ~chedy [cheocphey] or ain ~chees ~~aiiin ~lchedy ~lchedy ~qokaiin ~cheo ar ~al am
+
+МОСТ #023: [daiinody] <---> [paiinody] [d=1 (daiinody <-> paiinody)]
+  Аптека (ТЕКСТ) f89r2.8 (Л:14 Ц:4 К:3 | Сух:0 Гор:5 Нар:5): tol daiin daiin [daiinody] qokeey ~cheody ~qoky cheor sain daiin oky cheody ~cheody
+  Рецепт f115r.40: [paiinody] ~~cheo ~chy qokchedy ~qokal sheedy qokar ~aiin ar [opchdain]
+
+МОСТ #024: [otolpchy] <---> [tolpchy] [d=1 (otolpchy <-> tolpchy)]
+  Аптека (ТЕКСТ) f89r2.12 (Л:14 Ц:4 К:3 | Сух:0 Гор:5 Нар:5): [porachol] ~~qoky ~qokeol ~odaiin otol sheor shor ~odaiin otchol cheol [otolpchy] dar cho [lkeopol] ~~cheor or
+  Рецепт f114r.11: [dalchy] ~~qoky ~qodaiin ~~dol shedy qokchdy ~opchedy [tolpchy] ~~daiin [chocfhdy] [opailo]
+
+МОСТ #025: [korainy] <---> [karainy] [d=1 (korainy <-> karainy)]
+  Аптека (ЯРЛЫК) f89r2.16 (Л:14 Ц:4 К:3 | Сух:0 Гор:5 Нар:5): [korainy]
+  Рецепт f112r.31: ~dair al [keolor] okaiin otain oteey lchedy ~~okeey ~oteol [karainy]
+
+МОСТ #026: [oairar] <---> [pairar] [d=1 (oairar <-> pairar)]
+  Аптека (ТЕКСТ) f89v2.15 (Л:4 Ц:5 К:7 | Сух:2 Гор:5 Нар:9): sor [oairar] ~sheey ~~chor ~~or ~~otar ~~dain [sheotain] ~~odaiin
+  Рецепт f107r.34: [pairar] al ~or lkeey qotal [cheotain] dar okaiin otaiin otar ~~okain
+
+МОСТ #027: [oairar] <---> [otairar] [d=1 (oairar <-> otairar)]
+  Аптека (ТЕКСТ) f89v2.15 (Л:4 Ц:5 К:7 | Сух:2 Гор:5 Нар:9): sor [oairar] ~sheey ~~chor ~~or ~~otar ~~dain [sheotain] ~~odaiin
+  Рецепт f114r.8: ~chey dam [okchedam] [qokeedaiin] [otairar] ~opchedy otaiin ~~cheol [ofchedaiiriis] ~~chy
+
+МОСТ #028: [sheotain] <---> [cheotain] [d=1 (sheotain <-> cheotain)]
+  Аптека (ТЕКСТ) f89v2.15 (Л:4 Ц:5 К:7 | Сух:2 Гор:5 Нар:9): sor [oairar] ~sheey ~~chor ~~or ~~otar ~~dain [sheotain] ~~odaiin
+  Рецепт f107r.34: [pairar] al ~or lkeey qotal [cheotain] dar okaiin otaiin otar ~~okain
+
+МОСТ #029: [sheotain] <---> [sheotaim] [d=1 (sheotain <-> sheotaim)]
+  Аптека (ТЕКСТ) f89v2.15 (Л:4 Ц:5 К:7 | Сух:2 Гор:5 Нар:9): sor [oairar] ~sheey ~~chor ~~or ~~otar ~~dain [sheotain] ~~odaiin
+  Рецепт f111r.16: [dchedshey] qokeedy [okeodain] ~shey [sheotaim] ~otal ~otey lkeey sheedy ~shar keedy
+
+МОСТ #030: [sheotain] <---> [sheokain] [d=1 (sheotain <-> sheokain)]
+  Аптека (ТЕКСТ) f89v2.15 (Л:4 Ц:5 К:7 | Сух:2 Гор:5 Нар:9): sor [oairar] ~sheey ~~chor ~~or ~~otar ~~dain [sheotain] ~~odaiin
+  Рецепт f111v.1: ~~shey qokal ~~chckhey [opcheodair] ~olkain [sheokain] ~cheol ~okal shedy [ralchy]
+
+МОСТ #031: [orarol] <---> [oranol] [d=1 (orarol <-> oranol)]
+  Аптека (ТЕКСТ) f89v1.8 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): ~~shckhy [orarol] ~cheody ~qoky ~~chodaiin choky daiin [otarokar]
+  Рецепт f115r.36: daiin cheey ~~qoky chody ~qokain sheey dar [oranol]
+
+МОСТ #032: [cheokchey] <---> [cheokcheo] [d=1 (cheokchey <-> cheokcheo)]
+  Аптека (ТЕКСТ) f89v1.9 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): ~tol cthor okol ~chedaiin os aiin ol [cheokchey] ~~qokaiin ~dy
+  Рецепт f104v.29: ~kchy ~chodaiin qokeey [cheokcheo] lol kaiin ~qotchy ~cheo l chedy l ~cheey ~~char
+
+МОСТ #033: [cheokchey] <---> [cheotchey] [d=1 (cheokchey <-> cheotchey)]
+  Аптека (ТЕКСТ) f89v1.9 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): ~tol cthor okol ~chedaiin os aiin ol [cheokchey] ~~qokaiin ~dy
+  Рецепт f107r.7: ytaiin [cheotchey] okaiin chckhy okeedy ~otchedy
+
+МОСТ #034: [osheokaiin] <---> [sheokaiin] [d=1 (osheokaiin <-> sheokaiin)]
+  Аптека (ТЕКСТ) f89v1.11 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): [osheokaiin] s ain ol ~~chodaiin qokar ain ~cheal daiin dar
+  Рецепт f106r.13: ~cheol [sheokaiin] otey ~~qokeey sheo aiin otchey ~cheo ~or aiin [daiinopal]
+
+МОСТ #035: [dalshdy] <---> [dalshy] [d=1 (dalshdy <-> dalshy)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Аптека (ТЕКСТ) f95r2.5 (Л:2 Ц:1 К:0 | Сух:1 Гор:2 Нар:8): ~~shol qokal ody [chcfhol] okal chedy [dalshdy] ~qokchdy ~kar
+  Рецепт f103r.22: [dalshy] okain ~~shckhy ~~dal qokeedy shedy qotar chcthy ~chey ar otar ~otchy
+
+МОСТ #036: [dalshdy] <---> [talshdy] [d=1 (dalshdy <-> talshdy)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Аптека (ТЕКСТ) f95r2.5 (Л:2 Ц:1 К:0 | Сух:1 Гор:2 Нар:8): ~~shol qokal ody [chcfhol] okal chedy [dalshdy] ~qokchdy ~kar
+  Рецепт f106v.6: daiin shody ~chedy sheody ~okaiin ~shar chody [talshdy] qokain [kararo]
+
+МОСТ #037: [dalshdy] <---> [dalchdy] [d=1 (dalshdy <-> dalchdy)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Аптека (ТЕКСТ) f95r2.5 (Л:2 Ц:1 К:0 | Сух:1 Гор:2 Нар:8): ~~shol qokal ody [chcfhol] okal chedy [dalshdy] ~qokchdy ~kar
+  Рецепт f114r.20: ~dair chedaiin [dalchdy] ~~daiin olchedy chedaiin oteedy ~qotedy aiin otar otedy ~dy ~ol
+  Рецепт f115v.3: ~sheol qokchedy ~qokchedy ~qotchy otaiin qotedy ~~lkain [dalchdy] [okchedam]
+
+МОСТ #038: [dalchy] <---> [dalshy] [d=1 (dalchy <-> dalshy)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Рецепт f103r.22: [dalshy] okain ~~shckhy ~~dal qokeedy shedy qotar chcthy ~chey ar otar ~otchy
+
+МОСТ #039: [dalchy] <---> [ralchy] [d=1 (dalchy <-> ralchy)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Рецепт f111v.1: ~~shey qokal ~~chckhey [opcheodair] ~olkain [sheokain] ~cheol ~okal shedy [ralchy]
+
+МОСТ #040: [dalchy] <---> [dalchd] [d=1 (dalchy <-> dalchd)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Рецепт f112r.18: saiin al ~okey chey [dalchd] aiin okal chody chedy ~char
+
+МОСТ #041: [dalchy] <---> [daichy] [d=1 (dalchy <-> daichy)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Рецепт f112r.22: [daichy] lchedy ~~qokal
+
+МОСТ #042: [dalchy] <---> [dalchy] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Рецепт f114r.11: [dalchy] ~~qoky ~qodaiin ~~dol shedy qokchdy ~opchedy [tolpchy] ~~daiin [chocfhdy] [opailo]
+
+МОСТ #043: [dalchy] <---> [dalchdy] [d=1 (dalchy <-> dalchdy)]
+  Аптека (ТЕКСТ) f89v1.17 (Л:4 Ц:1 К:3 | Сух:2 Гор:3 Нар:6): sal shol ~okol ~~dar ~~shckhy ~~lchey [dalshdy] okeol [dalchy]
+  Рецепт f114r.20: ~dair chedaiin [dalchdy] ~~daiin olchedy chedaiin oteedy ~qotedy aiin otar otedy ~dy ~ol
+  Рецепт f115v.3: ~sheol qokchedy ~qokchedy ~qotchy otaiin qotedy ~~lkain [dalchdy] [okchedam]
+
+МОСТ #044: [chocfhor] <---> [chcfhor] [d=1 (chocfhor <-> chcfhor)]
+  Аптека (ТЕКСТ) f90r1.4 (Л:3 Ц:0 К:1 | Сух:1 Гор:2 Нар:6): [talchor] chodaiin [chocfhor] ~~qokchy ~chckhy ~~otchol ~~otchol
+  Рецепт f113r.16: ~~cheor olkeedy qokeedy shdy ~qokchedy [chcfhor] chedy ~qokeol ~or aiin [chepchar]
+
+МОСТ #045: [dolshy] <---> [dalshy] [d=1 (dolshy <-> dalshy)]
+  Аптека (ТЕКСТ) f90r1.6 (Л:3 Ц:0 К:1 | Сух:1 Гор:2 Нар:6): tol otchol [shorydar] ~qokeol [okeoschso] chol ~~otol ~qokeol [dolshy]
+  Рецепт f103r.22: [dalshy] okain ~~shckhy ~~dal qokeedy shedy qotar chcthy ~chey ar otar ~otchy
+
+МОСТ #046: [dolshy] <---> [polshy] [d=1 (dolshy <-> polshy)]
+  Аптека (ТЕКСТ) f90r1.6 (Л:3 Ц:0 К:1 | Сух:1 Гор:2 Нар:6): tol otchol [shorydar] ~qokeol [okeoschso] chol ~~otol ~qokeol [dolshy]
+  Рецепт f111v.45: ~~olaiin okain ~sheol ~~chedaiin opchey [polshy] ~okchey opchedy [qopchair] ~~al
+
+МОСТ #047: [opolraiin] <---> [opolkaiin] [d=1 (opolraiin <-> opolkaiin)]
+  Аптека (ТЕКСТ) f90v2.1 (Л:3 Ц:0 К:2 | Сух:0 Гор:0 Нар:5): ~dar [qocfhey] [opolraiin] [ofchedal] s ~~shedy ~chodaiin ~~chear
+  Рецепт f107r.18: [poalosy] shey tar ~ar ~s ~~sheey ~ol ~~qokchy sheey [opolkaiin] [ypaiinal]
+
+МОСТ #048: [cheokeey] <---> [cheokeey] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f90v1.1 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): ~cheor ~chedar ~~olkeey ~chedy shol ~~shckhy otol shey cheo r [cheokeey]
+  Рецепт f104r.19: ~taiin ~char otar ~sho qotar ~olchedy [cheokeey] ~kar ~~otar otor ~~air ~~sho
+  Рецепт f108r.37: tchedy qokey okeey lkeey chedy [cheokeey] qokeey ~chedy al ~lkain ~olkeedy ~dam
+  Рецепт f111r.28: ~qokeol shedy ~qokeol [cheokeey] ~~sheor ~~sheey ~qoteey al dain chedy qotain ~~al
+
+МОСТ #049: [cheokeey] <---> [cheekeey] [d=1 (cheokeey <-> cheekeey)]
+  Аптека (ТЕКСТ) f90v1.1 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): ~cheor ~chedar ~~olkeey ~chedy shol ~~shckhy otol shey cheo r [cheokeey]
+  Рецепт f108v.44: y shey qol lchey shey ~qokar shey qokeey ~sheey oteey sheey qol [cheekeey] ~~chy
+
+МОСТ #050: [cheokeey] <---> [cheolkeey] [d=1 (cheokeey <-> cheolkeey)]
+  Аптека (ТЕКСТ) f90v1.1 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): ~cheor ~chedar ~~olkeey ~chedy shol ~~shckhy otol shey cheo r [cheokeey]
+  Рецепт f111v.9: ~shey ~~shedy ~okar l kedy [cheolkeey] ~okey okeey qokeey qokey qokain am
+
+МОСТ #051: [cheokeey] <---> [pcheokeey] [d=1 (cheokeey <-> pcheokeey)]
+  Аптека (ТЕКСТ) f90v1.1 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): ~cheor ~chedar ~~olkeey ~chedy shol ~~shckhy otol shey cheo r [cheokeey]
+  Рецепт f112v.7: [pcheokeey] ~~okeey qoteedy ~~okeey aiin ~oteol [opchdar] ~~otar
+
+МОСТ #052: [olsheod] <---> [alsheod] [d=1 (olsheod <-> alsheod)]
+  Аптека (ТЕКСТ) f90v1.2 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): ~shor [olsheod] qodaiin ~qokeol sy oraiin ~~okeol ~~cheody y
+  Рецепт f106r.41: dair [alsheod] shedy ~~olchedy cheol ~shor
+
+МОСТ #053: [chockhor] <---> [chockhar] [d=1 (chockhor <-> chockhar)]
+  Аптека (ТЕКСТ) f90v1.4 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): ~kol sheor [chockhor] ~qokeody cheody sy s ~olchedy y qoky
+  Рецепт f104r.18: [dcheeokeody] qokain ~qokar or [chockhar] [otalkshedy]
+
+МОСТ #054: [qokeshs] <---> [qokeshe] [d=1 (qokeshs <-> qokeshe)]
+  Аптека (ТЕКСТ) f90v1.7 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): [ksheodal] sheody [qocheotoy] ~~shol [qokeshs] ~oteody [podaey]
+  Рецепт f103v.37: ~~shey qokain ol shey [qokeshe] ~~sheol shdy ~~chey ~~chedar
+
+МОСТ #055: [okeeodaiin] <---> [keeodaiin] [d=1 (okeeodaiin <-> keeodaiin)]
+  Аптека (ТЕКСТ) f90v1.9 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): sheor ol ~~qokeey ~okeol [okeeodaiin] ~otol sor ~~aiin aiin
+  Рецепт f105v.32: ~~ar [keeodaiin] ~~qokain ar [aey] [qoeedeody] qokaiin [qotedair] [apo] [rairapy]
+
+МОСТ #056: [okeeodaiin] <---> [qokeeodaiin] [d=1 (okeeodaiin <-> qokeeodaiin)]
+  Аптека (ТЕКСТ) f90v1.9 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): sheor ol ~~qokeey ~okeol [okeeodaiin] ~otol sor ~~aiin aiin
+  Рецепт f108r.10: taiin ~sheedy qoteey oteey ~okeol ykeedy ~chear [qokeeodaiin] ~~okeey ody
+  Рецепт f114r.17: [qokeedain] cheedy qokey [qokeeodaiin] daiin ~~otedy ~okaiin otchedy qokchedy ~chckhy
+
+МОСТ #057: [okeeodaiin] <---> [okeedaiin] [d=1 (okeeodaiin <-> okeedaiin)]
+  Аптека (ТЕКСТ) f90v1.9 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): sheor ol ~~qokeey ~okeol [okeeodaiin] ~otol sor ~~aiin aiin
+  Рецепт f108v.24: daiin [chekeek] checkhy ol r ain ~dar sheey daiin ~char [okeedaiin] ~otam
+
+МОСТ #058: [keeeol] <---> [keeeil] [d=1 (keeeol <-> keeeil)]
+  Аптека (ТЕКСТ) f90v1.11 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): [deeocthey] [keeeol] sheol sheol daiin
+  Рецепт f111r.50: okeey l chedy [cheekain] [qokeeokain] chckhy cheal [keeeil] qokain ~~chckhy ~okal
+
+МОСТ #059: [keeeol] <---> [keeeol] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f90v1.11 (Л:2 Ц:2 К:0 | Сух:0 Гор:2 Нар:6): [deeocthey] [keeeol] sheol sheol daiin
+  Рецепт f113r.11: daiin [cholchey] ~~okchey ~~cheo l sheo ~qokaiin ~shol [keeeol] ~keedy chor chor ~al [laram]
+
+МОСТ #060: [dalody] <---> [daloky] [d=1 (dalody <-> daloky)]
+  Аптека (ТЕКСТ) f93r.3 (Л:10 Ц:6 К:1 | Сух:4 Гор:3 Нар:7): ~sho dal [dalody] [ytchchy] dam chody dal ol [schodchy] ~qotchy
+  Рецепт f103r.2: dain ~shey chdy [daloky] opchedy ~~shol ~chey ar otchy sal lkeey sar ain ~ol chedy
+
+МОСТ #061: [sheoees] <---> [sheoeed] [d=1 (sheoees <-> sheoeed)]
+  Аптека (ТЕКСТ) f93r.6 (Л:10 Ц:6 К:1 | Сух:4 Гор:3 Нар:7): tar otor s cho s chol [sheoees]
+  Рецепт f114v.24: ~okaiin ~~chodaiin ~qotedy ~qokol [sheoeed] ~qokeedy ~oteedy aiin am
+
+МОСТ #062: [qocthody] <---> [qoctheody] [d=1 (qocthody <-> qoctheody)]
+  Аптека (ТЕКСТ) f93v.2 (Л:7 Ц:0 К:4 | Сух:1 Гор:1 Нар:12): ~~oteedy ~qotedy ~otchol [qocthody] ~otey oky daiin dar ~~cthol
+  Рецепт f104r.16: ~~cheey [qoctheody] ~~ykeedy ~~qokchy opchey qoty ~s ~otey ~oteedy shody
+
+МОСТ #063: [kalchdy] <---> [okalchdy] [d=1 (kalchdy <-> okalchdy)]
+  Аптека (ТЕКСТ) f94r.4 (Л:1 Ц:1 К:3 | Сух:0 Гор:2 Нар:7): shor olkeedy ol ~chdy cheedy [kalchdy] chedaiin or chol kar am
+  Рецепт f113v.28: ~~daiin oteey l kaiin [oox] [arash] ~keey ~chedy ~opchedy [okalchdy] qotol oky
+
+МОСТ #064: [kalchdy] <---> [dalchdy] [d=1 (kalchdy <-> dalchdy)]
+  Аптека (ТЕКСТ) f94r.4 (Л:1 Ц:1 К:3 | Сух:0 Гор:2 Нар:7): shor olkeedy ol ~chdy cheedy [kalchdy] chedaiin or chol kar am
+  Рецепт f114r.20: ~dair chedaiin [dalchdy] ~~daiin olchedy chedaiin oteedy ~qotedy aiin otar otedy ~dy ~ol
+  Рецепт f115v.3: ~sheol qokchedy ~qokchedy ~qotchy otaiin qotedy ~~lkain [dalchdy] [okchedam]
+
+МОСТ #065: [chckhaiin] <---> [shckhaiin] [d=1 (chckhaiin <-> shckhaiin)]
+  Аптека (ТЕКСТ) f94r.6 (Л:1 Ц:1 К:3 | Сух:0 Гор:2 Нар:7): saiin choky ~qotchy ~otal chedy dal dy [chckhaiin] ~chy ~qol
+  Рецепт f108v.10: ol cheey ~~chedaiin [shckhaiin] ~okal okar [aralor] ~ol ~shey ~kar ~~checthy
+
+МОСТ #066: [chckhaiin] <---> [chckhaiin] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f94r.6 (Л:1 Ц:1 К:3 | Сух:0 Гор:2 Нар:7): saiin choky ~qotchy ~otal chedy dal dy [chckhaiin] ~chy ~qol
+  Рецепт f111r.54: ~dair [chckhaiin] dair qokal otain okal
+  Рецепт f113v.31: ~daiin cheol [teeoar] ~shey lchedy okaiin [chckhaiin] otaiin otaiin [araral]
+
+МОСТ #067: [teedal] <---> [teedal] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f94v.2 (Л:0 Ц:1 К:2 | Сух:1 Гор:3 Нар:16): ol ~oteedy oteey ~qokeey oteey [teedal] ykeedy ~~qotaiin
+  Рецепт f112v.37: [teedal] sain ar otaiin shedy ~~qokaiin ar qokaiin chol kedy ~qokal
+
+МОСТ #068: [ypchdair] <---> [pchdair] [d=1 (ypchdair <-> pchdair)]
+  Аптека (ТЕКСТ) f94v.9 (Л:0 Ц:1 К:2 | Сух:1 Гор:3 Нар:16): ~otar okedy okeedy ~~qokeey otaiin y [ypchdair] ol s aiin oly
+  Рецепт f104r.5: ~~chal qotaiin ~~shedy ol chl ol ~chedy al ~lol [pchdair] ~opchedy ~qol
+  Рецепт f114v.29: [pchdair] sho ~qopchedy ~~otchedy chedy ~~qopchedy r ~~cheody ~opchedy [qopairam]
+  Рецепт f115v.31: [pchdair] opchedy ~qokor [iirchal] sheey qotain ~chedy ~odaiin ~opchedy ~~qokchy
+
+МОСТ #069: [chetchdy] <---> [chotchdy] [d=1 (chetchdy <-> chotchdy)]
+  Аптека (ТЕКСТ) f95r1.7 (Л:1 Ц:3 К:3 | Сух:1 Гор:5 Нар:2): ~~chedy sheky ~chear ~~dain ~chaiin okar [chetchdy] chdy ~~char
+  Рецепт f115r.26: [ksheoary] otchey ~qoteey s ar aiiin [chotchdy] ~~qokain sheol pchedy dal ~~dal
+  Рецепт f115r.42: ~~cheol raiin ~char qokol ~chdy ~~qokchy qokain qokain ~chey [chotchdy]
+
+МОСТ #070: [dalfchy] <---> [dalchy] [d=1 (dalfchy <-> dalchy)]
+  Аптека (ТЕКСТ) f95r2.1 (Л:2 Ц:1 К:0 | Сух:1 Гор:2 Нар:8): ~shedy or chdy [dalfchy] qodaiin [chckhyfchy] ~~daiin ~~dal
+  Рецепт f114r.11: [dalchy] ~~qoky ~qodaiin ~~dol shedy qokchdy ~opchedy [tolpchy] ~~daiin [chocfhdy] [opailo]
+
+МОСТ #071: [chcfhol] <---> [chcfhor] [d=1 (chcfhol <-> chcfhor)]
+  Аптека (ТЕКСТ) f95r2.5 (Л:2 Ц:1 К:0 | Сух:1 Гор:2 Нар:8): ~~shol qokal ody [chcfhol] okal chedy [dalshdy] ~qokchdy ~kar
+  Рецепт f113r.16: ~~cheor olkeedy qokeedy shdy ~qokchedy [chcfhor] chedy ~qokeol ~or aiin [chepchar]
+
+МОСТ #072: [tshdal] <---> [yshdal] [d=1 (tshdal <-> yshdal)]
+  Аптека (ТЕКСТ) f95v1.6 (Л:1 Ц:1 К:1 | Сух:1 Гор:1 Нар:15): [tshdal] ~qokchy ~chdy shedy ~~shey ~chear ~otchy ol ~chedar ~~chdy
+  Рецепт f103r.1: ~~pchedy shdy [ytechypchy] otey ~shey qoteey qotal shedy [yshdal] dain okal ~~dal
+
+МОСТ #073: [chkchol] <---> [chfchol] [d=1 (chkchol <-> chfchol)]
+  Аптека (ТЕКСТ) f96r.4 (Л:7 Ц:2 К:2 | Сух:1 Гор:1 Нар:5): or chor [chkchol] [chokchor] s or ~sheckhy ~chol
+  Аптека (ТЕКСТ) f101r.4 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~~cheey or ~sheol daiin ~sheol okeol ~cheol ~keey ~~qokeol daiin shy chol ~~okeey dy [chkchol] ~~oteody okeol ~daiin okeey okeey ~daiin
+  Рецепт f113r.25: ~~chedar ~~shedy ~qopchedy [chfchol] ~~chaiin [chpchshdy] ~dair shedy ~qokchy ~~saiin
+
+МОСТ #074: [chkchol] <---> [chkchol] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f96r.4 (Л:7 Ц:2 К:2 | Сух:1 Гор:1 Нар:5): or chor [chkchol] [chokchor] s or ~sheckhy ~chol
+  Аптека (ТЕКСТ) f101r.4 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~~cheey or ~sheol daiin ~sheol okeol ~cheol ~keey ~~qokeol daiin shy chol ~~okeey dy [chkchol] ~~oteody okeol ~daiin okeey okeey ~daiin
+  Рецепт f115v.11: ~~chor [shorail] chodaiin ~chol [chkchol] ~~qotchy ~qotchy ~opchedy ~qotar
+
+МОСТ #075: [chopcho] <---> [chopchy] [d=1 (chopcho <-> chopchy)]
+  Аптека (ТЕКСТ) f96r.9 (Л:7 Ц:2 К:2 | Сух:1 Гор:1 Нар:5): ~~dar sheo ~chody [shokocfhy] [chopcho] ~dor
+  Рецепт f106v.1: ~~shedy ~~oiin [opaiiral] [oteodaiin] [chopchy] ~otar kar [alalor] aiin ~al kar
+  Рецепт f106v.26: tar air [kshdain] okal chdy lchedy ~shar [chopchy] ~otchey ~~ar ~opchedy
+
+МОСТ #076: [otchodor] <---> [otchodar] [d=1 (otchodor <-> otchodar)]
+  Аптека (ТЕКСТ) f96r.10 (Л:7 Ц:2 К:2 | Сух:1 Гор:1 Нар:5): ~~otchol [shocthody] ~shckhy [otchodor] cho
+  Рецепт f106r.24: ~~dshedy qokchedy [lkechor] [otchodar] cho ~oky chedar otaiin [chkchedaram]
+
+МОСТ #077: [saroshy] <---> [aroshy] [d=1 (saroshy <-> aroshy)]
+  Аптека (ТЕКСТ) f99r.16 (Л:14 Ц:9 К:4 | Сух:0 Гор:2 Нар:8): [saroshy] shor s shor sheol [kolsheol] ~qokol [sholkol] ~chol ~~chor
+  Рецепт f113v.4: [fchoctheody] [keeodar] oteedy ~chedy ~qokchy ~otchey ~~oraiin oteody otaiin ~ol [aroshy]
+
+МОСТ #078: [oparal] <---> [opalal] [d=1 (oparal <-> opalal)]
+  Аптека (ЯРЛЫК) f99r.19 (Л:14 Ц:9 К:4 | Сух:0 Гор:2 Нар:8): [oparal]
+  Рецепт f108r.35: [pychory] opchey ~okeol ~char shedy ~qokchdy [opalal] cheedy ~~qokchdy ~opchedy
+
+МОСТ #079: [oparal] <---> [ofaral] [d=1 (oparal <-> ofaral)]
+  Аптека (ЯРЛЫК) f99r.19 (Л:14 Ц:9 К:4 | Сух:0 Гор:2 Нар:8): [oparal]
+  Рецепт f113v.36: [ofaral] ~okaiin okar ~okeedy ~shedy qokeedy otchey ~s chedy ~sho ~~otam
+
+МОСТ #080: [cheeokeey] <---> [cheokeey] [d=1 (cheeokeey <-> cheokeey)]
+  Аптека (ТЕКСТ) f99r.43 (Л:14 Ц:9 К:4 | Сух:0 Гор:2 Нар:8): daiin [cheeokeey] ~checkhy dor oldy sheey ~keedy ~okeey s aiin ~ol
+  Рецепт f104r.19: ~taiin ~char otar ~sho qotar ~olchedy [cheokeey] ~kar ~~otar otor ~~air ~~sho
+  Рецепт f108r.37: tchedy qokey okeey lkeey chedy [cheokeey] qokeey ~chedy al ~lkain ~olkeedy ~dam
+  Рецепт f111r.28: ~qokeol shedy ~qokeol [cheokeey] ~~sheor ~~sheey ~qoteey al dain chedy qotain ~~al
+
+МОСТ #081: [cheeokeey] <---> [cheekeey] [d=1 (cheeokeey <-> cheekeey)]
+  Аптека (ТЕКСТ) f99r.43 (Л:14 Ц:9 К:4 | Сух:0 Гор:2 Нар:8): daiin [cheeokeey] ~checkhy dor oldy sheey ~keedy ~okeey s aiin ~ol
+  Рецепт f108v.44: y shey qol lchey shey ~qokar shey qokeey ~sheey oteey sheey qol [cheekeey] ~~chy
+
+МОСТ #082: [shokeeey] <---> [chokeeey] [d=1 (shokeeey <-> chokeeey)]
+  Аптека (ТЕКСТ) f99v.24 (Л:9 Ц:2 К:3 | Сух:0 Гор:3 Нар:13): [shokeeey] [cholshey] okol qokey ~~okeol oldy
+  Рецепт f115r.33: y cheey qotaiin [chokeeey] chckhey qoky aiin cheey lkeedy oky [chokchaiin]
+
+МОСТ #083: [cholshey] <---> [cholchey] [d=1 (cholshey <-> cholchey)]
+  Аптека (ТЕКСТ) f99v.24 (Л:9 Ц:2 К:3 | Сух:0 Гор:3 Нар:13): [shokeeey] [cholshey] okol qokey ~~okeol oldy
+  Рецепт f113r.11: daiin [cholchey] ~~okchey ~~cheo l sheo ~qokaiin ~shol [keeeol] ~keedy chor chor ~al [laram]
+
+МОСТ #084: [chalsain] <---> [chalkain] [d=1 (chalsain <-> chalkain)]
+  Аптека (ЯРЛЫК) f100r.7 (Л:17 Ц:4 К:2 | Сух:0 Гор:0 Нар:9): [chalsain]
+  Рецепт f111v.23: qokaiin sheckhy qokar [chalkain] ~chckhey ~cheol okaiin qokain cheol daiin ~dam
+
+МОСТ #085: [ykeeodain] <---> [ykeedain] [d=1 (ykeeodain <-> ykeedain)]
+  Аптека (ТЕКСТ) f100r.13 (Л:17 Ц:4 К:2 | Сух:0 Гор:0 Нар:9): ~sheor cthey qokeey oteey [ykeeodain] [rsorarydaiin] daiin [deeomchol]
+  Рецепт f112v.14: sain air [ykeedain] qokeedy chedaiin ~~olkain
+
+МОСТ #086: [tolchd] <---> [solchd] [d=1 (tolchd <-> solchd)]
+  Аптека (ЯРЛЫК) f100v.1 (Л:10 Ц:6 К:0 | Сух:1 Гор:1 Нар:2): [tolchd]
+  Рецепт f104v.6: [solchd] shol sheol qokchy ~qokal l chedy shedy qokain cheedy ~cheo ~opchedy ~qotedy
+
+МОСТ #087: [ctharal] <---> [ctharad] [d=1 (ctharal <-> ctharad)]
+  Аптека (ЯРЛЫК) f100v.13 (Л:10 Ц:6 К:0 | Сух:1 Гор:1 Нар:2): chos [ctharal]
+  Рецепт f113r.40: ~~tar cheey [cheokeol] ~~cheey ~cthey aiin ~cheey [ctharad] ~shey qo ~chey ~~tar
+
+МОСТ #088: [cheokeos] <---> [cheokeol] [d=1 (cheokeos <-> cheokeol)]
+  Аптека (ТЕКСТ) f100v.19 (Л:10 Ц:6 К:0 | Сух:1 Гор:1 Нар:2): sain [cheokeos] ~chckhy ~~chcthy ~keedy ~chor chckhey ~dy
+  Рецепт f113r.40: ~~tar cheey [cheokeol] ~~cheey ~cthey aiin ~cheey [ctharad] ~shey qo ~chey ~~tar
+
+МОСТ #089: [chockhar] <---> [chockhar] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f100v.20 (Л:10 Ц:6 К:0 | Сух:1 Гор:1 Нар:2): ~~cheody [shokeesy] qokeey ~~cheol [saraloaly] cheor ol [chockhar]
+  Рецепт f104r.18: [dcheeokeody] qokain ~qokar or [chockhar] [otalkshedy]
+
+МОСТ #090: [cheokeol] <---> [cheokeol] [ТОЧНЫЙ]
+  Аптека (ТЕКСТ) f100v.21 (Л:10 Ц:6 К:0 | Сух:1 Гор:1 Нар:2): ~~qokal okor ol ~chol ~y [araroy] okar ~~cheal [cheokeol] ~okey
+  Рецепт f113r.40: ~~tar cheey [cheokeol] ~~cheey ~cthey aiin ~cheey [ctharad] ~shey qo ~chey ~~tar
+
+МОСТ #091: [chopcheey] <---> [cholcheey] [d=1 (chopcheey <-> cholcheey)]
+  Аптека (ТЕКСТ) f101r.1 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~cheol sheol ol shey ~~qokol shor ~oteol ~~sheckhy ~qol chear s aiin ~olkeey ~qokeey [chopcheey] ~checkhy ~~checthy ~kchy cheey ~~cheey dal chey
+  Рецепт f108r.20: dain chey qokeedy [cholcheey] ~~lkar okedy
+
+МОСТ #092: [chopcheey] <---> [chpcheey] [d=1 (chopcheey <-> chpcheey)]
+  Аптека (ТЕКСТ) f101r.1 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~cheol sheol ol shey ~~qokol shor ~oteol ~~sheckhy ~qol chear s aiin ~olkeey ~qokeey [chopcheey] ~checkhy ~~checthy ~kchy cheey ~~cheey dal chey
+  Рецепт f114r.24: ~chedaiin ~~dal chor [chpcheey] ~chckhey [cphochy] chos ~aiin ~chey ~~chol ~dair ~chy dair
+
+МОСТ #093: [sheokeey] <---> [cheokeey] [d=1 (sheokeey <-> cheokeey)]
+  Аптека (ТЕКСТ) f101r.6 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~okeol sho shody sho shol ~~okeol ~~chedy [sheokeey] ~sheor ~chckhy chodaiin ~~checkhy ~~cheol s cheol ~ar ~~cheor
+  Рецепт f104r.19: ~taiin ~char otar ~sho qotar ~olchedy [cheokeey] ~kar ~~otar otor ~~air ~~sho
+  Рецепт f108r.37: tchedy qokey okeey lkeey chedy [cheokeey] qokeey ~chedy al ~lkain ~olkeedy ~dam
+  Рецепт f111r.28: ~qokeol shedy ~qokeol [cheokeey] ~~sheor ~~sheey ~qoteey al dain chedy qotain ~~al
+
+МОСТ #094: [sheokeey] <---> [sheekeey] [d=1 (sheokeey <-> sheekeey)]
+  Аптека (ТЕКСТ) f101r.6 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~okeol sho shody sho shol ~~okeol ~~chedy [sheokeey] ~sheor ~chckhy chodaiin ~~checkhy ~~cheol s cheol ~ar ~~cheor
+  Рецепт f111v.2: [sheekeey] cheol keedy ~qokain ~sheckhy qokeol ~~okeedy qokedy qopchedy ~~qokedy chy
+
+МОСТ #095: [sheokeey] <---> [sheokeedy] [d=1 (sheokeey <-> sheokeedy)]
+  Аптека (ТЕКСТ) f101r.6 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~okeol sho shody sho shol ~~okeol ~~chedy [sheokeey] ~sheor ~chckhy chodaiin ~~checkhy ~~cheol s cheol ~ar ~~cheor
+  Рецепт f112r.28: ~sheedy [sheokeedy] qokeedy qokain oteedy chckhy ~otchedy [sharamr]
+
+МОСТ #096: [kolshey] <---> [tolshey] [d=1 (kolshey <-> tolshey)]
+  Аптека (ТЕКСТ) f101r.10 (Л:19 Ц:3 К:8 | Сух:0 Гор:4 Нар:11): ~sho ~~qokeol chol sho ~dor dor chees ~okeol chol dol ~or ~ar ol ~cho ~sho [olcheeol] [kolshey] ~okeol oiin [aiioly]
+  Рецепт f108v.34: [tolshey] ~chey qokeey qotedy [choteechy] qokey ~~olkeedy ~okedy lchedy qokeey
+
+МОСТ #097: [oraram] <---> [raram] [d=1 (oraram <-> raram)]
+  Аптека (ЯРЛЫК) f101v.12 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): [oraram]
+  Рецепт f108v.17: qokeey ~lkeey chedy ~~qokeey sheol tedy ~qokchdy ~~qokeedy ~~dar otal [raram]
+  Рецепт f112v.36: ~tchedy okeey ~oky ~~chedaiin chdy qokeedy cheky ~okedy qotedy [raram]
+  Рецепт f115v.29: ~~lor sheedy qoteedy ~qokchy [lraly] l shey ~sheol shedy ~cheey ~oky [raram]
+
+МОСТ #098: [tolchor] <---> [polchor] [d=1 (tolchor <-> polchor)]
+  Аптека (ТЕКСТ) f101v.19 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): [tolchor] ~~cheor or ody ~chey r ~shey ~ol s oiin ~~sheey otchy ~cho ~~chol chor or ~~chor sy ~~dar ~~okaiin [orolodain]
+  Рецепт f113r.13: [polchor] cheody qotedy [lkeches] l ~~cheol ~~cheol ~lchedy ~qotchy ~lchedy qopchedy ~o
+
+МОСТ #099: [olchdar] <---> [opchdar] [d=1 (olchdar <-> opchdar)]
+  Аптека (ТЕКСТ) f101v.23 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): ~daiin ol ~lor daiin okeey ~qoky ~okeol daiin ~~qoky daiin [olchdar] qokeol dol oraiin ~odaiin [keeols] [rch] [qokeeeor] s ~dy cheor okeey ~chody dar
+  Рецепт f112v.7: [pcheokeey] ~~okeey qoteedy ~~okeey aiin ~oteol [opchdar] ~~otar
+
+МОСТ #100: [olchdar] <---> [okchdar] [d=1 (olchdar <-> okchdar)]
+  Аптека (ТЕКСТ) f101v.23 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): ~daiin ol ~lor daiin okeey ~qoky ~okeol daiin ~~qoky daiin [olchdar] qokeol dol oraiin ~odaiin [keeols] [rch] [qokeeeor] s ~dy cheor okeey ~chody dar
+  Рецепт f113r.14: ~cheo ~lchey l chol ~aiiin ~~qokchedy ~qokchedy ~cheo l ~chedy ~~chckhy [okchdar] al
+  Рецепт f115r.22: ~sheody ~~sho ~chdy dar chedy [okchdar] ~chor cheedy y cheedy ~~qopchedy ~okam
+
+МОСТ #101: [qokeeeor] <---> [qokeeeos] [d=1 (qokeeeor <-> qokeeeos)]
+  Аптека (ТЕКСТ) f101v.23 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): ~daiin ol ~lor daiin okeey ~qoky ~okeol daiin ~~qoky daiin [olchdar] qokeol dol oraiin ~odaiin [keeols] [rch] [qokeeeor] s ~dy cheor okeey ~chody dar
+  Рецепт f115v.26: ~cheedy ~chedy ~cheey ~or al ~~chedy dol [qokeeeos] ~qokeedy qokar ar
+
+МОСТ #102: [teeeol] <---> [teeeo] [d=1 (teeeol <-> teeeo)]
+  Аптека (ТЕКСТ) f101v.24 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): [teeeol] sheol ~qokeol ol ~~cho r ~choky chor ~cheey [daiindaiin] ~cheody cheey [keo] cheol ~daiin ~~cheor cheedy
+  Рецепт f104v.42: [oteedchey] ~~qokeedy ~chal cheedy qoteey sheey [teeeo] dar ~cheey qotain chedy
+
+МОСТ #103: [teeeol] <---> [keeeol] [d=1 (teeeol <-> keeeol)]
+  Аптека (ТЕКСТ) f101v.24 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): [teeeol] sheol ~qokeol ol ~~cho r ~choky chor ~cheey [daiindaiin] ~cheody cheey [keo] cheol ~daiin ~~cheor cheedy
+  Рецепт f113r.11: daiin [cholchey] ~~okchey ~~cheo l sheo ~qokaiin ~shol [keeeol] ~keedy chor chor ~al [laram]
+
+МОСТ #104: [oralar] <---> [aralar] [d=1 (oralar <-> aralar)]
+  Аптека (ТЕКСТ) f101v.26 (Л:18 Ц:6 К:4 | Сух:3 Гор:3 Нар:11): olaiin okeol cheo kol ches sheey ~qokor qokeody cheor ~okeol oiin cheey cthey ~or ~cheey qokeey shol ody cheol [oralar] shey qokar ~ar
+  Рецепт f116r.4: ~~dar shey ~~sheey qol ~daiin chckhy okam chedy oteedy qotar [aralar] y
+
+МОСТ #105: [dykeor] <---> [pykeor] [d=1 (dykeor <-> pykeor)]
+  Аптека (ТЕКСТ) f102r1.15 (Л:8 Ц:0 К:5 | Сух:0 Гор:2 Нар:4): or chol daiin [dykeor] sheey qokeody dor os [ykeeykam]
+  Рецепт f111r.36: ~~qokal ~~shedy pchedy ~qokchedy [pykeor] ~cheey ~qopchedy ~~opchedy ~lchedy ~chal
+
+МОСТ #106: [soeees] <---> [loeees] [d=1 (soeees <-> loeees)]
+  Аптека (ТЕКСТ) f102r2.16 (Л:6 Ц:0 К:4 | Сух:0 Гор:2 Нар:4): ol ~ody cthol [soeees] ~okeody qokeey qotchy [soefchocphy]
+  Рецепт f111v.50: ~saiin ~~qokain okain chey ~qokeey okain chees ar ol [loeees] otain or
+
+МОСТ #107: [soaimy] <---> [soairy] [d=1 (soaimy <-> soairy)]
+  Аптека (ЯРЛЫК) f102v2.2 (Л:4 Ц:4 К:3 | Сух:0 Гор:2 Нар:9): [soaimy]
+  Рецепт f111v.49: [soairy] cheey ~~qokain chal lor sheey qokain okain chey qokain o keey
+
+МОСТ #108: [deeeo] <---> [teeeo] [d=1 (deeeo <-> teeeo)]
+  Аптека (ТЕКСТ) f102v2.19 (Л:4 Ц:4 К:3 | Сух:0 Гор:2 Нар:9): [deeeo] ~~qokeol o [eoy] cheos o l o r o l ~~okeey ain
+  Рецепт f104v.42: [oteedchey] ~~qokeedy ~chal cheedy qoteey sheey [teeeo] dar ~cheey qotain chedy
+
+МОСТ #109: [okockhy] <---> [oqockhy] [d=1 (okockhy <-> oqockhy)]
+  Аптека (ЯРЛЫК) f102v2.28 (Л:4 Ц:4 К:3 | Сух:0 Гор:2 Нар:9): [okockhy]
+  Рецепт f104r.41: qoteey ~qokeol ~~saiin qoty ~qokal lkaiin ~oteedy qokain [oqockhy] dar
+
+МОСТ #110: [keeeos] <---> [ykeeeos] [d=1 (keeeos <-> ykeeeos)]
+  Аптека (ТЕКСТ) f102v2.33 (Л:4 Ц:4 К:3 | Сух:0 Гор:2 Нар:9): ~qokeol sho [keeeos] cheor o s al chos aiiin o ky ~~okaiin
+  Рецепт f111r.14: ~chedar oteey lchey [ykeeeos] aiin ~chear oteedy ~~dam oteey ~pchedy chedy lchedy
+
+МОСТ #111: [keeeos] <---> [keeeol] [d=1 (keeeos <-> keeeol)]
+  Аптека (ТЕКСТ) f102v2.33 (Л:4 Ц:4 К:3 | Сух:0 Гор:2 Нар:9): ~qokeol sho [keeeos] cheor o s al chos aiiin o ky ~~okaiin
+  Рецепт f113r.11: daiin [cholchey] ~~okchey ~~cheo l sheo ~qokaiin ~shol [keeeol] ~keedy chor chor ~al [laram]
+
+МОСТ #112: [qockheor] <---> [qockheos] [d=1 (qockheor <-> qockheos)]
+  Аптека (ТЕКСТ) f102v1.9 (Л:9 Ц:2 К:1 | Сух:0 Гор:1 Нар:4): ~oteody ~cheey qokeol sheky [qockheor] or cheo ~chol ~~qotedy dar
+  Рецепт f115r.3: qol cheol chor ~ol qol chedy [qockheos] ~~chol ~dar ~~otar
+
+МОСТ #113: [opchdard] <---> [opchdar] [d=1 (opchdard <-> opchdar)]
+  Аптека (ЯРЛЫК) f102v1.18 (Л:9 Ц:2 К:1 | Сух:0 Гор:1 Нар:4): [opchdard]
+  Рецепт f112v.7: [pcheokeey] ~~okeey qoteedy ~~okeey aiin ~oteol [opchdar] ~~otar
+
+МОСТ #114: [ykeechody] <---> [ykeeochody] [d=1 (ykeechody <-> ykeeochody)]
+  Аптека (ТЕКСТ) f102v1.22 (Л:9 Ц:2 К:1 | Сух:0 Гор:1 Нар:4): [ykeechody] chodaiin ~qokeol cheol ~qol ~chey oteody ~qokchy
+  Рецепт f115v.2: [ykeeochody] qokeedy ~oteedy qokar ~or chodaiin qokchdy ~char ~qokchdy ~qokal
+

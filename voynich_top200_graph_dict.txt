@@ -1,0 +1,32 @@
+=== ПОЛНЫЙ МАТЕМАТИЧЕСКИЙ СЛОВАРЬ ЯДРА (GRAPH MATCHING НА VOYNICH_HEALED) ===
+
+1. Императив ввода/выдачи (da / recipe) [11 слов]:
+  okeey(395), dain(329), cheo(142), sar(114), olaiin(101), otchedy(86), shar(76), sal(64), oraiin(62), qo(58), ykeedy(58)
+
+2. Стартовый маркер шага (item / tunc) [12 слов]:
+  dair(233), saiin(226), ykeey(117), sain(92), tol(84), sol(83), tar(61), sor(55), taiin(55), pchedy(49), tchedy(42), dshedy(39)
+
+3. Глагол нагрева/варки (coque / distilla) [30 слов]:
+  chedy(787), shedy(578), qokeedy(425), qokain(424), qokedy(334), okain(220), l(197), lchedy(194), qol(191), okeedy(174), qokey(159), qotedy(152), otain(140), qokchedy(131), sheedy(125), lchey(117), qoteedy(112), sheckhy(98), raiin(89), lshedy(89), qopchedy(71), lkeey(68), olkain(67), qotain(66), lkaiin(61), lkeedy(60), kain(45), lkain(45), lkar(42), chl(35)
+
+4. Глагол обработки/растирания (tere / solve) [9 слов]:
+  shey(518), sheey(321), chedaiin(164), qokchdy(128), shckhy(119), checkhy(107), chckhey(66), tedy(49), sheky(42)
+
+5. Сосуд / реторта / смесь (vas / alembicus) [9 слов]:
+  qokeey(544), qokaiin(367), oteedy(199), chedar(164), olchedy(116), olkeedy(110), cheedy(96), olkeey(70), qoteey(55)
+
+6. Жидкость / растворитель (aqua / vinum) [14 слов]:
+  ol(770), otedy(321), qokal(316), okedy(241), keedy(175), opchedy(169), ain(135), qotar(125), qotaiin(96), lor(96), qotal(74), aiiin(71), kedy(55), checthy(50)
+
+7. Растительное сырьё (folium / flos / herba) [67 слов]:
+  daiin(1081), chol(763), or(531), dar(524), s(506), chor(490), y(416), dy(370), chy(368), shol(316), qokchy(275), okeol(249), chody(241), o(236), chodaiin(221), cheor(220), cheody(219), chaiin(213), sho(195), oty(195), otchy(181), qotchy(170), qokol(170), otol(169), cthy(165), shy(157), cho(150), dol(150), shor(143), odaiin(142), qokeol(132), otchol(131), okol(122), oteody(105), oteol(105), shody(102), cthol(98), sheody(93), cheky(88), dor(87), ody(86), otchey(86), kchy(83), otor(82), okeody(78), ykar(75), sheor(75), choky(74), d(69), ykaiin(68), sheo(67), cthey(66), chos(66), cheos(64), choty(63), ckhy(60), cthor(55), qokor(53), qotol(51), kol(50), yteey(48), ytaiin(47), okor(45), qokeody(41), os(38), sy(36), ky(32)
+
+8. Предлог / связка (in / ad / cum / et) [6 слов]:
+  al(433), okal(353), qoky(272), chal(144), qoty(102), cheal(65)
+
+9. Качество / свойство (calidus / siccus) [35 слов]:
+  chey(618), ar(605), aiin(568), cheey(479), cheol(391), dal(388), okaiin(345), otar(340), chdy(306), chckhy(292), oteey(268), char(252), qokar(243), sheol(233), otal(226), otaiin(206), okar(201), oky(184), chcthy(176), r(164), chear(146), okey(121), otey(115), keey(109), kaiin(100), air(94), okchey(81), kar(73), shdy(72), chees(71), oiin(62), shcthy(61), qodaiin(55), ches(55), opchey(48)
+
+10. Целевой терминатор (fiat / finitum / ad) [7 слов]:
+  dam(172), otam(96), am(92), oly(89), oldy(85), lol(76), okam(61)
+
