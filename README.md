@@ -59,11 +59,7 @@ Rather than claiming a sensational "phonetic decryption" (which our own cryptogr
 * `VOYNICH_READER_v105.html` — Offline interactive browser edition (84.00% lexical / 94.92% structural coverage) with search, dosage annotations, 3-way botanical dossiers, and side-by-side `EVA + V92 + Russian` toggle.
 * `VOYNICH_LITERARY_RUSSIAN_v106.txt` — Fluent Russian pharmacopoeial edition of the entire manuscript.
 * `VOYNICH_FULL_TRANSLATED_FINAL_v92.txt` — Token-by-token structural & lexical translation of MS 408 (94.92% structured / 84.00% lexical).
-* `voynich_healed.txt` — Denoised EVA corpus with scribal slips (`d=1, 2`) and fused bigrams resolved (`95.9%` coverage).
-* `voynich_top200_graph_dict.txt` — 10-class functional dictionary built via topological graph matching.
-* `voynich_herbal_atlas.txt` — Blind humoral classification of all 118 herbal folios (`f1r–f66v`).
-* `voynich_true_roots.txt` & `voynich_atoms_classified.txt` — Stripped root families and syntactic roles for rare anchors.
-* `voynich_pharma_catalog_decoded.txt` — Trilingual (Latin / North Italian / Early New High German) consonant-skeleton catalog of pharmaceutical labels (`f88r–f102v`).
+* `/legacy_v1` — Archived v1.0 prototypes.
 * `/scripts` — Python scripts for corpus denoising, graph matching, triangulation, and translation.
 
 ### Reproducibility & Zero Dependencies
@@ -131,11 +127,7 @@ python scripts/null_model_test.py
 * `VOYNICH_READER_v105.html` — Интерактивная офлайн HTML-книга (84.00% лексики / 94.92% структуры) с поиском, разметкой порций, 3-сторонними досье растений и переключателем `EVA + V92 + Русский`.
 * `VOYNICH_LITERARY_RUSSIAN_v106.txt` — Связный литературно-фармакопейный перевод всего манускрипта на русском языке.
 * `VOYNICH_FULL_TRANSLATED_FINAL_v92.txt` — Пословный структурно-лексический перевод всего корпуса MS 408 (94.92% разметки / 84.00% лексики).
-* `voynich_healed.txt` — Очищенный корпус с исправленными описками писца (`d=1, 2`) и расклеенными биграммами (`95.9%` покрытия).
-* `voynich_top200_graph_dict.txt` — 10-классовый функциональный словарь ядра (результат выравнивания графов).
-* `voynich_herbal_atlas.txt` — Слепой гуморальный атлас всех 118 страниц Травника (`f1r–f66v`).
-* `voynich_true_roots.txt` и `voynich_atoms_classified.txt` — Реестр неразложимых корней и синтаксическая классификация редких якорей.
-* `voynich_pharma_catalog_decoded.txt` — Трёхъязычный (латынь / североитальянский / средневерхненемецкий) каталог ярлыков Аптеки (`f88r–f102v`).
+* `/legacy_v1` — Архив черновых прототипов v1.0.
 * `/scripts` — Python-скрипты для очистки корпуса, графового анализа, триангуляции и перевода.
 
 *Примечание: исходный файл транскрипции (`ZL_ivtff_2b.txt`) в репозитории не размещается; актуальную версию можно скачать на сайте Рене Цандбергена [voynich.nu](https://voynich.nu).*
