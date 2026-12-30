@@ -22,11 +22,11 @@ Rather than claiming a sensational "phonetic decryption" (which our own cryptogr
    ![Null Model Comparison](null_model_chart.png)
 
    * Because MS 408 has almost no strikethroughs or erasures, all **8,058 unique EVA forms** were traditionally treated as separate words.
-   * Assuming the scribe wrote cleanly on expensive vellum without fixing minor slips ($d \le 2$), vowel fluctuations (`o/e`, `i/ii`), and missing spaces, **95.9% of all 38,350 tokens** collapse into **200 base operators (54.0%)**, scribal variations with strong page-level motor inertia (**38.8%**), and fused word pairs (**3.1%**).
+   * Assuming the scribe wrote cleanly on expensive vellum without fixing minor slips ($d \le 2$), vowel fluctuations (`o/e`, `i/ii`), and missing spaces, **95.9% of all 38,266 tokens** collapse into **200 base operators (54.0%)**, scribal variations with strong page-level motor inertia (**38.8%**), and fused word pairs (**3.1%**).
    * The remaining **4.1%** (`1,511` unique terms) represent pure content anchors (plants, roots, vessels, and targets).
 
 2. **Internal Grammar & Line Mechanics:**
-   * **Single-Gallows Rule (`97.65%`):** Words almost strictly contain at most one gallows character (`k, t, p, f`) as their structural core.
+   * **Single-Gallows Rule (`95.32%` post-degluing):** Words almost strictly contain at most one gallows character (`k, t, p, f`) as their structural core.
    * **Bench-Shifting (`-dy` $\rightarrow$ `-y`):** Adding a bench ligature (`ckh, cth, cph, cfh`) shifts words from procedural/verbal (`-dy`) to stative/qualitative (`-y` in `71.0%` of cases).
    * **Word Repetition as Numbers:** With no digits in the script, quantities ($\times 2, \times 3$) are written via direct repetition (`chol chol` — 47 times; `chol chol chol` — 5 times).
    * **Horizontal Micro-Cycle (1,705 long lines):** Every line acts as a directional process from left to right: *Input/Mixing (`qo-`, `daiin`)* $\rightarrow$ *Heating/Reaction (`-edy`)* $\rightarrow$ *Output to Receiver & End (`ot-`, `-am`)*.
@@ -37,7 +37,7 @@ Rather than claiming a sensational "phonetic decryption" (which our own cryptogr
 
 4. **Codicological & Visual Parallels (`BSB Clm 28531` & `f116v`):**
    * Layout and botanical motifs align closely with the 15th-century North Italian herbal **BSB Clm 28531** (Munich), including *Nenufar* (`f2v`), *Aristolochia* with a dragon (`f25v`), and balsam trees in walled fortresses.
-   * Cross-section triangulation mapped **284 bridges** connecting Herbal illustrations, Pharma jar/root labels (`f88r–f102v`), and Starred Recipes (`f103r–f116r`), supported by the Early New High German distillation note on `f116v` (*valsch vbren so nim...*).
+   * Cross-section triangulation mapped **284 raw token overlaps**, refined in v2.0 into **35 specific Pharma-to-Recipe links** and **22 verified 3-way botanical dossiers** connecting Herbal illustrations, Pharma jar/root labels (`f88r–f102v`), and Starred Recipes (`f103r–f116r`), supported by the Early New High German distillation note on `f116v` (*valsch vbren so nim...*).
 
 5. **Full Corpus Structural & Lexical Translation (`94.92%` / `84.00%`):**
    * Across all **38,266 tokens** (`ZL_ivtff_2b.txt`), **36,323 tokens (94.92%)** are resolved into exact grammatical/functional frames and **32,142 tokens (84.00%)** receive direct or compositional translation (`VOYNICH_FULL_TRANSLATED_FINAL_v92.txt` & `VOYNICH_LITERARY_RUSSIAN_v106.txt`).
@@ -94,11 +94,11 @@ python scripts/null_model_test.py
 1. **Ключ «неотредактированных описок писца» (декомпозиция 95.9% текста):**
    * **Контрольный тест на нулевой модели (`scripts/null_model_test.py`):** прогон того же сжатия ($d \le 2$ к Топ-200 слов) на случайно перемешанном тексте с сохранением длин слов и частот символов сжимает лишь **42.10%** токенов против **92.99%** в реальном MS 408 (**+50.89%** чистого структурного сигнала).
    * Из-за отсутствия зачёркиваний на дорогом пергаменте все **8 058 уникальных словоформ EVA** традиционно считались отдельными словами.
-   * Учёт неисправленных описок ($d \le 2$), колебаний гласных (`o/e`, `i/ii`) и слитных пар слов сжимает **95.9% всех 38 350 токенов** до ядра из **200 базовых операторов (54.0%)**, скрибальных вариаций с эффектом моторной инерции (**38.8%**) и слитных биграмм (**3.1%**).
+   * Учёт неисправленных описок ($d \le 2$), колебаний гласных (`o/e`, `i/ii`) и слитных пар слов сжимает **95.9% всех 38 266 токенов** до ядра из **200 базовых операторов (54.0%)**, скрибальных вариаций с эффектом моторной инерции (**38.8%**) и слитных биграмм (**3.1%**).
    * Оставшиеся **4.1%** (`1 511` уникальных слов) образуют чистые предметные якоря.
 
 2. **Внутренняя грамматика и механика строки:**
-   * **Закон «одной виселицы» (`97.65%`):** в одном слове встречается не более одного высокого символа (`k, t, p, f`) в роли структурного ядра.
+   * **Закон «одной виселицы» (`95.32%` после расклейки биграмм):** в одном слове встречается не более одного высокого символа (`k, t, p, f`) в роли структурного ядра.
    * **Переключение «скамеечкой» (`-dy` $\rightarrow$ `-y`):** добавление лигатуры-«скамеечки» (`ckh, cth, cph, cfh`) переводит слово из глагольного класса (`-dy`) в качественный (`-y` в `71.0%` случаев).
    * **Повтор слова вместо цифр:** при отсутствии цифр кратность ($\times 2, \times 3$) передаётся прямым повтором слова (`chol chol` — 47 раз, `chol chol chol` — 5 раз).
    * **Горизонтальный микро-цикл (1 705 длинных строк):** каждая строка работает как направленный технологический вектор слева направо: *Ввод/Смесь (`qo-`, `daiin`)* $\rightarrow$ *Нагрев/Реакция (`-edy`)* $\rightarrow$ *Отвод в приёмник и финал (`ot-`, `-am`)*.
@@ -109,7 +109,7 @@ python scripts/null_model_test.py
 
 4. **Кодикологические параллели (`BSB Clm 28531` и лист `f116v`):**
    * Выявлена прямая художественная и композиционная связь с североитальянским травником XV века **BSB Clm 28531** (Мюнхен): кувшинка *Nenufar* (`f2v`), аристолохия с драконом (`f25v`), бальзамные сады в крепостях.
-   * Перекрёстная триангуляция выявила **284 сквозных моста** между Травником, Аптекой (`f88r–f102v`) и Рецептами (`f103r–f116r`), подтверждённых ранненововерхненемецкой глоссой о перегонке на `f116v` (*valsch vbren so nim...*).
+   * Перекрёстная триангуляция выявила **284 общих пересечения**, очищенных в v2.0 до **35 специфических связей Аптека–Рецепты** и **22 строгих 3-сторонних досье** между Травником, Аптекой (`f88r–f102v`) и Рецептами (`f103r–f116r`), подтверждённых ранненововерхненемецкой глоссой о перегонке на `f116v` (*valsch vbren so nim...*).
 
 5. **Сплошной структурный и лексический перевод всего манускрипта (`94.92%` / `84.00%`):**
    * Из **38 266 токенов** (`ZL_ivtff_2b.txt`) **36 323 токена (94.92%)** распределены по точным грамматическим ролям, а **32 142 токена (84.00%)** получили прямой или композиционный перевод (`VOYNICH_FULL_TRANSLATED_FINAL_v92.txt` и связный русский текст `VOYNICH_LITERARY_RUSSIAN_v106.txt`).
