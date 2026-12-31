@@ -1,6 +1,8 @@
 import sys
 if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
 #!/usr/bin/env python3
+# Copyright (c) 2026 Andrey Balashov (@xetland1)
+# Code licensed under MIT; text, translations, and datasets licensed under CC BY 4.0.
 """
 02_missing_folios_reconstruction.py (Release v3.0) — Forensic Reconstruction of Missing Bifolia (f109r-f110v, f59r-f64v)
 Part of Voynich Structural-Functional Model v3.0 (Uncorrected Scribal Error Key + 17 XV c. Sources -> 100% V134).

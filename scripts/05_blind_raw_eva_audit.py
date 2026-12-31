@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Copyright (c) 2026 Andrey Balashov (@xetland1)
+# Code licensed under MIT; text, translations, and datasets licensed under CC BY 4.0.
 r"""
 05_blind_raw_eva_audit.py (v3.4 — Publication-Ready Reviewer Benchmark)
 

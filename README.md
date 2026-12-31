@@ -2,7 +2,7 @@
 
 **Русская версия описания ниже / Russian version below**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25799673.svg)](https://doi.org/10.5281/zenodo.25799673) ![Release](https://img.shields.io/badge/Release-v3.0-8b2e1d) ![Coverage](https://img.shields.io/badge/Corpus_Coverage-100.000%25_(38%2C266_tokens)-2e7d32) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25799673.svg)](https://doi.org/10.5281/zenodo.25799673) ![Release](https://img.shields.io/badge/Release-v3.0-8b2e1d) ![Coverage](https://img.shields.io/badge/Corpus_Coverage-100.000%25_(38%2C266_tokens)-2e7d32) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
 
 ## 1. Core Conclusions & Historical Findings
 
@@ -125,3 +125,6 @@
 - `reports/` — статистические матрицы верификации, тематический указатель и архитектурный разбор раздела `RECIPES`.
 
 Author: Andrey Balashov (@xetland1), 2026
+
+---
+© 2026 Andrey Balashov (@xetland1). Text, translations, and datasets licensed under **CC BY 4.0**. Code licensed under **MIT**.

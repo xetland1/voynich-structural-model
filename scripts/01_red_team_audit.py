@@ -1,6 +1,8 @@
 import sys
 if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
 #!/usr/bin/env python3
+# Copyright (c) 2026 Andrey Balashov (@xetland1)
+# Code licensed under MIT; text, translations, and datasets licensed under CC BY 4.0.
 """
 01_red_team_audit.py (Release v3.0) — Red-Team Statistical & Cryptographic Audit on 100% Corpus V134
 Part of Voynich Structural-Functional Model v3.0 (Uncorrected Scribal Error Key + 17 XV c. Sources -> 100% V134).
