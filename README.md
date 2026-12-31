@@ -51,6 +51,9 @@
 - **Placebo Scrambled Control (200 shuffles):** Drops below threshold to **`Z = +2.46`** — **PASS**.
 - **Zipf's Law Distribution:** Log-log regression across `2,210` unique forms = **`r = -0.9780`** — **PASS**.
 
+
+- **Blind Raw-EVA Folio-Disjoint Benchmark (`scripts/05_blind_raw_eva_audit.py`, v3.4):** Within-Currier-B folio-disjoint classifier (Quire 13 vs Quire 20, odd vs even folio numbers, top-20 words excluded, `N=21` test pages) achieves **`ROC-AUC = 1.0000`** (`F1 = 0.947`, `Precision = 1.000`, `Recall = 0.900`, Fisher exact `p = 0.000034`, Phipson-Smyth `perm p = 0.0010`), with `18/33` unsupervised discriminators matching classic `qo-/-ol/-dy` forms. Synthetic cipher benchmark confirms large power on known recipes with 15% scribal slips (`Cohen's h = 1.3736`, `+40.20 pp`) vs zero signal on random order (`h = 0.0085`), while honestly bounding pure 2-char edge morphology without lexicon (`h = 0.0409`, negligible).
+
 ## 4. Files in Release v3.0
 
 - `VOYNICH_ILLUSTRATED_BOOK_v168.html` — Offline 4-column interactive HTML edition with Yale Beinecke MS 408 scans (`scans/`), section filters, and search.
@@ -109,6 +112,9 @@
 - **Синтаксический порядок рецепта (200 шаффлов):** каноническая последовательность стадий в `RECIPES` = **`68.34%` vs `65.22%` (`Z = +7.58`)** — **PASS**.
 - **Плацебо-контроль на перемешанном словаре (200 шаффлов):** сигнал падает ниже порога до **`Z = +2.46`** — **PASS**.
 - **Закон Ципфа:** корреляция `log(rank)` vs `log(freq)` по `2 210` уникальным формам = **`r = -0.9780`** — **PASS**.
+
+
+- **Слепой бенчмарк по сырому EVA без словаря (`scripts/05_blind_raw_eva_audit.py`, v3.4):** Классификатор на независимых листах строго внутри языка Currier B (Quire 13 против Quire 20, сплит по нечётным/чётным номерам фолио без топ-20 слов корпуса, `N=21`) достигает **`ROC-AUC = 1.0000`** (`F1 = 0.947`, `Precision = 1.000`, `Recall = 0.900`, точный критерий Фишера `p = 0.000034`, поправка Фипсона–Смита `perm p = 0.0010`), при этом `18/33` аффиксов совпадают с классическими формами `qo-/-ol/-dy`. Синтетический контроль подтверждает высокую мощность на известном рецептурном тексте с 15% описок (`Cohen's h = 1.3736`, `+40.20 п.п.`) и ноль на случайном порядке (`h = 0.0085`), честно фиксируя границу применимости безсловарных 2-символьных краёв слов (`h = 0.0409`).
 
 ## 4. Состав релиза v3.0
 
