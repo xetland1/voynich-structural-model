@@ -2,7 +2,7 @@
 
 **Русская версия описания ниже / Russian version below**
 
-[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.25868162-1e40af)](https://doi.org/10.5281/zenodo.25868162) [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25882297-blue)](https://doi.org/10.5281/zenodo.25882297) ![Release](https://img.shields.io/badge/Release-v4.0-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B6.92_sigma_(p%3D2.27e--12)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
+[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.25882528-1e40af)](https://doi.org/10.5281/zenodo.25882528) [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25882297-blue)](https://doi.org/10.5281/zenodo.25882297) ![Release](https://img.shields.io/badge/Release-v4.1-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B6.92_sigma_(p%3D2.27e--12)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
 
 ## 1. Core Scientific Findings (Release v4.1)
 
@@ -221,7 +221,7 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 If you use this reconstruction, corpus, or verification suite in your research, please cite:
 
 * **Preprint (Monograph v4.0):**  
-  Balashov, A. (2027). *Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium* (Version 4.0). Zenodo. DOI: `10.5281/zenodo.25868162` (doi.org/10.5281/zenodo.25868162)
+  Balashov, A. (2027). *Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium* (Version 4.0). Zenodo. DOI: `10.5281/zenodo.25882528` (doi.org/10.5281/zenodo.25882528)
 
 * **Software & Aligned Datasets (Release v4.0):**  
-  Balashov, A. (2027). *voynich-structural-model: Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408* (Release v4.0). Zenodo. DOI: `10.5281/zenodo.25868081` (doi.org/10.5281/zenodo.25868081)
+  Balashov, A. (2027). *voynich-structural-model: Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408* (Release v4.0). Zenodo. DOI: `10.5281/zenodo.25882297` (doi.org/10.5281/zenodo.25882297)
