@@ -1,10 +1,10 @@
-# Structural, Distributional, and Codicological Analysis of Beinecke MS 408 (The Voynich Manuscript) — Release v4.1
+# Structural, Distributional, and Codicological Analysis of Beinecke MS 408 (The Voynich Manuscript) — Release v4.2
 
 **Русская версия описания ниже / Russian version below**
 
-[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.25882528-1e40af)](https://doi.org/10.5281/zenodo.25882528) [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25882297-blue)](https://doi.org/10.5281/zenodo.25882297) ![Release](https://img.shields.io/badge/Release-v4.1-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B7.86_sigma_(p%3D2.00e--15)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
+[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.25882528-1e40af)](https://doi.org/10.5281/zenodo.25882528) [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25882297-blue)](https://doi.org/10.5281/zenodo.25882297) ![Release](https://img.shields.io/badge/Release-v4.2-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B7.86_sigma_(p%3D2.00e--15)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
 
-## 1. Core Scientific Findings (Release v4.1)
+## 1. Core Scientific Findings (Release v4.2)
 
 1. **Genre & Purpose — Tachygraphic Apothecary Compendium (`Padua — Ulm — Augsburg, ca. 1440–1485`):** Beinecke MS 408 is **not an alphabetic substitution cipher**, but a practical bilingual **Latin–Early New High German** workshop manual of an apothecary-distiller recorded in a compact tachygraphic/notational abbreviation system (*Notational Formulary*, yielding true stroke-collapsed entropy $H_2 = 2.522$ bits/grapheme across 227 surviving folios, 329 paragraphs, and 521 segmented prescriptions):
    - **Section I (`f1r–f66v`, Herbal):** Plant organs (*root, leaf, flower, bark*) and warm/cold extraction rules, visually indexed by full-page botanical plates.
@@ -20,7 +20,7 @@
    - **Tier 4a — Irreducible Atomic Floor (`3` tokens = `0.008%`):** `ycphko@f52r.1`, `pofochey@f20v.1`, `tdokchcfhy@f52r.1`. Zero `ED=1` in 1.66M-word historical dictionary, zero compound splits, zero concatenation matches, zero substring matches, no ZL uncertainty flags. Not translated.
    - **Tier 4b — Diagram Sigils (`2` tokens = `0.005%`):** `yf@f57v.4`, `vo@f57v.4`. 2-letter pairs on circular diagram `f57v`; constituents `f` (`10`) and `v` (`9`) occur almost exclusively on `f57v`. Not text words. Not translated.
    - **Tier 4c — Candidate Variants (`4` tokens = `0.011%`):** `peshy@f26v.9`, `toeoky@f9r.2`, `oaorar@f16v.13`, `opailo@f114r.11`. `ED=2` corpus neighbors (`shy` 100, `oky` 101, `orar` 8, `opal` 8/19); `0–6` `ED=1` hits in books. Do **not** survive null baseline (`mean 1.64, median 0, p90=6`) — presented as probable variants, not proof.
-   - *Note on `v3.0 → v4.0` Tier 1 change:* `v3.0` reported `Tier 1 = 86.14%` because it included `d=1` scribal variants. `v4.0/v4.1` mutual-exclusion ablation separates them: `59.22%` pure attested + `20.33%` `ED=1` = `79.55%` direct+; plus `18.01%` morphology = `97.55%` lexically grounded; plus Tier 4 = `100%`.
+   - *Note on `v3.0 → v4.0` Tier 1 change:* `v3.0` reported `Tier 1 = 86.14%` because it included `d=1` scribal variants. `v4.0/v4.2` mutual-exclusion ablation separates them: `59.22%` pure attested + `20.33%` `ED=1` = `79.55%` direct+; plus `18.01%` morphology = `97.55%` lexically grounded; plus Tier 4 = `100%`.
 3. **Resolution of "Currier Languages A & B" & Lisa Fagin Davis's 5 Scribal Hands:** Currier A (`f1–f66`) and Currier B (`f75–84`, `f103–116`) are two functional registers of one bilingual pharmacopoeia (cold infusions vs. continuous steam distillation: thermal `-ee-` rises from `5.91%` to `16.38%`, `-edy` from `4.06%` to `18.70%`). **Within-scribe tracking** is consistent with unified authorship, showing that **Scribe 1 (Hand 1)** shifts from `4.49%` `-ee-` in Herbal A to `11.77%` `-ee-` in Pharma Jars (`2.6x`), ruling out scribal-habit artifacts.
 4. **Codicological Inference of All 14 Lost Folios (28 Pages):** Forensic collation and triangulation across 186 historical texts infer all 5 physical lacunae by structural continuity (quire gap, `93.9%` attestation in compendia; consistent with *Plantago*/*Urtica*/*Artemisia* — **not proven**; *no missing folio text is claimed, inference only*): `f12r–f12v` (spring herbs), `f59r–f64v` (head-to-toe disease index *Tabula aegritudinum*, `93.9%` attestation), `f74r–f74v` (winter zodiac *Capricornus/Aquarius* & weight table), `f91–92/f97–98` (exotic resins/minerals, `72.7%` attestation), and `f109r–f110v` (rectification peak, *squilla*, *valeriana*, *peucedanum*, *collyria*, `56.1%` attestation). **Lacuna position map (`14_lacuna_position_map.py`):** `ycphko@f52r` and `tdokchcfhy@f52r` appear `7` folios *before* `f59–f64` (largest lacuna), while `pofochey@f20v` appears `8` folios *after* `f12` (smallest lacuna); forward-reference hypothesis is consistent for `2/3` and inconsistent for `1/3` (`n=3` → **not significant**, $p \approx 0.5$).
 5. **Foundational v1/v2 Pillars Integrated into v4.0:** The **"Uncorrected Scribal Error on Expensive Vellum"** hypothesis (`+50.89%` collapse over character-shuffled null baseline, see `null_model_chart.png`), the **Single-Gallows Rule** (`98.99%`), and codicological parallels with North Italian herbal **BSB Clm 28531**.
@@ -79,7 +79,7 @@ To maintain strict scientific falsifiability, we explicitly document the boundar
 - **ED=1-to-Books Null Baseline:** Random baseline yields `mean 1.64, median 0, p90 = 6, max 38`. Candidate tokens (`0–6` `ED=1` hits) fall within `p90` and are **not statistically significant**.
 - **ZL Transcription Flag Audit (`ZL_ivtff_2b.txt`):** Checked via `11_relaxed_compound_and_zl_check.py` — zero uncertainty flags (`?`, `{}`, `[]`) on the `3` irreducible tokens or `4` candidates; all are clean readings.
 
-## 5. Repository Structure & Reproducibility (Release v4.1)
+## 5. Repository Structure & Reproducibility (Release v4.2)
 
 - `VOYNICH_ACADEMIC_MONOGRAPH_v4.md` & `.html` — Camera-ready academic monograph (ready for PDF export).
 - `VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html` — Interactive English-first illustrated encyclopedia with **998 citations (339 unique pages)**, botanical ID cards, `Core Apparatus Glossary (15 selected terms)`, lacunae inferences by structural continuity, and an optional Russian column toggle.
@@ -110,9 +110,9 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 ---
 ---
 
-# Структурно-дистрибутивный и кодикологический анализ Манускрипта Войнича (MS 408) — Релиз v4.1
+# Структурно-дистрибутивный и кодикологический анализ Манускрипта Войнича (MS 408) — Релиз v4.2
 
-## 1. Главные научные выводы релиза v4.1
+## 1. Главные научные выводы релиза v4.2
 
 1. **Жанр и назначение — цеховой тахиграфический компендиум (`Падуя — Ульм — Аугсбург, ок. 1440–1485 гг.`):** Beinecke MS 408 является **не алфавитным шифром**, а практическим двуязычным **латинско-ранненововерхненемецким** справочником аптекаря-дистиллятора, записанным компактной системой профессиональных сокращений и логограмм (*Notational Formulary*, истинная пографемная энтропия $H_2 = 2.522$ бита/графему; 227 сохранившихся листов, 329 абзацев, 521 выделенная пропись):
    - **Раздел I (`f1r–f66v`, Травник):** органы растений (*корень, лист, цветок, кора*) и правила холодной/тёплой экстракции с визуальной индексацией по рисункам.
@@ -128,7 +128,7 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
    - **Уровень 4a — Неразложимый атомарный предел (`3` токена = `0.008%`):** `ycphko@f52r.1`, `pofochey@f20v.1`, `tdokchcfhy@f52r.1`. Нулевые совпадения `ED=1` в словаре на 1.66 млн слов, ноль составных разбиений, конкатенаций и подстрок, отсутствие флагов неопределённости ZL. Не переводятся.
    - **Уровень 4b — Знаки круговой схемы (`2` токена = `0.005%`):** `yf@f57v.4`, `vo@f57v.4`. Двухбуквенные индексные пары на круговой схеме `f57v`; знаки `f` (`10`) и `v` (`9`) встречаются почти исключительно на `f57v`. Не текстовые слова. Не переводятся.
    - **Уровень 4c — Кандидатные варианты (`4` токена = `0.011%`):** `peshy@f26v.9`, `toeoky@f9r.2`, `oaorar@f16v.13`, `opailo@f114r.11`. Соседи `ED=2` в корпусе (`shy` 100, `oky` 101, `orar` 8, `opal` 8/19); `0–6` совпадений `ED=1` в книгах. **Не** преодолевают нулевой базовый уровень (`mean 1.64, median 0, p90=6`) — приводятся как вероятные варианты, а не доказательство.
-   - *Примечание о переходе `v3.0 → v4.0` для Уровня 1:* В `v3.0` указывалось `Tier 1 = 86.14%`, так как писцовые варианты `d=1` включались в прямой охват. Взаимоисключающая абляция в `v4.0/v4.1` разделяет их: `59.22%` чистых прямых якорей + `20.33%` `ED=1` = `79.55%` прямых форм; плюс `18.01%` морфологии = `97.55%` лексически обоснованных токенов; плюс Уровень 4 = `100%`.
+   - *Примечание о переходе `v3.0 → v4.0` для Уровня 1:* В `v3.0` указывалось `Tier 1 = 86.14%`, так как писцовые варианты `d=1` включались в прямой охват. Взаимоисключающая абляция в `v4.0/v4.2` разделяет их: `59.22%` чистых прямых якорей + `20.33%` `ED=1` = `79.55%` прямых форм; плюс `18.01%` морфологии = `97.55%` лексически обоснованных токенов; плюс Уровень 4 = `100%`.
 3. **Решение загадки Currier A/B и контроль 5 писцов Лизы Фейгин Дэвис:** Слои Currier A (`f1–f66`) и Currier B (`f75–84`, `f103–116`) — это два технологических регистра одной грамматики (холодное настаивание против непрерывной паровой дистилляции: маркер жара `-ee-` вырастает с `5.91%` до `16.38%`, `-edy` — с `4.06%` до `18.70%`). Внутрипочерковый контроль согласуется с единым авторством и показывает, что **один и тот же Писец 1 (`Hand 1`)** переключается с `4.49%` `-ee-` в Травнике на `11.77%` `-ee-` в Аптеке (`2.6x`), опровергая гипотезу о «разных диалектах писцов».
 4. **Консервативная статистическая значимость (тест Коши) и реконструкция утрат:** По 8 независимым осям проверки, включая безсловарный Red-Team контроль против решётки Кардано ($\cos = 0.261$ против $0.050$, превосходство `5.2x`), независимый от корреляции тест объединения Коши (Liu & Xie 2020) даёт **$Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$)**. Кодикологический вывод по структурной непрерывности (разрывы тетрадей, `93.9%` встречаемости в компендиумах; согласуется с *Plantago*/*Urtica*/*Artemisia* — **не доказано**; *текст утраченных листов не заявляется, только структурный вывод*) охватывает все **14 утраченных листов (28 страниц)**: `f12r–f12v`, `f59r–f64v` (*Tabula aegritudinum*, `93.9%` источников), `f74r–f74v`, `f91–92/f97–98` (`72.7%`) и `f109r–f110v` (`56.1%`). **Карта позиций относительно лакун (`14_lacuna_position_map.py`):** `ycphko@f52r` и `tdokchcfhy@f52r` стоят за `7` листов *до* `f59–f64` (крупнейшая лакуна), а `pofochey@f20v` — через `8` листов *после* `f12`; гипотеза прямой отсылки согласуется для `2/3` и не согласуется для `1/3` (`n=3` → **статистически незначимо**, $p \approx 0.5$).
 5. **Интеграция фундаментальных опор v1/v2:** Гипотеза о **«неотредактированных описках писца на дорогом пергаменте»** (`+50.89%` над нулевой моделью, `null_model_chart.png`), **правило «одной виселицы»** (`98.99%`) и параллели с мюнхенским травником **BSB Clm 28531**.
@@ -186,7 +186,7 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 - **Нулевой базовый уровень `ED=1` по книгам:** Нулевое распределение даёт `mean 1.64, median 0, p90 = 6, max 38`. Кандидатные токены (`0–6` совпадений `ED=1`) укладываются в `p90` и **не являются статистически значимыми**.
 - **Проверка флагов транскрипции `ZL_ivtff_2b.txt`:** Скриптом `11_relaxed_compound_and_zl_check.py` подтверждено отсутствие флагов неопределённости (`?`, `{}`, `[]`) у всех `3` неразложимых токенов и `4` кандидатов.
 
-## 5. Состав репозитория и воспроизводимость (Релиз v4.1)
+## 5. Состав репозитория и воспроизводимость (Релиз v4.2)
 
 - `VOYNICH_ACADEMIC_MONOGRAPH_v4.md` и `.html` — готовая к публикации научная монография (подготовлена для экспорта в PDF).
 - `VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html` — интерактивная англоязычная иллюстрированная энциклопедия с **998 сносками (339 уникальных страниц инкунабул)**, ботаническими карточками, глоссарием `Core Apparatus Glossary (15 selected terms)`, выводом по 5 лакунам и переключателем русской колонки.
@@ -224,8 +224,8 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 
 If you use this reconstruction, corpus, or verification suite in your research, please cite:
 
-* **Preprint (Monograph v4.1):**  
-  Balashov, A. (2027). *Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium* (Version 4.1). Zenodo. DOI: `10.5281/zenodo.25882528` (doi.org/10.5281/zenodo.25882528)
+* **Preprint (Monograph v4.2):**  
+  Balashov, A. (2027). *Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium* (Version 4.2). Zenodo. DOI: `10.5281/zenodo.25882528` (doi.org/10.5281/zenodo.25882528)
 
-* **Software & Aligned Datasets (Release v4.1):**  
-  Balashov, A. (2027). *voynich-structural-model: Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408* (Release v4.1). Zenodo. DOI: `10.5281/zenodo.25882297` (doi.org/10.5281/zenodo.25882297)
+* **Software & Aligned Datasets (Release v4.2):**  
+  Balashov, A. (2027). *voynich-structural-model: Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408* (Release v4.2). Zenodo. DOI: `10.5281/zenodo.25882297` (doi.org/10.5281/zenodo.25882297)

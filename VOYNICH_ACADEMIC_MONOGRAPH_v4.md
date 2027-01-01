@@ -1,7 +1,7 @@
 # Structural, Distributional, and Codicological Analysis of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium
 
 **Author:** Andrey Balashov (`@xetland1`)  
-**Release:** v4.1 | **Token-Level Gloss Grounding:** 37,830 / 37,839 tokens (**99.98%**) | **Dependence-Proof Cauchy Significance:** $Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$; nominal Stouffer $Z = +27.47\,\sigma$)
+**Release:** v4.2 | **Token-Level Gloss Grounding:** 37,830 / 37,839 tokens (**99.98%**) | **Dependence-Proof Cauchy Significance:** $Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$; nominal Stouffer $Z = +27.47\,\sigma$)
 
 ---
 
@@ -38,7 +38,7 @@ To eliminate speculative over-fitting, every token in MS 408 ($N = 37,839$) is a
 - **Tier 4b — Diagram Sigils (`2` tokens = `0.005%`):** `yf@f57v.4`, `vo@f57v.4`. Two-letter pairs on circular diagram `f57v`; constituent glyphs `f` (`10`) and `v` (`9`) occur almost exclusively on `f57v`. Not text words; not translated.
 - **Tier 4c — Candidate Variants (`4` tokens = `0.011%`):** `peshy@f26v.9`, `toeoky@f9r.2`, `oaorar@f16v.13`, `opailo@f114r.11`. Have `ED=2` corpus neighbors (`shy` 100, `oky` 101, `orar` 8, `opal` 8/19) and `0–6` `ED=1` hits in historical books; do **not** survive the null baseline (`mean 1.64, median 0, p90 = 6`) and are presented strictly as probable variants, not proof.
 
-> **Note on `v3.0 → v4.0/v4.1` Tier 1 Change:** Release `v3.0` reported `Tier 1 = 86.14%` because it included `d=1` scribal variants within the direct-match bucket. Mutual-exclusion ablation in `v4.0/v4.1` separates them: `59.22%` pure attested + `20.33%` `ED=1` = `79.55%` direct+; plus `18.01%` productive morphology = `97.55%` lexically grounded (reaching `99.98%` token-level gloss assignment with SVD disambiguation); plus Tier 4 (`0.024%`) = `100%`.
+> **Note on `v3.0 → v4.0/v4.2` Tier 1 Change:** Release `v3.0` reported `Tier 1 = 86.14%` because it included `d=1` scribal variants within the direct-match bucket. Mutual-exclusion ablation in `v4.0/v4.2` separates them: `59.22%` pure attested + `20.33%` `ED=1` = `79.55%` direct+; plus `18.01%` productive morphology = `97.55%` lexically grounded (reaching `99.98%` token-level gloss assignment with SVD disambiguation); plus Tier 4 (`0.024%`) = `100%`.
 
 ---
 
@@ -114,7 +114,7 @@ To ensure rigorous falsifiability and prevent over-interpretation, we explicitly
 
 ---
 
-## 7. Complete Editions Generated in This Repository (Release v4.1)
+## 7. Complete Editions Generated in This Repository (Release v4.2)
 
 - `VOYNICH_FIVE_COLUMN_MASTER_v174.txt` — 4,885-line aligned master dataset (`Locus | Raw EVA | 15th-c. Latin | Glossed Morphology | Russian`).
 - `VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html` — Interactive English-first illustrated encyclopedia with **998 citations (339 unique pages)**, botanical identification cards, `Core Apparatus Glossary (15 selected terms)`, lacunae inferences by structural continuity, and an optional Russian column toggle (`Russian Draft (Optional)` is machine-assisted via local Ollama `qwen2.5:14b`, renders unresolved Tier 4 tokens as `[—]`, and does not replace the evidence-bound EVA / Latin / English columns).

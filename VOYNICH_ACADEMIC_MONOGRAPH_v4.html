@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Beinecke MS 408 — Academic Monograph (Release v4.1)</title>
+<title>Beinecke MS 408 — Academic Monograph (Release v4.2)</title>
 <script>
 window.MathJax = { tex: { inlineMath: [['$', '$']], displayMath: [['$$', '$$']] } };
 </script>
@@ -23,7 +23,7 @@ window.MathJax = { tex: { inlineMath: [['$', '$']], displayMath: [['$$', '$$']] 
 <body>
 <h1>Structural, Distributional, and Codicological Analysis of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium</h1>
 <p><strong>Author:</strong> Andrey Balashov (<code>@xetland1</code>)</p>
-<p><strong>Release:</strong> v4.1 | <strong>Token-Level Gloss Grounding:</strong> 37,830 / 37,839 tokens (<strong>99.98%</strong>) | <strong>Dependence-Proof Cauchy Significance:</strong> $Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$; nominal Stouffer $Z = +27.47\,\sigma$)</p>
+<p><strong>Release:</strong> v4.2 | <strong>Token-Level Gloss Grounding:</strong> 37,830 / 37,839 tokens (<strong>99.98%</strong>) | <strong>Dependence-Proof Cauchy Significance:</strong> $Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$; nominal Stouffer $Z = +27.47\,\sigma$)</p>
 <hr>
 <h2>Abstract</h2>
 <p>We present a fully reproducible, quantitative structural and lexical analysis of Beinecke MS 408 (the Voynich Manuscript). By triangulating unannotated EVA transcription (<code>ZL_ivtff_2b.txt</code>) against <strong>186</strong> historical medical, botanical, and distillation sources from the 15th and 16th centuries—comprising 17 core incunabula anchored by early printed South German distillation manuals (Michael Puff von Schrick, <em>Von den ausgebrannten Wassern</em>, Augsburg, 1481; Johannes Tollat von Vochenberg, <em>Ain meisterlichs büchlin der artzney</em>, 1497; Johannes Wonnecke von Cube, <em>Gart der Gesundheit</em>, Mainz, 1485) alongside Northern Italian Salernitan/Paduan pharmacopoeias (<em>Circa instans</em>, <em>Antidotarium</em>, <em>Mappae Clavicula</em>) and 169 expanded sources—we present evidence consistent with MS 408 functioning not as an alphabetic substitution cipher, but as a bilingual Latin–Early New High German workshop manual recorded in a compact tachygraphic/notational abbreviation system (<em>Notational Formulary</em>, yielding true stroke-collapsed entropy $H_2 = 2.522$ bits/grapheme) of an apothecary-distiller active along the Ulm–Augsburg–Padua trade corridor. Across eight independent statistical validation axes, the structural model achieves a dependence-proof Cauchy significance of $Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15} \ll \alpha_{\text{Bonferroni}} = 0.00625$), assigns token-level structural glosses to <strong>99.98%</strong> of all manuscript tokens across four explicit confidence tiers, and isolates <strong>3 irreducible atomic hapaxes (<code>0.008%</code>) + 2 circular diagram index sigils (<code>0.005%</code>: <code>yf</code>, <code>vo</code>) + 4 candidate variants (<code>0.011%</code>)</strong>.</p>
@@ -49,7 +49,7 @@ window.MathJax = { tex: { inlineMath: [['$', '$']], displayMath: [['$$', '$$']] 
 <li><strong>Tier 4b — Diagram Sigils (<code>2</code> tokens = <code>0.005%</code>):</strong> <code>yf@f57v.4</code>, <code>vo@f57v.4</code>. Two-letter pairs on circular diagram <code>f57v</code>; constituent glyphs <code>f</code> (<code>10</code>) and <code>v</code> (<code>9</code>) occur almost exclusively on <code>f57v</code>. Not text words; not translated.</li>
 <li><strong>Tier 4c — Candidate Variants (<code>4</code> tokens = <code>0.011%</code>):</strong> <code>peshy@f26v.9</code>, <code>toeoky@f9r.2</code>, <code>oaorar@f16v.13</code>, <code>opailo@f114r.11</code>. Have <code>ED=2</code> corpus neighbors (<code>shy</code> 100, <code>oky</code> 101, <code>orar</code> 8, <code>opal</code> 8/19) and <code>0–6</code> <code>ED=1</code> hits in historical books; do <strong>not</strong> survive the null baseline (<code>mean 1.64, median 0, p90 = 6</code>) and are presented strictly as probable variants, not proof.</li>
 </ul>
-<blockquote><strong>Note on <code>v3.0 → v4.0/v4.1</code> Tier 1 Change:</strong> Release <code>v3.0</code> reported <code>Tier 1 = 86.14%</code> because it included <code>d=1</code> scribal variants within the direct-match bucket. Mutual-exclusion ablation in <code>v4.0/v4.1</code> separates them: <code>59.22%</code> pure attested + <code>20.33%</code> <code>ED=1</code> = <code>79.55%</code> direct+; plus <code>18.01%</code> productive morphology = <code>97.55%</code> lexically grounded (reaching <code>99.98%</code> token-level gloss assignment with SVD disambiguation); plus Tier 4 (<code>0.024%</code>) = <code>100%</code>.</blockquote>
+<blockquote><strong>Note on <code>v3.0 → v4.0/v4.2</code> Tier 1 Change:</strong> Release <code>v3.0</code> reported <code>Tier 1 = 86.14%</code> because it included <code>d=1</code> scribal variants within the direct-match bucket. Mutual-exclusion ablation in <code>v4.0/v4.2</code> separates them: <code>59.22%</code> pure attested + <code>20.33%</code> <code>ED=1</code> = <code>79.55%</code> direct+; plus <code>18.01%</code> productive morphology = <code>97.55%</code> lexically grounded (reaching <code>99.98%</code> token-level gloss assignment with SVD disambiguation); plus Tier 4 (<code>0.024%</code>) = <code>100%</code>.</blockquote>
 <hr>
 <h2>3. Eight-Axis Statistical Validation & Cauchy Combination Test</h2>
 <table><thead><tr><th>Validation Axis</th><th>Empirical Metric</th><th>Null / Control Baseline</th><th>Significance</th></tr></thead><tbody>
@@ -105,7 +105,7 @@ window.MathJax = { tex: { inlineMath: [['$', '$']], displayMath: [['$$', '$$']] 
 <li><strong>Workshop Shorthand Syntax & Visual Indexing:</strong> The telegraphic repetition of operational verbs (<em>recipe, coque, misce, da in vase</em>) reflects medieval apothecary workshop notation (<em>Notational Formulary</em>), while specific botanical names are primarily carried by the full-page illustrations (<code>f1r–f66v</code>).</li>
 </ul>
 <hr>
-<h2>7. Complete Editions Generated in This Repository (Release v4.1)</h2>
+<h2>7. Complete Editions Generated in This Repository (Release v4.2)</h2>
 <ul>
 <li><code>VOYNICH_FIVE_COLUMN_MASTER_v174.txt</code> — 4,885-line aligned master dataset (<code>Locus | Raw EVA | 15th-c. Latin | Glossed Morphology | Russian</code>).</li>
 <li><code>VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html</code> — Interactive English-first illustrated encyclopedia with <strong>998 citations (339 unique pages)</strong>, botanical identification cards, <code>Core Apparatus Glossary (15 selected terms)</code>, lacunae inferences by structural continuity, and an optional Russian column toggle (<code>Russian Draft (Optional)</code> is machine-assisted via local Ollama <code>qwen2.5:14b</code>, renders unresolved Tier 4 tokens as <code>[—]</code>, and does not replace the evidence-bound EVA / Latin / English columns).</li>
