@@ -59,8 +59,8 @@
 - `VOYNICH_ILLUSTRATED_BOOK_v168.html` — Offline 4-column interactive HTML edition with Yale Beinecke MS 408 scans (`scans/`), section filters, and search.
 - `VOYNICH_FOUR_COLUMN_TEXT_v165.txt` — Complete 4-layer plain-text edition (329 paragraphs / 227 folios).
 - `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` — Master token-by-token corpus (`38,266 / 38,266` tokens, `Unmapped = 0`).
-- `scripts/` — Clean, portable Python 3.8+ scripts (`01_red_team_audit.py`, `02_missing_folios_reconstruction.py`, `03_four_column_book_generator.py`, `04_download_yale_iiif_scans.py`).
-- `reports/` — Statistical matrices, thematic index, and 24-folio `RECIPES` blueprint.
+- `scripts/` — Clean, portable Python 3.8+ scripts (`01_red_team_audit.py`, `02_missing_folios_reconstruction.py`, `03_four_column_book_generator.py`, `04_download_yale_iiif_scans.py`, `05_blind_raw_eva_audit.py`).
+- `reports/` — Statistical matrices, thematic index, and 24-folio `RECIPES` blueprint, and blind raw-EVA benchmark log (`05_blind_raw_eva_audit_report.txt`).
 
 ---
 
@@ -121,8 +121,8 @@
 - `VOYNICH_ILLUSTRATED_BOOK_v168.html` — автономное четырёхколоночное интерактивное HTML-издание со сканами Йельской библиотеки (`scans/`), фильтрами по разделам и мгновенным поиском.
 - `VOYNICH_FOUR_COLUMN_TEXT_v165.txt` — полный четырёхслойный текстовый корпус (329 абзацев / 227 листов).
 - `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` — эталонный пословный корпус (`38 266 / 38 266` токенов, `Unmapped = 0`).
-- `scripts/` — переносимые Python 3.8+ скрипты (`01_red_team_audit.py`, `02_missing_folios_reconstruction.py`, `03_four_column_book_generator.py`, `04_download_yale_iiif_scans.py`).
-- `reports/` — статистические матрицы верификации, тематический указатель и архитектурный разбор раздела `RECIPES`.
+- `scripts/` — переносимые Python 3.8+ скрипты (`01_red_team_audit.py`, `02_missing_folios_reconstruction.py`, `03_four_column_book_generator.py`, `04_download_yale_iiif_scans.py`, `05_blind_raw_eva_audit.py`).
+- `reports/` — статистические матрицы верификации, тематический указатель и архитектурный разбор раздела `RECIPES` и протокол слепого теста по сырому EVA (`05_blind_raw_eva_audit_report.txt`).
 
 Author: Andrey Balashov (@xetland1), 2026
 
