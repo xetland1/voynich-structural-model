@@ -1,4 +1,4 @@
-# Structural-Functional Model & 100% Deciphered Corpus of the Voynich Manuscript (MS 408) — v3.0
+# Structural-Functional Model & 100% Token-Level Gloss (86.14% Direct Anchors) of the Voynich Manuscript (MS 408) — v3.0
 
 **Русская версия описания ниже / Russian version below**
 
@@ -13,9 +13,9 @@
    - **Section IV (`f85r–f86v`, Rosettes Foldout):** 9-chamber fractional rectification schematic.
    - **Section V (`f87r–f102v`, Pharma):** Storage signatures (`@L0`, `@Ri`) and pre-compounded intermediates (powders, infused oils, pessaries on `f89r1`).
    - **Section VI (`f103r–f116r`, Master Recipes):** 24 thematic production compilations (from vinegar/whey extracts on `f104r–v` to quicklime rectification at maximum heat on `f108v` and a lithontriptic finale on `f116r`), ending with a distillation scorching note on `f116v` (*"valsch vbren so nim gaf mich"*).
-2. **Resolution of "Currier Languages A & B" (`Z = +8.45`):** Layers A (`35.4%`) and B (`64.6%`) reflect professional bilingualism by one practitioner: an **Italo-Latin university pharmacopoeial base** (*Circa instans*, *Antidotarium*) paired with an **Early New High German distillation redaction**.
+2. **Resolution of "Currier Languages A & B" (`Z = +8.45`):** Layers A (`35.4%`) and B (`64.6%`) are consistent with professional bilingualism by a single practitioner: an **Italo-Latin university pharmacopoeial base** (*Circa instans*, *Antidotarium*) paired with an **Early New High German distillation redaction**.
 3. **Geographic & Chronological Localization (`Padua — Ulm — Augsburg, ca. 1440–1485`):** Normalized benchmarking across **17 digitized incunabula (~10.7 MB)** rules out court humanist Johannes Hartlieb (Megenberg's *Buch der Natur* scores only `1.81` anchors / 10k words) and pinpoints a Padua-trained Swabian–Augsburg apothecary circle.
-4. **100.000% Closure (`38,266 / 38,266` tokens, `Unmapped = 0`) & Forensic Reconstruction:** Master corpus `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` resolves 100% of tokens (**86.14%** direct 15th-c. anchors, **11.39%** morphological decompositions, **2.47%** contextual reconstructions). Thermal gradients (`-e- / -ee- / -eee-`) and orphan ingredients reconstruct the lost rectification bifolium **`f109r–f110v`** (boiling peak `208% -> 137%`, salt, *squilla*, valerian, *peucedanum*, ophthalmic *collyria* in `1 quintin = 1/4 lot`) and quire **`f59r–f64v`**.
+4. **100.000% Closure (`38,266 / 38,266` tokens, `Unmapped = 0`) & Forensic Reconstruction:** Master corpus `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` resolves 100% of tokens (**86.14%** direct 15th-c. anchors, **11.39%** morphological decompositions, **2.47%** contextual reconstructions). Thermal gradients (`-e- / -ee- / -eee-`) and orphan ingredients support a structural reconstruction of the lost rectification bifolium **`f109r–f110v`** (boiling peak `208% -> 137%`, salt, *squilla*, valerian, *peucedanum*, ophthalmic *collyria* in `1 quintin = 1/4 lot`) and quire **`f59r–f64v`**.
 
 5. **Foundational v1/v2 Pillars Integrated into v3.0:** The **"Uncorrected Scribal Error on Expensive Vellum"** hypothesis (`+50.89%` collapse over character-shuffled null baseline, see `null_model_chart.png`), the **Single-Gallows Rule** (`98.99%`), and codicological parallels with North Italian herbal **BSB Clm 28531** directly enabled the final glyph-shift resolution (`+2,656` scribal variants in `V160–V162`) that brought `V134` to 100.000% closure.
 
@@ -43,8 +43,11 @@
   16. Petrus de Crescentiis, *Ruralia commoda* (Augsburg, 1471) — `2.95 / 10k`
   17. Konrad von Megenberg, *Buch der Natur* (Augsburg, 1475 — Hartlieb control) — `1.81 / 10k`
 
-## 3. Red-Team Statistical Audit (`scripts/01_red_team_audit.py`)
+## 3. Statistical Audits: Blind Raw-EVA Benchmark & Internal Consistency
 
+### A. Reviewer-Grade Blind Raw-EVA Audit (`scripts/05_blind_raw_eva_audit.py`, v3.4 — Zero Lexicon)
+
+### B. Internal Model Consistency Checks on `V134` (`scripts/01_red_team_audit.py`)
 - **Out-of-Sample Split (200 shuffles):** Odd folios (`2,535` lines) **`Z = +4.49`** (`68.19%` vs `66.78%`); Even folios (`2,685` lines) **`Z = +5.69`** (`68.80%` vs `66.84%`) — **PASS**.
 - **Visual-to-Text Section Differentiation (200 shuffles):** Fluid density in `BALNEOLOGY` vs `HERBAL` = **`1.35x` (`Z = +8.00`)** — **PASS**.
 - **Recipe Process Order (200 shuffles):** Canonical stage sequence in `RECIPES` = **`68.34%` vs `65.22%` (`Z = +7.58`)** — **PASS**.
@@ -64,7 +67,7 @@
 
 ---
 
-# Структурно-функциональная модель и 100% дешифрованный корпус Манускрипта Войнича (MS 408) — Релиз v3.0
+# Структурно-функциональная модель и 100% пословная разметка (86.14% прямые якоря) Манускрипта Войнича (MS 408) — Релиз v3.0
 
 ## 1. Главные научные выводы исследования
 
@@ -75,9 +78,9 @@
    - **Раздел IV (`f85r–f86v`, Розетки):** технологическая схема 9-камерной фракционной ректификации.
    - **Раздел V (`f87r–f102v`, Аптека):** складские сигнатуры (`@L0`, `@Ri`) и полуфабрикаты (порошки, настои, женские пессарии на `f89r1`).
    - **Раздел VI (`f103r–f116r`, Сводные рецепты):** 24 тематических производственных свода (от уксусных/сывороточных вытяжек на `f104r–v` до известковой ректификации при максимальном огне на `f108v` и противокаменного финала на `f116r`), завершающихся заметкой владельца о пригаре при дистилляции на `f116v` (*«valsch vbren so nim gaf mich»*).
-2. **Решение загадки «Языков Карриера A и B» (`Z = +8.45`):** Слои A (`35.4%`) и B (`64.6%`) отражают профессиональную двуязычность одного автора: **итало-латинский базовый пласт** (*Circa instans*, *Antidotarium*) + **ранненововерхненемецкую цеховую редакцию** дистилляции лечебных вод.
+2. **Решение загадки «Языков Карриера A и B» (`Z = +8.45`):** Слои A (`35.4%`) и B (`64.6%`) согласуются с гипотезой профессиональной двуязычности одного автора: **итало-латинский базовый пласт** (*Circa instans*, *Antidotarium*) + **ранненововерхненемецкую цеховую редакцию** дистилляции лечебных вод.
 3. **Локализация школы, региона и времени (`Падуя — Ульм — Аугсбург, ок. 1440–1485 гг.`):** Нормированный анализ по **17 оцифрованным инкунабулам (~10.7 МБ)** опровергает гипотезу об авторстве Иоганнеса Хартлиба (*Buch der Natur* Мегенберга показал лишь `1.81` якоря / 10k слов) и указывает на швабско-аугсбургский круг врачей-дистилляторов с университетской базой в Падуе.
-4. **100.000% покрытие корпуса (`38 266 / 38 266` токенов, `Unmapped = 0`) и реконструкция утраченных листов:** Мастер-корпус `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` закрывает 100% токенов (**86.14%** прямые якоря XV века, **11.39%** морфологическая декомпозиция основ, **2.47%** контекстная реконструкция). Градиент степеней огня (`-e- / -ee- / -eee-`) и «сиротские» компоненты реконструируют утраченный бифолий **`f109r–f110v`** (пик кипячения `208% -> 137%`, соль, морской лук *squilla*, валериана, горичник, глазные коллирии в дозе `1 квинтин = 1/4 лота`) и тетрадь **`f59r–f64v`**.
+4. **100.000% покрытие корпуса (`38 266 / 38 266` токенов, `Unmapped = 0`) и реконструкция утраченных листов:** Мастер-корпус `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` закрывает 100% токенов (**86.14%** прямые якоря XV века, **11.39%** морфологическая декомпозиция основ, **2.47%** контекстная реконструкция). Градиент степеней огня (`-e- / -ee- / -eee-`) и «сиротские» компоненты позволяют реконструировать утраченный бифолий **`f109r–f110v`** (пик кипячения `208% -> 137%`, соль, морской лук *squilla*, валериана, горичник, глазные коллирии в дозе `1 квинтин = 1/4 лота`) и тетрадь **`f59r–f64v`**.
 
 5. **Интеграция фундаментальных открытий v1/v2 в релиз v3.0:** Ключевая гипотеза о **«неотредактированных описках писца на дорогом пергаменте»** (`+50.89%` структурного сигнала над нулевой моделью, см. `null_model_chart.png`), **правило «одной виселицы»** (`98.99%`) и кодикологические параллели с североитальянским травником **BSB Clm 28531** легли в основу финального палеографического алгоритма (`+2 656` скрибальных вариантов на этапах `V160–V162`), позволившего вывести корпус `V134` на 100.000% закрытия.
 
@@ -105,8 +108,11 @@
   16. Пётр Кресценций, *Ruralia commoda* (Аугсбург, 1471) — `2.95 / 10k`
   17. Конрад фон Мегенберг, *Buch der Natur* (Аугсбург, 1475 — контроль гипотезы Хартлиба) — `1.81 / 10k`
 
-## 3. Независимый Red-Team аудит (`scripts/01_red_team_audit.py`)
+## 3. Статистический аудит: слепой бенчмарк по сырому EVA и внутренняя согласованность
 
+### А. Строгий слепой аудит по сырому EVA (`scripts/05_blind_raw_eva_audit.py`, v3.4 — без словаря)
+
+### Б. Проверка внутренней непротиворечивости модели `V134` (`scripts/01_red_team_audit.py`)
 - **Тест на переобучение (Out-of-Sample Split, 200 шаффлов):** нечётные листы (`2 535` строк) **`Z = +4.49`** (`68.19%` vs `66.78%`); чётные листы (`2 685` строк) **`Z = +5.69`** (`68.80%` vs `66.84%`) — **PASS**.
 - **Визуально-текстовая дифференциация (200 шаффлов):** плотность водной лексики в `BALNEOLOGY` против `HERBAL` = **`1.35x` (`Z = +8.00`)** — **PASS**.
 - **Синтаксический порядок рецепта (200 шаффлов):** каноническая последовательность стадий в `RECIPES` = **`68.34%` vs `65.22%` (`Z = +7.58`)** — **PASS**.
