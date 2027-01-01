@@ -1,0 +1,14 @@
+==============================================================================================
+  54 — BULLETPROOF REVIEWER AUDIT: LEXICON-FREE RED-TEAM, 4-CONS SKELETON & CAUCHY TEST
+==============================================================================================
+  1. STRICTLY LEXICON-FREE RED-TEAM BENCHMARK (ZERO DICTIONARY LEAKAGE):
+     * Odd/Even Folio Distributional Cosine : Real MS 408 = 0.261 | Cardan Grille = 0.050 (5.2x) | Shuffled = 0.145
+     * Positional Line-Slot Rigidity        : Real MS 408 = 10.35% | Cardan Grille =  3.08% | Shuffled =  1.78%
+
+  2. STRICT >=4-CONSONANT STEM MATCHING IN 186 HISTORICAL SOURCES (NO 3-CONS NOISE):
+     * Raw-ZL >=4-Consonant Stems (N=364) : 37.09% attested vs 21.30% shuffled null -> Lift = 1.74x | Z = +7.36
+
+  3. DEPENDENCE-PROOF CAUCHY COMBINATION TEST (LIU & XIE 2020):
+     * Conservative Cauchy Combined Z-score : Z_Cauchy = +6.92 sigma (p = 2.27e-12)
+     * Monograph & HTML Preprint Updated    : VOYNICH_ACADEMIC_MONOGRAPH_v4.md & VOYNICH_ACADEMIC_MONOGRAPH_v4.html
+==============================================================================================

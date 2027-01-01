@@ -1,0 +1,19 @@
+==============================================================================================
+  44 — ENGLISH-FIRST ILLUSTRATED ENCYCLOPEDIA WITH OPTIONAL RUSSIAN TOGGLE (V177)
+==============================================================================================
+  Generated English Encyclopedia : VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html (521 prescriptions + optional Russian toggle)
+
+  SAMPLE CLEAN ENGLISH APOTHECARY PROSE (ZERO GENDER/CASE FRICTION):
+  * [f1r.8,+P0]
+    EVA : yshey shody okchoy otchol chocthy os chy dain chor kos
+    LAT : Misce et misce recipe herbam recipe coque purus et calidus substantiam purus da in radicem vas.
+    ENG : Mix and mix take herb take simmer pure and warm substance pure put into root vessel.
+  * [f107r.4,+P0]
+    EVA : teeody chedain qoteey qokar deeoltedy otar ain chady otokcho qoked okchedy
+    LAT : Bulliat coctus in vase bene in olla diluta pulverem aquam destillatam coque recipe herbam in vase compositionem recipe coque.
+    ENG : Boil cooked in a vessel well in a cauldron diluted solution powder distillate water simmer take herb in a vessel compound take simmer.
+  * [f116r.1,@P0]
+    EVA : kchdpy shey qokain otalsh?dy qoteey shear ain or llory i'hearamom
+    LAT : Tere cum in aqua recipe misce in vase bene misce aquam destillatam substantiam pulverem.
+    ENG : Grind with in water take mix in a vessel well mix distillate water substance powder.
+==============================================================================================

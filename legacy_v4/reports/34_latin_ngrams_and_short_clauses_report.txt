@@ -1,0 +1,28 @@
+==============================================================================================
+  34 — LATIN PHRASE BENCHMARK (88 BOOKS) & SHORT-CLAUSE AUDIT (V173)
+==============================================================================================
+  1. PHRASE-LEVEL COLLOCATION BENCHMARK IN 15th–16th C. INCUNABULA:
+     * Reconstructed V173 Latin Bigrams (N=25) : Mean attestation = 7.32 books / phrase
+     * Shuffled Same-Lexicon Null Pairs (N=25) : Mean attestation = 1.52 books / phrase
+     * Phrase Syntax Lift = 4.82x | Z-score vs Random Word Order = +5.59
+
+     Top-12 Reconstructed Latin Phrases Verified in Historical Incunabula:
+       - "in aqua"                   : V173 freq=582x | Attested in  46 / 88 historical books
+       - "in olla"                   : V173 freq=245x | Attested in  28 / 88 historical books
+       - "da in"                     : V173 freq=1121x | Attested in  24 / 88 historical books
+       - "in aquam"                  : V173 freq=142x | Attested in  23 / 88 historical books
+       - "in ollam"                  : V173 freq=178x | Attested in  17 / 88 historical books
+       - "coque in"                  : V173 freq=643x | Attested in  14 / 88 historical books
+       - "et coque"                  : V173 freq=565x | Attested in  11 / 88 historical books
+       - "in vase"                   : V173 freq=929x | Attested in   9 / 88 historical books
+       - "purus et"                  : V173 freq=454x | Attested in   4 / 88 historical books
+       - "vas cum"                   : V173 freq=194x | Attested in   3 / 88 historical books
+       - "recipe et"                 : V173 freq=521x | Attested in   2 / 88 historical books
+       - "adde in"                   : V173 freq=246x | Attested in   1 / 88 historical books
+
+  2. ULTRA-SHORT PARAGRAPH ENDINGS & MARGINAL CLAUSES (1–3 WORDS, N=543 lines):
+     * Most Frequent Words in 1–3 Word Clauses : herbam(123), in(81), da(72), aquam(67), et(57), purus(43), subtiliter(43), coque(40), partem(37), substantiam(31), item(26), fiat(25)
+     * Sample 1–3 Word Clauses (including f16v.13 [oaorar] & f1r.6 Odoris):
+       - f1r.6,=Pt      | Odoris.
+       - f16v.13,+P0    | Возьми часть [oaorar].
+==============================================================================================

@@ -1,0 +1,51 @@
+==========================================================================================
+  V154 — MASTER STATISTICAL PROOF MATRIX (200 SHUFFLES) & MIDDLE SECTIONS BLUEPRINT
+==========================================================================================
+
+==========================================================================================
+1. PROOF AXIS I — SYNTACTIC ORDER COMPLIANCE ACROSS ALL 6 SECTIONS (200 SHUFFLES)
+==========================================================================================
+   SECTION        | LINES  | OBS_ORDER% | NULL_MEAN% |  Z-SCORE | STATUS
+   ----------------------------------------------------------------------------
+   HERBAL         |   1642 |     67.98% |     66.52% |    +3.25 | PASS (|Z|>=2.5)
+   COSMO_ZODIAC   |    734 |     68.01% |     66.01% |    +2.04 | NEUTRAL
+   BALNEOLOGY     |    917 |     68.79% |     68.14% |    +1.38 | NEUTRAL
+   ROSETTES       |    188 |     70.95% |     65.65% |    +5.30 | PASS (|Z|>=2.5)
+   PHARMA         |    654 |     69.04% |     68.07% |    +1.34 | NEUTRAL
+   RECIPES        |   1085 |     68.34% |     65.22% |    +7.58 | PASS (|Z|>=2.5)
+
+==========================================================================================
+2. PROOF AXIS II — VISUAL-TO-TEXT SECTION DIFFERENTIATION (200 SHUFFLES)
+==========================================================================================
+   * Balneology vs Herbal Fluid Density Ratio : 1.35x (null=1.00x) | Z = +8.00
+
+==========================================================================================
+3. MIDDLE SECTIONS ARCHITECTURE (BALNEOLOGY f75r–f84v, ROSETTES f85r–f86v, PHARMA f87r–f102v)
+==========================================================================================
+   * f75r    (53 ln) | Boil=39 | Fluid=45 | Vessel=44 | —
+   * f75v    (70 ln) | Boil=15 | Fluid=28 | Vessel=61 | —
+   * f76r    (56 ln) | Boil=20 | Fluid=72 | Vessel=64 | СОЛЬ:1, ВАЛЕРИАНА:1
+   * f76v    (41 ln) | Boil=54 | Fluid=40 | Vessel=40 | —
+   * f77r    (50 ln) | Boil=65 | Fluid=44 | Vessel=45 | —
+   * f77v    (45 ln) | Boil=17 | Fluid=36 | Vessel=52 | —
+   * f78r    (47 ln) | Boil=25 | Fluid=35 | Vessel=34 | —
+   * f78v    (32 ln) | Boil=11 | Fluid=22 | Vessel=46 | —
+   * f79r    (44 ln) | Boil=18 | Fluid=38 | Vessel=40 | —
+   * f79v    (42 ln) | Boil=51 | Fluid=52 | Vessel=37 | —
+   * f80r    (53 ln) | Boil=25 | Fluid=78 | Vessel=41 | —
+   * f80v    (44 ln) | Boil=14 | Fluid=58 | Vessel=50 | —
+   * f81r    (31 ln) | Boil=10 | Fluid=18 | Vessel=30 | СПИРТ(alcole):1
+   * f82r    (45 ln) | Boil=46 | Fluid=36 | Vessel=42 | —
+   * f82v    (48 ln) | Boil=20 | Fluid=47 | Vessel=41 | —
+   * f83r    (55 ln) | Boil=29 | Fluid=32 | Vessel=41 | —
+   * f83v    (35 ln) | Boil=27 | Fluid=27 | Vessel=40 | —
+   * f84r    (47 ln) | Boil=30 | Fluid=22 | Vessel=48 | —
+   * f84v    (51 ln) | Boil=29 | Fluid=23 | Vessel=45 | —
+   * f85r1   (35 ln) | Boil=10 | Fluid=40 | Vessel=43 | —
+   * f85r2   (24 ln) | Boil= 6 | Fluid=26 | Vessel=17 | ИЗВЕСТЬ(calce):1
+   * f86v3   (36 ln) | Boil=24 | Fluid=54 | Vessel=27 | —
+   * f86v4   ( 9 ln) | Boil= 9 | Fluid=16 | Vessel=16 | —
+   * f86v5   (39 ln) | Boil=15 | Fluid=75 | Vessel=29 | —
+   * f86v6   (45 ln) | Boil=21 | Fluid=97 | Vessel=40 | —
+   * f89r1   (27 ln) | Boil= 2 | Fluid=15 | Vessel=16 | ПЕССАРИЙ:1
+   * f102v2  (39 ln) | Boil=14 | Fluid=11 | Vessel=17 | —

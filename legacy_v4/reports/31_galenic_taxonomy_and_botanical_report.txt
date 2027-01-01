@@ -1,0 +1,29 @@
+==============================================================================================
+  31 — SCRIBAL FALSE-START SKEW, 5-FOLIO BOTANICAL ID & 329-PARAGRAPH GALENIC TAXONOMY
+==============================================================================================
+  1. SCRIBAL PEN-WARMUP / FALSE-START SKEW (@P0 Folio-Opening Tokens pos 0..1):
+     * Folio-Opening Tokens (N=501) : Hapax Rate = 40.32% vs 14.08% body baseline -> Lift = 2.86x | Z = +16.89
+
+  2. BOTANICAL & RECIPE TRIANGULATION FOR THE 5 TARGET HERBAL FOLIOS (V170 + 186 BOOKS):
+     * f9r  (toeoky@f9r.2              ) | Visual: Рассечённые зубчатые листья + жёлтые корзинки
+            V170 Recipe Profile : трава/herba(4), сухой_тепл/qual(4), корень/radix(3), и_частица/et_part(2), вещество_энкл/subst(2)
+            15th-c. Candidates  : cichorium [3 books], chelidonium [3 books], dens leonis [3 books]
+     * f16v (oaorar@f16v.13            ) | Visual: Колючие резные листья + соцветие-корзинка
+            V170 Recipe Profile : трава/herba(5), корень/radix(4), дай_в/da_in(3), жидкость/aqua(3), мелко_чисто/subtiliter(2)
+            15th-c. Candidates  : carduus [11 books], acanthus [5 books], distel [5 books]
+     * f20v (pofochey@f20v.1           ) | Visual: Тонко рассечённая перистая листва + зонтики
+            V170 Recipe Profile : трава/herba(8), дай_в/da_in(6), свежая_трава/herba_cruda(4), корень/radix(3), мелко_чисто/subtiliter(3)
+            15th-c. Candidates  : foeniculum [5 books], achillea [5 books], anethum [14 books], fenchel [11 books], garbe [7 books]
+     * f26v (peshy@f26v.9              ) | Visual: Крупные широкие волнистые листья + мощный корень
+            V170 Recipe Profile : вари/coque(6), вари_в_сосуде(5), часть_дай/pars(4), смешай/misce(3), приготовь(3)
+            15th-c. Candidates  : plantago [31 books], symphytum [8 books], wegerich [7 books], pech [17 books]
+     * f52r (tdokchcfhy + ycphko@f52r.1) | Visual: Широкие прикорневые листья + ветвистый стебель
+            V170 Recipe Profile : состояние_объекта(5), дай_в/da_in(4), корень/radix(3), хорошо/bene(3), часть_дай/pars(2)
+            15th-c. Candidates  : borago [15 books], mandragora [24 books], alraun [4 books]
+
+  3. COMPLETE GALENIC DOSAGE-FORM TAXONOMY ACROSS ALL 252 PARAGRAPHS (V170):
+     * 1. Перегонные воды и паровые дистилляты (Aquae destillatae)        :   7 (  2.8%) [HERBAL=1, BALNEOLOGY=2, PHARMA=4]
+     * 2. Настои, мацерации и отвары (Infusiones & Decoctiones)           :  46 ( 18.3%) [HERBAL=34, BALNEOLOGY=5, PHARMA=7]
+     * 4. Порошки, коллирии и дозированные сборы (Pulveres & Collyria)    : 197 ( 78.2%) [HERBAL=97, ZODIAC=7, BALNEOLOGY=23, ROSETTES=5, PHARMA=41, RECIPES=24]
+     * 5. Высокотемпературные ректификаты и соли (Rectificationes & Calx) :   2 (  0.8%) [ROSETTES=1, RECIPES=1]
+==============================================================================================

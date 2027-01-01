@@ -1,0 +1,28 @@
+==============================================================================================
+  05 (v3.4) — PUBLICATION-READY BLIND AUDIT ON RAW ZL_ivtff_2b.txt + SYNTHETIC CONTROL
+==============================================================================================
+
+1. HONEST NEGATIVE RESULT — UNSUPERVISED 2-CHAR EDGES WITHOUT LEXICON (HERBAL -> RECIPES):
+   * Folio-mean Order vs Null: 69.45% vs 67.55% (Gain: +1.90 pp)
+   * Effect size             : Cohen's h = 0.0409 (negligible) | Z = +5.47
+   * Methodological boundary : Pure edge-character morphology without semantic anchors does
+                               not capture cross-section syntax beyond word-length baseline.
+
+2. WITHIN-CURRIER-B SECTION/QUIRE DIFFERENTIATION (QUIRE 13 [f75-84] vs QUIRE 20 [f103-116]):
+   * Split & Scope           : Odd vs Even folio numbers strictly inside Currier B (N=21 test pages;
+                               omitted from even f104-f116: f110r, f110v, f116v [lost bifolium f110 + non-prose f116v];
+                               top-20 frequent corpus words excluded).
+   * Confusion Matrix (2x2)  : TP=9, FN=1, FP=0, TN=11 | Fisher exact p = 0.000034
+   * Precision / Recall      : Precision = 1.000 | Recall = 0.900
+   * F1 & ROC-AUC (95% CI)   : F1 = 0.947 [0.824, 1.000] (Phipson-Smyth perm p = 0.0010)
+                               ROC-AUC = 1.0000 [1.0000, 1.0000] (perm p = 0.0010;
+                               note: bootstrap CI is degenerate due to 100% separation on N=21).
+   * Scope interpretation    : Demonstrates reproducible morphological/thematic separation between
+                               Currier B sections/quires without recto/verso leakage.
+   * Philological overlap    : 18/33 markers match classic Quire 13 qo-/-ol/-dy forms
+   * Top discriminators      : SHORT:tal (13.2x, n=6), SHORT:sol (11.0x, n=15), SHORT:qol (9.6x, n=61), SHORT:oly (8.8x, n=16), so..dy (5.9x, n=8), SHORT:dol (4.9x, n=9), SHORT:dal (4.4x, n=32), ds..dy (4.4x, n=8), da..ry (4.4x, n=6), SHORT:sal (4.4x, n=10), dc..dy (3.5x, n=8), qo..al (3.3x, n=73)
+
+3. SYNTHETIC CIPHER BENCHMARK (KNOWN RECIPE WITH 15% SCRIBAL SLIPS vs RANDOM):
+   * Positive (Recipe+Slips) : 100.00% vs 59.80% (Gain: +40.20 pp) | h = 1.3736 (large) | Z = +40.79
+   * Negative (Random order) : 66.95% vs 66.55% (Gain: +0.40 pp) | h = 0.0085 (negligible) | Z = +0.37
+==============================================================================================

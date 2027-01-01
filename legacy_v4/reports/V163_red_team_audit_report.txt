@@ -1,0 +1,19 @@
+========================================================================================
+  V163 — RED-TEAM ADVERSARIAL AUDIT ON V134 (PROGRAMMER / CRYPTO / LINGUIST / HISTORIAN)
+========================================================================================
+
+1. PROGRAMMER TEST — OUT-OF-SAMPLE SPLIT (ODD FOLIOS vs EVEN FOLIOS, 200 SHUFFLES):
+   * Odd folios  (n=2535 lines) : obs=68.19% vs null=66.78% | Z = +4.49 -> PASS
+   * Even folios (n=2685 lines) : obs=68.80% vs null=66.84% | Z = +5.69 -> PASS
+
+2. CRYPTOGRAPHER TEST — PLACEBO SCRAMBLED-LEXICON CONTROL (200 SHUFFLES):
+   * Scrambled lexicon syntax order : obs=67.31% vs null=66.80% | Z = +2.46 -> WARN
+
+3. LINGUIST TEST — ZIPF LAW & LEXICAL DISTRIBUTION ON V134:
+   * Total tokens = 38266 | Unique resolved forms = 2210 | Unmapped = 0
+   * Zipf log-log correlation r = -0.9780 (natural language benchmark: -0.95 to -0.99)
+
+4. HISTORIAN TEST — TRANSPARENT EVIDENTIARY BREAKDOWN (38,266 TOKENS):
+   * 1. Прямые историко-лексические и грамматические якоря XV в.   : 32962 (86.14%)
+   * 2. Морфологическая декомпозиция (Префикс+Корень+Суффикс)      :  4358 (11.39%)
+   * 3. Контекстно-дистрибуционная реконструкция                   :   946 ( 2.47%)

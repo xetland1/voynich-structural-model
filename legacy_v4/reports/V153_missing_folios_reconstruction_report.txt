@@ -1,0 +1,38 @@
+==========================================================================================
+  V153 — FORENSIC RECONSTRUCTION OF MISSING BIFOLIA (f59–f64 & f109–f110)
+==========================================================================================
+
+==========================================================================================
+1. RECONSTRUCTION OF MISSING BIFOLIUM f109r–f110v (INSIDE RECIPES RECTIFICATION PEAK)
+==========================================================================================
+   Boundary folios surrounding the gap [f109r–f110v]:
+     * f107v  (49 ln) | Boil(-eee-)=   37% | Simmer= 135% | Отвар/Настой:18, Лист:13, Порошок:4 | —
+     * f108r  (50 ln) | Boil(-eee-)=  102% | Simmer= 220% | Лист:17, Отвар/Настой:9, Порошок:7 | —
+     * f108v  (53 ln) | Boil(-eee-)=  208% | Simmer= 155% | Лист:27, Порошок:9, Отвар/Настой:8 | ИЗВЕСТЬ(calce)
+     * f111r  (54 ln) | Boil(-eee-)=  137% | Simmer= 189% | Лист:25, Отвар/Настой:8, Порошок:3 | КАМЕНЬ(calculum)
+     * f111v  (51 ln) | Boil(-eee-)=   37% | Simmer= 169% | Отвар/Настой:25, Лист:20, Порошок:6 | КАМЕНЬ(calculum), ВОДЯНКА(süchtig)
+     * f112r  (45 ln) | Boil(-eee-)=   69% | Simmer= 140% | Порошок:12, Отвар/Настой:12, Лист:10 | ЦИТРОН(citri)
+
+   "Orphan" ingredients/indications present in f1r–f102v but MISSING from surviving RECIPES
+   (Prime candidates for the missing rectification bifolium f109r–f110v):
+     -> КОЛЮЧИЙ(stechen)         (appeared 1x in f7v)
+     -> КОЛЛИРИЙ(collirijs)      (appeared 1x in f11v)
+     -> ГОРИЧНИК(peucedanum)     (appeared 1x in f36r)
+     -> КВИНТИН(quintin)         (appeared 1x in f42v)
+     -> УКРЕПЛЯЕТ(sterckt)       (appeared 1x in f56v)
+     -> СОЛЬ(salcze/salsa)       (appeared 2x in f67r2, f76r)
+     -> МОРСК_ЛУК(squilla)       (appeared 1x in f68v1)
+     -> ВАЛЕРИАНА(baldrian)      (appeared 1x in f76r)
+     -> ПЕССАРИЙ(pessario)       (appeared 1x in f89r1)
+
+==========================================================================================
+2. RECONSTRUCTION OF MISSING QUIRE f59r–f64v (HERBAL LAYER A -> LAYER B TRANSITION)
+==========================================================================================
+     * f57r   (11 ln) | Layer_B_share= 38.5% | Boil=  45% | Лист:3, Цветок:2
+     * f57v   (13 ln) | Layer_B_share= 60.0% | Boil=  31% | Корень:1, Лист:1, Порошок:1
+     * f58r   (41 ln) | Layer_B_share=  8.5% | Boil=  15% | Лист:14, Порошок:13, Отвар/Настой:5
+     * f58v   (39 ln) | Layer_B_share= 16.7% | Boil=  18% | Отвар/Настой:19, Порошок:17, Лист:14
+     * f65r   ( 1 ln) | Layer_B_share=  0.0% | Boil=   0% | 
+     * f65v   ( 6 ln) | Layer_B_share= 50.0% | Boil=  50% | Лист:2, Порошок:1
+     * f66r   (79 ln) | Layer_B_share= 47.8% | Boil=  15% | Лист:21, Отвар/Настой:8, Корень:4
+     * f66v   (13 ln) | Layer_B_share= 40.0% | Boil=  23% | Отвар/Настой:3, Лист:3, Порошок:2

@@ -1,0 +1,24 @@
+==============================================================================================
+  10 — HISTORICAL & EMPIRICAL RECONSTRUCTION OF ALL 14 MISSING FOLIOS (28 PAGES, MS 408)
+==============================================================================================
+  1. CODICOLOGICAL BLUEPRINT OF THE 5 PHYSICAL LACUNAE (14 FOLIOS):
+     * f12r–f12v (1 fol / 2 pp)       | Herbal Quire 2           -> Базовые весенние корни/травы (plantago, urtica, artemisia)
+     * f59r–f64v (6 fols / 12 pp)     | Quire 8 (Herbal->Zodiac) -> Терапевтический регистр болезней "от головы до пят" (Tabula aegritudinum) + таблица 4 качеств
+     * f74r–f74v (1 fol / 2 pp)       | Zodiac->Balneology       -> Недостающие зимние знаки Козерог (Capricornus) и Водолей (Aquarius) + таблица весов/градусов печи
+     * f91–92, f97–98 (4 fols / 8 pp) | Pharma Quires 15 & 17    -> Заморские смолы, камеди и минеральные субстанции (мирра, камфора, тутия, квасцы, известь)
+     * f109r–f110v (2 fols / 4 pp)    | Recipes Quire 20         -> Крепкие ректификаты (aqua vitae compositae), экстракты squilla/valeriana и глазные бальзамы (collyria)
+
+  2. INTERNAL MS 408 EVIDENCE — "ORPHAN" TERMS IN PHARMA/RECIPES ABSENT FROM SURVIVING HERBAL:
+     * Total orphan terms (freq >= 3 in f87–f116, 0 in f1–f66) : 4 terms
+       - сбор/ярлык                         :   7 hits in f87–f116 (e.g. f88r.15,@Lf, f89r2.10,@Lf, f99r.12,@Lf)
+       - порошок/ярлык                      :   7 hits in f87–f116 (e.g. f88r.24,@Lf, f88v.4,@Lf, f88v.12,@Lf)
+       - свойство/ярлык                     :   6 hits in f87–f116 (e.g. f88r.6,@Lf, f88r.12,@Lc, f88v.1,@Lc)
+       - жидкость/ярлык                     :   3 hits in f87–f116 (e.g. f88v.14,@Lf, f89r1.14,@Lf, f89r2.29,@Lc)
+
+  3. EXTERNAL VERIFICATION ACROSS 66 HISTORICAL 15th–16th C. TEXTS:
+     (Share of real contemporary medical/distillation books containing the reconstructed sections)
+     * head_to_toe_index (f59-f64)                :  62 / 66 texts ( 93.9%)
+     * exotic_resins_minerals (f91-98)            :  48 / 66 texts ( 72.7%)
+     * rectified_waters_collyria (f109-110)       :  37 / 66 texts ( 56.1%)
+     * missing_winter_zodiac (f74)                :   3 / 66 texts (  4.5%)
+==============================================================================================

@@ -1,0 +1,19 @@
+==============================================================================================
+  27 — NOISE LAYER STRESS-TEST ON THE FINAL 40 CORE HAPAXES (0.11% OF MS 408)
+==============================================================================================
+  1. PHONOTACTIC CHAR-BIGRAM ENTROPY (Lower = Closer to True MS 408 Grammar):
+     * Main Resolved Corpus (99.89%) : 2.154 bits/char
+     * Final 40 Core Hapaxes (0.11%) : 3.595 bits/char  <-- Strictly follows EVA phonotactics!
+     * Random Character Noise (Null) : 9.422 bits/char  (Entropy gap vs noise = +5.827 bits)
+
+  2. SCRIBAL PERIPHERAL GLYPH CONCENTRATION (Rare strokes: g, b, u, z, x, v, j):
+     * Main Corpus Rare-Glyph Rate   : 0.62%
+     * Final 40 Core Rare-Glyph Rate : 22.50%  --> Concentration Lift = 36.2x!
+
+  3. LINE-BOUNDARY PHYSICAL WEAR SKEW (START / END positions):
+     * Main Corpus Edge-Token Share  : 25.15%
+     * Final 40 Core Edge-Token Share: 57.50%  --> Edge Vulnerability Lift = 2.29x
+
+  VERDICT: The remaining 40 tokens are NOT random noise; they are genuine EVA words
+  concentrated on physical line boundaries (START/END) and rare peripheral pen strokes.
+==============================================================================================

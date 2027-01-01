@@ -1,0 +1,20 @@
+==============================================================================================
+  38 — ATOMIC MICRO-RECIPE SEGMENTATION & COMPLETE PHARMACOPOEIAL INDEX (MS 408)
+==============================================================================================
+  Total atomic micro-recipes segmented : 521 individual prescriptions (mean length = 9.38 lines)
+  Multi-line prescriptions (>=3 lines) : 435
+
+  1. WITHIN-MICRO-RECIPE PROGRESSION (STAGE I PREP -> STAGE IV OUTPUT, 1,000 SHUFFLES):
+     * Stage I  (Raw Material & Prep)   : Mean relative position = 0.4672
+     * Stage IV (Quality & Output)      : Mean relative position = 0.4733
+     * Progression Span (IV - I)        : +0.0060 vs -0.0001 shuffled null -> Z-score = +1.14
+
+  2. COMPLETE SUBJECT & INGREDIENT INDEX ACROSS ALL INDIVIDUAL PRESCRIPTIONS:
+     * 1. Прописи на основе корней (Radices)                                      :  251 prescriptions ( 48.2%)
+     * 2. Прописи на основе свежей/сухой травы (Herbae)                           :  433 prescriptions ( 83.1%)
+     * 3. Прописи на основе цветков (Flores)                                      :   83 prescriptions ( 15.9%)
+     * 4. Прописи на основе листьев (Folia)                                       :  303 prescriptions ( 58.2%)
+     * 5. Паровая перегонка / дистилляты (Aquae destillatae)                      :  104 prescriptions ( 20.0%)
+     * 6. Порошки и растворы (Pulveres & Diluta)                                  :  292 prescriptions ( 56.0%)
+     * 8. Специальные клинические формы (Collyria / Pessaria / Lithontriptica)    :   11 prescriptions (  2.1%)
+==============================================================================================

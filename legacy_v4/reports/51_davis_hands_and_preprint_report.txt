@@ -1,0 +1,12 @@
+==============================================================================================
+  51 — WITHIN-SCRIBE REGISTER CONTROL (DAVIS HANDS 1–5) & ACADEMIC HTML PREPRINT
+==============================================================================================
+  Scribal Hand & Thematic Section          | Tokens | -ee- Heat | -edy Proc | Crude/1k | HeatProc/1k
+  -----------------------------------------+--------+-----------+-----------+----------+------------
+  Hand 1 — Herbal A (Cold/Infusion)        |  7,416 |    4.49%  |    0.05%  |   18.34  |     4.05
+  Hand 1 — Pharma Jars (Extracts/Powders)  |  3,976 |   11.77%  |    1.56%  |    4.53  |     5.03
+  Hand 2 — Herbal B (Transition/Heat)      |  4,267 |    8.39%  |   11.01%  |    0.70  |     6.56
+  Hand 2 — Balneology (Steam Baths)        |  6,944 |   13.21%  |   25.27%  |    0.14  |    10.80
+  Hand 3 — Starred Recipes (Distillation)  | 10,893 |   18.41%  |   14.51%  |    1.38  |    22.68
+==============================================================================================
+  Generated Print-Ready Academic HTML : VOYNICH_ACADEMIC_MONOGRAPH_v4.html (Ctrl+P -> Save as PDF)
