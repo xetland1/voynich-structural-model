@@ -179,3 +179,19 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 - `reports/` — полные протоколы и статистические отчёты.
 
 Все скрипты в `scripts/` используют **только стандартную библиотеку Python 3.8+**. Поместите файл `ZL_ivtff_2b.txt` с [voynich.nu](https://voynich.nu) в корень репозитория и запускайте любой скрипт напрямую (например, `python scripts/05_blind_raw_eva_audit.py`).
+
+---
+
+## Author & Citation / Авторство и цитирование
+
+**Author / Автор:** Andrey Balashov (`@xetland1`)  
+**Repository / Репозиторий:** github.com/xetland1/voynich-structural-model  
+**License / Лицензия:** MIT (code) / CC BY 4.0 (monograph & datasets)
+
+If you use this reconstruction, corpus, or verification suite in your research, please cite:
+
+* **Preprint (Monograph v4.0):**  
+  Balashov, A. (2027). *Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium* (Version 4.0). Zenodo. DOI: `10.5281/zenodo.25868162` (doi.org/10.5281/zenodo.25868162)
+
+* **Software & Aligned Datasets (Release v4.0):**  
+  Balashov, A. (2027). *voynich-structural-model: Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408* (Release v4.0). Zenodo. DOI: `10.5281/zenodo.25868081` (doi.org/10.5281/zenodo.25868081)
