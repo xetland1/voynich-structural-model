@@ -1,0 +1,31 @@
+==============================================================================================
+  33 — 15th-C. ORIGINAL LATIN-GERMAN TREATISE (V173) & DOMINANT GALENIC TAXONOMY
+==============================================================================================
+  Generated original-epoch text : VOYNICH_ORIGINAL_LATIN_TREATISE_v173.txt (4,861 lines)
+
+  1. BALANCED GALENIC DOSAGE-FORM TAXONOMY (ARGMAX PROFILE ACROSS 252 PARAGRAPHS):
+     * 1. Aquae destillatae (Паровые дистилляты / Gebrannte Wasser)               :  99 ( 39.3%) [HERBAL=45, BALNEOLOGY=8, PHARMA=29, RECIPES=17]
+     * 2. Infusiones, Macerationes & Decoctiones (Настои и отвары)                : 130 ( 51.6%) [HERBAL=77, BALNEOLOGY=22, PHARMA=23, RECIPES=8]
+     * 4. Pulveres, Collyria & Pessaria (Порошки, коллирии и пессарии)            :  10 (  4.0%) [HERBAL=10]
+     * 6. Calendarium Zodiacale & Diagrammata (Cosmologia / Rosettes)             :  13 (  5.2%) [ZODIAC=7, ROSETTES=6]
+
+  2. OPENING FOLIO f1r IN 15th-C. PHARMACOPOEIAL LATIN / GERMAN:
+     f1r.1,@P0      | Wachsen и сбор partem настой herbam radicem (wurtzel) ters item порошок misce herbam.
+     f1r.2,+P0      | Порошок subtiliter substantiam item жидкость coque herbam partem herbae subst siccus partem.
+     f1r.3,+P0      | И жидкость purus substantiam и жидкость misce florem (blumen) siccus дай к жидкость qual.
+     f1r.4,+P0      | Aquam bene (wol) rec siccus da in aquam substantiam aquam.
+     f1r.5,+P0      | Liq item partem herbae siccus сосуд plantam.
+     f1r.6,=Pt      | Odoris.
+     f1r.7,*P0      | Da substantiam item herbam purus и дай часть herbam et herbam смешай ary.
+     f1r.8,+P0      | И смешай/трав misce herbam recipe herbam recipe et coque herbam purus et calidus subst purus da in radicem (wurtzel) vas cum speciebus.
+     f1r.9,+P0      | Da in herbam plantam misce herbam.
+     f1r.10,=Pt     | Da in subst folium in vase.
+
+  3. ALL 7 REMAINING ATOMIC WORDS (0.018%) IN ORIGINAL LATIN-GERMAN CONTEXT:
+     f9r.2,+P0      | И кипячён herbam и жидкость recipe et coque herbam [toeoky] возьми жидкость est substantiam coque herbam.
+     f16v.13,+P0    | Возьми часть [oaorar].
+     f20v.1,@P0     | Da in partem bene (wol) purus [pofochey] recipe et coque herbam in ollam вари op и dy сосуд.
+     f26v.9,+P0     | И смешай/трав возьми смешай/трав misce herbam [peshy].
+     f52r.1,@P0     | [tdokchcfhy] [ycphko] и жидкость partem herbae in ollam da in и вари/трав recipe et coque herbam partem et praeparatus.
+     f114r.11,+P0   | Дай в вари/трав compositio в сосуде продукт дай это порошок misce coque in vase вари это трав da in subtiliter [opailo].
+==============================================================================================

@@ -1,0 +1,7 @@
+==============================================================================================
+  48 — 6-SECTION INTERACTIVE TABS & ACADEMIC MONOGRAPH PREPRINT (V4.0)
+==============================================================================================
+  Updated Encyclopedia File : VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html (6-section filter bar embedded)
+  Generated Academic Paper  : VOYNICH_ACADEMIC_MONOGRAPH_v4.md (IMRaD monograph with 8-axis Stouffer table)
+  Section Breakdown         : sec-balneo=68, sec-herbal=227, sec-pharma=79, sec-recipes=75, sec-rosettes=14, sec-zodiac=58
+==============================================================================================

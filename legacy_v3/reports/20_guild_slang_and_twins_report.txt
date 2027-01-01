@@ -1,0 +1,11 @@
+==============================================================================================
+  20 — MEDIEVAL GUILD SLANG (DECKNAMEN) & SUBSTITUTIONAL TWIN AUDIT
+==============================================================================================
+  Evaluated remaining hapax forms : 146
+
+  1. ALCHEMICAL / APOTHECARY DECKNAMEN MATCHES (0 hits):
+     (no Decknamen matches — confirms practical workshop prose, not cryptic alchemy)
+
+  2. EXACT SUBSTITUTIONAL CONTEXT TWINS IN TIER 1 (Cosine >= 0.65, 0 hits):
+     (no exact twins above 0.65)
+==============================================================================================

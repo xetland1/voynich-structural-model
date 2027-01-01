@@ -48,6 +48,7 @@ def find_zl_file():
         here / 'ZL_ivtff_2b.txt',
         here.parent / 'ZL_ivtff_2b.txt',
         here.parent / 'data' / 'ZL_ivtff_2b.txt',
+        here.parent.parent / 'voynich' / 'ZL_ivtff_2b.txt',
     ]:
         if cand.exists():
             return cand

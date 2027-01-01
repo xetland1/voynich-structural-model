@@ -1,0 +1,12 @@
+==============================================================================================
+  25 — THERMAL INTENSIFIER (EEE) & EXTENDED FUZZY COMPOUND AUDIT (CORE-25)
+==============================================================================================
+  1. THERMAL INTENSIFIER SPLIT (oeee/toeee/poee/eeeb): 1/25 (4.00% vs 0.05% null -> Lift = 80.00x)
+  * f57r.1     | poeeockhey    -> poee[IGNIS_MAX] + ockhey【признак/qual】
+
+  2. EXTENDED FUZZY 2-PART SPLIT (with y<->o scribal shift): 1/25
+  * f105v.32   | rairapy       -> rair【жидкость_энкл/liq】 + apy(~opy【в_среде/in_liq】)
+
+  * REMAINING ISOLATED CORE : 23 tokens (0.061% of MS 408)
+  * Remaining list          : okshodeeeb@f7v.7, toeoky@f9r.2, oaorar@f16v.13, zepchy@f17r.7, pofochey@f20v.1, peshy@f26v.9, tdokchcfhy@f52r.1, ycphko@f52r.1, yf@f57v.4, vo@f57v.4, ofadain@f58r.26, aofchal@f66v.9, okydseog@f67v2.13, oeepoaly@f67v2.13, ypeeeg@f67v1.21, chkchykoly@f68r1.7, yakeg@f68v3.5, toeeedchy@f86v3.29, psheodshy@f87r.11, oeeepchody@f87v.1, fcheokair@f108r.17, opailo@f114r.11, ykedckhy@f114v.22
+==============================================================================================

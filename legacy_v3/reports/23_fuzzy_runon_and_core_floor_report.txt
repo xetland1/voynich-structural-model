@@ -1,0 +1,35 @@
+==============================================================================================
+  23 — SCRIBAL REDUPLICATION & FUZZY 2-PART RUN-ON AUDIT (FINAL 90 TOKENS)
+==============================================================================================
+  Evaluated remaining tokens      : 90
+  1. SCRIBAL REDUPLICATION        : 2 tokens
+  * f41v.2,+P0     | chepchefy       -> redup(chep~chef)
+  * f70v2.1,@Cc    | oteoteotsho     -> redup(ote~ote)
+
+  2. FUZZY 2-PART RUN-ON (W1 + W2_ED1): 34 hits vs 4 random null -> Lift = 8.50x (ACCEPTED)
+  * f7r.8,+P0      | deeeese         = deee(~deeey) + ese
+  * f16r.4,+Pc     | ychealod        = ychea(~ycheo) + lod
+  * f44r.1,@P0     | tshodpy         = tsho(~ksho) + dpy
+  * f46r.14,+P0    | otchealkar      = otche(~otchey) + alkar
+  * f53v.6,+P0     | ochoiky         = ocho + iky(~ky)
+  * f58r.3,+P0     | ykechod         = yk + echod(~chod)
+  * f58v.29,+P0    | leeckhey        = le + eckhey(~ckhey)
+  * f67r2.41,@Pb   | ytoeopchey      = yto + eopchey(~opchey)
+  * f68r3.1,@Cc    | cheockhedchy    = cheockhed(~checkhed) + chy
+  * f68v3.9,@Ri    | shoekechy       = sh + oekechy(~okechy)
+  * f72r3.1,@Cc    | chakees         = ch + akees(~kees)
+  * f72v3.1,@Cc    | shedykeal       = shed + ykeal(~ykal)
+  * f72v1.22,@Cc   | opcheolfy       = opche(~opcheo) + olfy
+  * f75r.6,+P0     | pcheykeeor      = pche(~pcheo) + ykeeor
+  * f76v.10,+P0    | lsheetal        = lshee + tal(~tl)
+  * f77r.32,+P0    | qeteiiin        = qe + teiiin(~tiiin)
+  * f79v.10,+P0    | lsheckhedy      = lshe(~dshe) + ckhedy
+  * f80r.15,+P0    | qokechckhy      = qok + echckhy(~chckhy)
+  * f85r2.1,@Cc    | chcphdar        = chcph(~chcphy) + dar
+  * f86v6.19,+P0   | sheopchey       = sh + eopchey(~opchey)
+
+  ------------------------------------------------------------------------------------------
+  * IRREDUCIBLE CORE MYSTERY FLOOR: 54 tokens (0.14% of entire MS 408)
+  * TOTAL CORPUS BOUND COVERAGE   : 37785 / 37839 tokens (99.86%)
+  * Core unresolved words list    : ydaraishy@f1r.6,=Pt, kodalchy@f4r.1,@P0, okshodeeeb@f7v.7,+P0, toeoky@f9r.2,+P0, tu@f11v.4,+P0, oaorar@f16v.13,+P0, zepchy@f17r.7,+P0, pofochey@f20v.1,@P0, peshy@f26v.9,+P0, chkcheeu@f35v.6,+P0, tdokchcfhy@f52r.1,@P0, ycphko@f52r.1,@P0, poeeockhey@f57r.1,@P0, yf@f57v.4,+Cc, vo@f57v.4,+Cc, toleeshal@f58r.8,+P0, ofadain@f58r.26,+P0, aofchal@f66v.9,+P0, okydseog@f67v2.13,@Ro, oeepoaly@f67v2.13,@Ro, ypeeeg@f67v1.21,@Ro, chkchykoly@f68r1.7,+Pb, daleeed@f68r3.1,@Cc, yakeg@f68v3.5,@Cc, eectheey@f68v2.6,@Cc
+==============================================================================================

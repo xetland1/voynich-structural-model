@@ -1,0 +1,40 @@
+==============================================================================================
+  20 — BLIND RAW-ZL ORIGINAL vs ALL 186 HISTORICAL SOURCES (ZERO PRIOR GLOSSES)
+==============================================================================================
+  Verified multi-book skeletons (>=3 books) : 60,137 historical roots
+  Raw ZL tokens scanned                     : 38,973 (Content stems >=3 cons: 2,357 | Short affixes/particles: 36,616)
+
+  1. DIRECT BLIND MATCH RATE ON CONTENT STEMS (>=3 CONSONANTS):
+     * Direct Root Match to 186 Books       :  2,106 (89.35%)
+     * Scribal Shift (ED=1) Match           :    218 ( 9.25%)
+     * Total Raw-ZL Grounded Content Stems  :  2,324 / 2,357 (98.60% vs 93.55% shuffled null -> Lift = 1.05x | Z = +9.19)
+
+  2. TOP-15 HIGH-FREQUENCY RAW-ZL WORDS IDENTIFIED DIRECTLY FROM 186 SOURCES:
+     * lkaiin       (  48x) -> alkan                  (attested in  13 historical books)
+     * lkain        (  34x) -> alkan                  (attested in  13 historical books)
+     * lkar         (  31x) -> leker                  (attested in  15 historical books)
+     * lkchedy      (  15x) -> auelkcu                (attested in   5 historical books)
+     * pchedar      (  11x) -> pecude                 (attested in  33 historical books)
+     * dals         (   9x) -> dolis                  (attested in  55 historical books)
+     * qokl         (   9x) -> quikl                  (attested in   3 historical books)
+     * lkchey       (   8x) -> auelkcu                (attested in   5 historical books)
+     * polchedy     (   7x) -> plici                  (attested in  67 historical books)
+     * lkl          (   7x) -> alkali                 (attested in  12 historical books)
+     * solchedy     (   6x) -> salice                 (attested in  36 historical books)
+     * lched        (   6x) -> lucida                 (attested in  43 historical books)
+     * lpchedy      (   6x) -> alopicia               (attested in  34 historical books)
+     * pchodaiin    (   5x) -> pecude                 (attested in  33 historical books)
+     * qolkain      (   5x) -> alkan                  (attested in  13 historical books)
+
+  3. BLIND MULTI-BOOK CHECK ON REMAINING CORE-33 (10/33 hits):
+  * f7v.7      | okshodeeeb   | skel=[sdb] -> esdaabe (in 9 books: 057r.txt, 10800422bsb_djvu.txt, bub_gb_8xiSsejY3FYC_djvu.txt)
+  * f17r.7     | zepchy       | skel=[zpc] -> zepoc (in 3 books: bub_gb_a1fg3KNApjgC_djvu.txt, dlibra_bibliotekaelblaska_pl_Ob_, jbc_bj_uj_edu_pl_NDIGORP039417_d)
+  * f20v.1     | pofochey     | skel=[pfc] -> pfici (in 47 books: 2247008R_nlm_nih_gov_djvu.txt, 4066208_djvu.txt, 4066587_djvu.txt)
+  * f52r.1     | ycphko       | skel=[cpk] -> capke (in 9 books: 9413026_djvu.txt, bub_gb_7iaXpkTr9uoC_djvu.txt, bub_gb_8xiSsejY3FYC_djvu.txt)
+  * f57r.1     | poeeockhey   | skel=[pck] -> pecko (in 8 books: 4066587_djvu.txt, bsb00027846_Ortus_sanitatis.txt, bub_gb_8xiSsejY3FYC_djvu.txt)
+  * f67v2.13   | okydseog     | skel=[dsg] -> dasaug (in 6 books: athanasiikircher1675kirc_djvu.tx, bsb00029636_Konrad,_von_Megenber, bub_gb_jQNwdrnJ9HoC_djvu.txt)
+  * f85r2.6    | roseer       | skel=[rsr] -> rasura (in 30 books: 10800422bsb_djvu.txt, 4405965_med_yale_edu_djvu.txt, 8D11108RESP2_djvu.txt)
+  * f86v3.29   | toeeedchy    | skel=[tdc] -> tadice (in 30 books: 2247008R_nlm_nih_gov_djvu.txt, 4066208_djvu.txt, 4405965_med_yale_edu_djvu.txt)
+  * f87r.2     | dcheeckhos   | skel=[dcks] -> dickes (in 3 books: bsb00032745_Cuba,_Johannes_von_G, hin-wel-all-00000667-001_djvu.tx, marcellidemedic01helmgoog_djvu.t)
+  * f108r.17   | fcheokair    | skel=[fckr] -> feecker (in 3 books: hin-wel-all-00000394-001_djvu.tx, hin-wel-all-00000395-001_djvu.tx, mobot31753000814712_djvu.txt)
+==============================================================================================

@@ -1,0 +1,10 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Temporary local bundles & raw external corpora
+voynich_context_bundle.md
+ZL_ivtff_2b.txt

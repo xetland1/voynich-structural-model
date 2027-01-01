@@ -1,0 +1,14 @@
+==============================================================================================
+  42 — POLISHED ENCYCLOPEDIA WITH IDF-DIVERSIFIED PAGE FOOTNOTES & SCANS (V176)
+==============================================================================================
+  Updated Encyclopedia File       : VOYNICH_ENCYCLOPEDIA_WITH_FOOTNOTES_v176.html
+  Prescriptions Annotated         : 499 / 521 (95.8%)
+  Distinct Historical Pages Cited : 339 unique pages (zero repetitive page spam)
+
+  SAMPLE DIVERSIFIED BIBLIOGRAPHIC & PAGE FOOTNOTES:
+  * Пропись #1 (f1r.1,@P0) -> Mappae Clavicula (Medieval Distillation & Workshop Recipes), стр. 54 [Цветки (Flores), Травы (Herbae), Варка и отвар (Decoctio), Измельчение и порошок (Pulvis)] | «t postquam residererit sic vitriolum, tere ipsam urinam in mortar...»
+  * Пропись #15 (f2v.3,+P0) -> Mappae Clavicula (Medieval Distillation & Workshop Recipes), стр. 78 [Травы (Herbae), Листья (Folia), Варка и отвар (Decoctio), Измельчение и порошок (Pulvis), Сосуд и котёл (Olla / Vas)] | «de atrinia solidum . amoris aquae libram . balsami . oleo ex oliv...»
+  * Пропись #120 (f28r.1,@P0) -> Bayerische Staatsbibliothek München (Cgm/Clm Incunabulum, 15th c.), стр. 35 [Измельчение и порошок (Pulvis), Сосуд и котёл (Olla / Vas)] | «e pincello quod vis in coloribus, ut nosti. Aliter. x . Plumbum c...»
+  * Пропись #480 (f108r.7,+P0) -> Johannes Wonnecke von Cube, Gart der Gesundheit (Mainz, 1485), стр. 30 [Корни (Radices), Травы (Herbae)] | «ße, Obrosia latine et grece. Der meystee Diafcorides sprichet das...»
+  * Пропись #521 (f116r.15,+P0) -> Wellcome Library MS / Incunabulum (London, 15th–16th c.), стр. 51 [Травы (Herbae), Листья (Folia)] | «accarnm nonul l nucU iuglandis ma nitudtne nonunqua ra defcn e al...»
+==============================================================================================

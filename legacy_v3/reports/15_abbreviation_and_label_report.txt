@@ -1,0 +1,44 @@
+==============================================================================================
+  15 — MEDIEVAL APOTHECARY ABBREVIATIONS & ILLUSTRATION LABEL AUDIT (REMAINING 132 HAPAX)
+==============================================================================================
+  Remaining unverified HAPAX-TRUE : 131 tokens (after 22 expanded-corpus hits)
+
+  1. CODICOLOGICAL DISTRIBUTION BY IVTFF LOCUS TYPE:
+     * INLINE_PROSE_TOKEN (+P0/*P0/@P0)     : 124 tokens
+     * ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)      :   7 tokens
+
+  2. APOTHECARY ABBREVIATION / MEASURE MATCHES (2 hits):
+  * f5v.2,+P0      | EVA: ychopordg      | skel=[cprdg] -> cupra / cophinus / capparis (медь / сосуд / каперс)
+  * f84r.20,+P0    | EVA: psholpchcfhdy  | skel=[pslpcf] -> salpetrae / sulphur (селитра / сера)
+
+  3. ISOLATED ILLUSTRATION / JAR / ZODIAC LABELS (7 items — require visual scan match):
+  * f67v2.13,@Ro   | EVA: okydseog       | ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)
+  * f67v2.13,@Ro   | EVA: oeepoaly       | ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)
+  * f67v1.15,@Ro   | EVA: otechodor      | ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)
+  * f67v1.21,@Ro   | EVA: ypeeeg         | ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)
+  * f68v3.9,@Ri    | EVA: shoekechy      | ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)
+  * f68v3.9,@Ri    | EVA: okolmom        | ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)
+  * f68v1.6,@Ro    | EVA: okechdaral     | ZODIAC_RING_LABEL (@Ri/@Ro/@Rr)
+
+  4. REMAINING INLINE PROSE HAPAXES (122 items):
+  * f1r.6,=Pt      | EVA: ydaraishy      | ctx: START [ydaraishy] END
+  * f4r.1,@P0      | EVA: kodalchy       | ctx: START [kodalchy] chpady
+  * f7r.8,+P0      | EVA: deeeese        | ctx: okchey [deeeese] choty
+  * f7v.7,+P0      | EVA: okshodeeeb     | ctx: START [okshodeeeb] chorcheor
+  * f9r.2,+P0      | EVA: toeoky         | ctx: okchody [toeoky] okoiin
+  * f11v.4,+P0     | EVA: tu             | ctx: tchey [tu] END
+  * f16r.4,+Pc     | EVA: ychealod       | ctx: dainod [ychealod] END
+  * f16v.13,+P0    | EVA: oaorar         | ctx: sokar [oaorar] END
+  * f17r.7,+P0     | EVA: zepchy         | ctx: choldshy [zepchy] dc'a
+  * f20v.1,@P0     | EVA: pofochey       | ctx: shy [pofochey] opchy
+  * f21v.8,+P0     | EVA: kchochaiin     | ctx: l [kchochaiin] END
+  * f26v.9,+P0     | EVA: peshy          | ctx: shody [peshy] todydy
+  * f31v.8,+P0     | EVA: okechoked      | ctx: checthy [okechoked] lchey
+  * f35v.6,+P0     | EVA: chkcheeu       | ctx: tcheey [chkcheeu] chcthaiin
+  * f41v.2,+P0     | EVA: chepchefy      | ctx: ypchedy [chepchefy] shdchdy
+  * f42v.7,+P0     | EVA: chekeesshy     | ctx: keeeyd [chekeesshy] END
+  * f43v.1,@P0     | EVA: dalteoshy      | ctx: pdsairy [dalteoshy] doly
+  * f43v.8,+P0     | EVA: shetcheodchs   | ctx: START [shetcheodchs] ochedy
+  * f44r.1,@P0     | EVA: tshodpy        | ctx: START [tshodpy] oraiphy
+  * f45r.1,@P0     | EVA: pykydal        | ctx: START [pykydal] shaikhy
+==============================================================================================

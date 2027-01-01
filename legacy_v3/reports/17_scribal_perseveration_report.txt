@@ -1,0 +1,9 @@
+==============================================================================================
+  17 — SCRIBAL PERSEVERATION / NEIGHBOR ASSIMILATION AUDIT (CORE-33)
+==============================================================================================
+  Evaluated >=4-char tokens with neighbors : 29
+  Neighbor 3-gram Assimilation vs Null     : 1/29 (3.45% vs 9.15% random neighbor -> Lift = 0.38x)
+
+  PERSEVERATION / COPY-SLIP MATCHES:
+  * f87r.2,+P0    | dcheeckhos    <- assimilated with R:chety (shared: che)
+==============================================================================================

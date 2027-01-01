@@ -1,0 +1,12 @@
+==============================================================================================
+  16 — INTERNAL ALLOGRAPH CORE & NARROW-SPACE GALLOWS SPLIT AUDIT (CORE-34)
+==============================================================================================
+  1. NARROW-SPACE GALLOWS SPLIT (Mid-word k/t/p/f/ckh/cth): 0/34 (0.00% vs 0.00% null -> Lift = 0.00x)
+     (none)
+
+  2. INTERNAL >=4-CHAR ROOT-CORE EQUIVALENCE: 1/34 (2.94% vs 0.35% null -> Lift = 8.40x)
+  * f107r.42   | paichy        -> Internal Core [aich] == kaich【жидкость/aqua】
+
+  * REMAINING IRREDUCIBLE FLOOR : 33 tokens (0.09% of MS 408)
+  * Remaining list              : kodalchy@f4r.1, okshodeeeb@f7v.7, toeoky@f9r.2, oaorar@f16v.13, zepchy@f17r.7, pofochey@f20v.1, peshy@f26v.9, tdokchcfhy@f52r.1, ycphko@f52r.1, poeeockhey@f57r.1, yf@f57v.4, vo@f57v.4, ofadain@f58r.26, aofchal@f66v.9, okydseog@f67v2.13, oeepoaly@f67v2.13, ypeeeg@f67v1.21, chkchykoly@f68r1.7, yakeg@f68v3.5, stolpchy@f80v.7, ofalsheky@f81v.1, roseer@f85r2.6, poraiiidy@f86v5.12, toeeedchy@f86v3.29, dcheeckhos@f87r.2, psheodshy@f87r.11, oeeepchody@f87v.1, kesoar@f105r.14, rairapy@f105v.32, fcheokair@f108r.17, kshartar@f111v.12, opailo@f114r.11, ykedckhy@f114v.22
+==============================================================================================

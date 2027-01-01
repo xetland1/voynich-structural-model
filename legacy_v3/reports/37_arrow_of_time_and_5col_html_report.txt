@@ -1,0 +1,14 @@
+==============================================================================================
+  37 — CANONICAL 4-STAGE RECIPE ARROW-OF-TIME AUDIT & 5-COLUMN HTML EDITION (V175)
+==============================================================================================
+  Generated 5-Column Interactive HTML Book : VOYNICH_FIVE_COLUMN_ILLUSTRATED_v175.html (226 folios + 5 lacunae reconstructions)
+
+  1. WITHIN-PARAGRAPH 4-STAGE RECIPE PROGRESSION (0.00 = START -> 1.00 = END):
+     * Stage I   (Raw Material & Prep: recipe/herbam/radicem/tere)    : Mean Position = 0.4735
+     * Stage II  (Vessel & Solvent Load: da in/in vase/olla/aquam)    : Mean Position = 0.4697
+     * Stage III (Thermal & Distillation: coque/bulliat/destillatam)  : Mean Position = 0.4606
+     * Stage IV  (Quality & Output: bene/subtiliter/pulverem/fiat)    : Mean Position = 0.4629
+
+  2. ARROW-OF-TIME GRADIENT (STAGE IV - STAGE I) vs 1,000 SHUFFLED PARAGRAPHS:
+     * Observed Temporal Progression Span : -0.0106 vs +0.0001 shuffled null -> Z-score = -2.45
+==============================================================================================

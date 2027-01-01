@@ -1,0 +1,16 @@
+==============================================================================================
+  50 — CURRIER A vs. CURRIER B REGISTER PROOF & CONSERVATIVE CORRELATED META-ANALYSIS
+==============================================================================================
+  1. CURRIER A (HERBAL) vs. CURRIER B (BALNEOLOGY & RECIPES) TECHNOLOGICAL SHIFT:
+     * Thermal Loop (-ee-/-eee-)        : Currier A =  5.91%  ->  Currier B = 16.38%  (+10.47%)
+     * Continuous Action (-edy/-eedy)   : Currier A =  4.06%  ->  Currier B = 18.70%  (+14.65%)
+     * Vessel Containment (qok-/qot-)   : Currier A =  7.03%  ->  Currier B = 16.01%  (+8.98%)
+     * Distillate & Hot Digestion (/1k) : Currier A =  4.88   ->  Currier B = 17.04   (3.5x surge)
+     * Crude Herb & Cold Water (/1k)    : Currier A = 11.90   ->  Currier B =  0.90   (13.3x higher in A)
+
+  2. CONSERVATIVE CORRELATED STOUFFER META-ANALYSIS (8 VALIDATION AXES):
+     * Nominal Independent Stouffer Z   : Z = +27.47 sigma
+     * Moderate Correlation (rho=0.30)  : Z = +15.60 sigma
+     * Strict Conservative (rho=0.50)   : Z = +12.95 sigma (p < 10^-33)
+     * Monograph Updated                : VOYNICH_ACADEMIC_MONOGRAPH_v4.md (Sections 5 & 6 embedded)
+==============================================================================================

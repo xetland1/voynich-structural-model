@@ -1,0 +1,7 @@
+==============================================================================================
+  49 — DIAGRAMMATIC INSCRIPTION LABELING & MONOGRAPH LATEX FIX (V177)
+==============================================================================================
+  Updated Encyclopedia File     : VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html
+  Diagrammatic Cards Relabeled  : 49 circular/radial chart blocks separated from recipes
+  Updated Monograph Preprint    : VOYNICH_ACADEMIC_MONOGRAPH_v4.md (LaTeX \text{Lift} formatting verified)
+==============================================================================================

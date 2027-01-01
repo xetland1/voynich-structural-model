@@ -1,0 +1,38 @@
+==============================================================================================
+  13 — TOP BOTANICAL & PHARMACOPOEIAL REFINEMENTS ACROSS ALL 45 BOOKS (OCR-FILTERED)
+==============================================================================================
+  Total source books scanned : 166 | Clean >=4-cons skeletons : 454074
+
+  * EVA: dcheoteos      (freq= 1) | skel=[dcts] | current=⟦дай_редк:TERM:КОНТ⟧
+      -> Clean 15th–16th c. terms : dictis (157), dictus (98), decoctus (21)
+      -> Sample folios            : f96v.3,+P0
+  * EVA: saloiinsheol   (freq= 1) | skel=[slns] | current=⟦редк:SUBST⟧
+      -> Clean 15th–16th c. terms : salienus (108), solinus (70), haselnus (4)
+      -> Sample folios            : f89r2.4,@Lf
+  * EVA: cfhdarol       (freq= 1) | skel=[cfdr] | current=⟦редк:SUBST:КОНТ⟧
+      -> Clean 15th–16th c. terms : cofidera (87), cofiderare (8), cofidrra (6)
+      -> Sample folios            : f84v.3,@P0
+  * EVA: dlocto         (freq= 1) | skel=[dlct] | current=⟦дай_редк:TERM:КОНТ⟧
+      -> Clean 15th–16th c. terms : uidelicet (46), delectat (26), delectatio (21)
+      -> Sample folios            : f1r.19,+P0
+  * EVA: ofaramoty      (freq= 1) | skel=[frmt] | current=⟦редк:QUAL:КОНТ⟧
+      -> Clean 15th–16th c. terms : firmat (45), affirmat (27), format (17)
+      -> Sample folios            : f108v.15,+P0
+  * EVA: tchotshey      (freq= 1) | skel=[tcts] | current=⟦редк:QUAL:КОНТ⟧
+      -> Clean 15th–16th c. terms : tactus (38), tectis (13), ticitas (6)
+      -> Sample folios            : f52r.3,+P0
+  * EVA: polteshol      (freq= 1) | skel=[plts] | current=⟦редк:SUBST:КОНТ⟧
+      -> Clean 15th–16th c. terms : politus (32), politis (29), pultes (22)
+      -> Sample folios            : f80v.23,+P0
+  * EVA: dchedaly       (freq= 1) | skel=[dcdl] | current=⟦часть_редк:QUAL⟧
+      -> Clean 15th–16th c. terms : decodlio (28), decodla (4), dccodlio (3)
+      -> Sample folios            : f78r.45,@Lt
+  * EVA: fardam         (freq= 1) | skel=[frdm] | current=⟦редк:FIAT:КОНТ⟧
+      -> Clean 15th–16th c. terms : frudum (24), fridum (11), fordidum (7)
+      -> Sample folios            : f50v.1,@P0
+  * EVA: paradam        (freq= 1) | skel=[prdm] | current=⟦редк:FIAT:КОНТ⟧
+      -> Clean 15th–16th c. terms : predam (20), pridem (8), periodum (6)
+      -> Sample folios            : f105v.23,+P0
+  * EVA: cholcthom      (freq= 1) | skel=[lctm] | current=⟦редк:FIAT:КОНТ⟧
+      -> Clean 15th–16th c. terms : lectum (19), alchatim (10), locatum (9)
+      -> Sample folios            : f3r.10,+P0

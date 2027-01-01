@@ -1,0 +1,71 @@
+==============================================================================================
+  12 — HISTORICAL LEXICAL CANDIDATES FROM EXPANDED CORPUS (22 VERIFIED HAPAXES)
+==============================================================================================
+  Expanded corpus books : 28 | Verified >=4-cons skeletons : 54966
+
+  * f20r.9,+P0   | EVA: fchodees       | skel=[fcds] | old=⟦дай_редк:TERM:КОНТ⟧
+      -> Top 15th–16th c. words : fiicados (9), ficds (8), fcds (6), ficydis (5)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f21r.4,+P0   | EVA: pchofychy      | skel=[pcfc] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : phchifici (2), picfoica (1), piacfiica (1), pcfcu (1)
+      -> Attested in books      : bub_gb_7iaXpkTr9uoC_djvu.txt, bub_gb_8xiSsejY3FYC_djvu.txt
+  * f34r.1,@P0   | EVA: pcheoepchy     | skel=[pcpc] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : piecipuc (5), pcipuc (4), pcipuecu (2), pcipucac (1)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_7iaXpkTr9uoC_djvu.txt
+  * f34r.10,+P0  | EVA: chefalchhs     | skel=[flcs] | old=⟦действие_процесс:КОНТ⟧
+      -> Top 15th–16th c. words : falicis (36), filicis (23), foluciuis (11), ufualcs (5)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f66r.63,+P0  | EVA: sholfordaiin   | skel=[lfrd] | old=⟦редк:FLUID:КОНТ⟧
+      -> Top 15th–16th c. words : iilfiirde (1), hloford (1), aliafrida (1), loifrd (1)
+      -> Attested in books      : bub_gb_7iaXpkTr9uoC_djvu.txt, bub_gb_8xiSsejY3FYC_djvu.txt
+  * f70r1.4,@Ri  | EVA: yfcheodly      | skel=[fcdl] | old=⟦и_редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : fcdl (2), fcdla (2), ficedula (1), facdl (1)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_7iaXpkTr9uoC_djvu.txt
+  * f77r.46,+P0  | EVA: chlchpsheey    | skel=[lcps] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : lcpus (8), locps (3), licecpius (1), lcpohs (1)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_8xiSsejY3FYC_djvu.txt
+  * f77v.29,+P0  | EVA: tchadchy       | skel=[tcdc] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : itcdc (2), tccdc (1), taccidic (1), ttcdoc (1)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_7iaXpkTr9uoC_djvu.txt
+  * f80v.23,+P0  | EVA: polteshol      | skel=[plts] | old=⟦редк:SUBST:КОНТ⟧
+      -> Top 15th–16th c. words : politis (23), politus (21), pultes (14), pultis (12)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f81v.13,+P0  | EVA: dch[s:]ed      | skel=[dcsd] | old=⟦дай_редк:TERM:КОНТ⟧
+      -> Top 15th–16th c. words : dicusad (1), decuuisad (1), dcciusdi (1), iudicsdo (1)
+      -> Attested in books      : bub_gb_8xiSsejY3FYC_djvu.txt, bub_gb_CLuQzz_2UcAC_djvu.txt
+  * f83r.8,+P0   | EVA: shecthedchy    | skel=[ctdc] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : ctdc (18), acctdic (7), cotdc (4), ctdic (2)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_7iaXpkTr9uoC_djvu.txt
+  * f84v.3,@P0   | EVA: cfhdarol       | skel=[cfdr] | old=⟦редк:SUBST:КОНТ⟧
+      -> Top 15th–16th c. words : cofidera (87), cofiderare (7), cofidrra (6), coiifidera (6)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f93r.9,+P0   | EVA: cthoctho'l     | skel=[ctct] | old=⟦признак_связка:КОНТ⟧
+      -> Top 15th–16th c. words : ctct (8), citct (4), coiticte (2), cotact (2)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_-Y8JIN31X8oC_djvu.txt
+  * f105v.23,+P0 | EVA: paradam        | skel=[prdm] | old=⟦редк:FIAT:КОНТ⟧
+      -> Top 15th–16th c. words : pridem (8), periodum (5), pradium (3), pardum (3)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f105v.24,+P0 | EVA: fchedypaiin    | skel=[fcdp] | old=⟦редк:FLUID:КОНТ⟧
+      -> Top 15th–16th c. words : efcdipi (1), afuacuaduop (1), fuchcaddeopiu (1), fucdapi (1)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_7iaXpkTr9uoC_djvu.txt
+  * f106r.34,+P0 | EVA: tcheorsho      | skel=[tcrs] | old=⟦признак_связка:КОНТ⟧
+      -> Top 15th–16th c. words : tcrris (8), tcris (6), tcrius (4), iatcris (3)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f111r.16,+P0 | EVA: dchedshey      | skel=[dcds] | old=⟦дай_редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : dccodis (3), decodis (3), decodiis (2), decodeis (2)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f113v.7,+P0  | EVA: lchealaim      | skel=[lclm] | old=⟦мера_итог:КОНТ⟧
+      -> Top 15th–16th c. words : localium (6), lcalam (2), alculum (2), ualculum (1)
+      -> Attested in books      : BIUSante_pharma_res005020x01_djvu.t, bub_gb_7iaXpkTr9uoC_djvu.txt
+  * f113v.18,+P0 | EVA: tcheepchey     | skel=[tcpc] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : tcpc (2), tuicacpc (1), tcpic (1), tecipic (1)
+      -> Attested in books      : bub_gb_8xiSsejY3FYC_djvu.txt, bub_gb_CLuQzz_2UcAC_djvu.txt
+  * f114v.8,+P0  | EVA: pchedchdy      | skel=[pcdc] | old=⟦редк:PROC:КОНТ⟧
+      -> Top 15th–16th c. words : pcedc (7), pccdc (6), pcdc (4), pcedac (3)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, bub_gb_7iaXpkTr9uoC_djvu.txt
+  * f115r.13,+P0 | EVA: cpholrory      | skel=[cplr] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : coplerio (12), capilloru (10), copleri (5), coplera (4)
+      -> Attested in books      : 2247008R_nlm_nih_gov_djvu.txt, BIUSante_pharma_res005020x01_djvu.t
+  * f116r.28,+P0 | EVA: lshalshy       | skel=[lsls] | old=⟦редк:QUAL:КОНТ⟧
+      -> Top 15th–16th c. words : aliusillius (1), liseoliis (1), lslis (1), lisalis (1)
+      -> Attested in books      : BIUSante_pharma_res005020x01_djvu.t, b33551157_0004_djvu.txt

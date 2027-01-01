@@ -1,0 +1,28 @@
+==============================================================================================
+  13 — SECTION-SPECIFIC RARE LEXICON, FLOWER RECIPES & SCHOLARLY HYPOTHESIS AUDIT
+==============================================================================================
+  Historical texts scanned : 186 books & manuscripts
+
+  1. SECTION-SPECIFIC RARE TERM MATCHING (freq 3..45 inside matching domain):
+  [HERBAL_PHARMA] (rare domain skeletons indexed: 5,150) -> Matches: 1
+     * f20v.1     | EVA: pofochey     | skel=[pfc] -> pufca (rare freq=8, books: BIUSante_pharma_res005020x01_d, bsb00027846_Ortus_sanitatis.tx) | Scholarly plant ID: Foeniculum / Achillea (Фенхель / Тысячелистник — тонко рассечённая перистая листва)
+  [ZODIAC_COSMO] (rare domain skeletons indexed: 1,100) -> Matches: 0
+     (no rare-domain collision)
+  [BALNEO_ROSETTES] (rare domain skeletons indexed: 1,510) -> Matches: 0
+     (no rare-domain collision)
+  [RECIPES] (rare domain skeletons indexed: 1,248) -> Matches: 2
+     * f106r.15   | EVA: podaroar     | skel=[pdr] -> podere (rare freq=3, books: hin-wel-all-00000394-001_djvu., hin-wel-all-00000519-001_djvu.)
+     * f107r.4    | EVA: deeoltedy    | skel=[dlt] -> diluta (rare freq=8, books: demedicamentisli00marcuoft_djv, fasciculusmedici00keth_djvu.tx)
+
+  2. PARALLEL FLOWER-EXTRACTION RECIPES (MS 408 vs 15th–16th C. INCUNABULA):
+     [A] MS 408 Flower Recipes (Herbal / Pharma):
+  * MS 408 f1r.3,+P0   (Botanical plate): признак/qual вещество_энкл/subst смешай/misce цветок/flos и_признак/qual
+  * MS 408 f1v.6,+P0   (Botanical plate): трава/herba цветок_основа/flos в_частица/in_part трава/herba сосуд/vas вари признак/qual сухой_тепл/qual
+  * MS 408 f2r.12,+P0  (Botanical plate): сбор/species признак/qual корень/radix цветок/flos часть_энкл/pars жидкость/aqua и/et сбор/spec
+  * MS 408 f4v.8,+P0   (Botanical plate): корень/radix трава/herba трава_основа/herb цветок/flos
+  * MS 408 f5v.2,+P0   (Botanical plate): трава/herba настой дай_в/da_in цветок/flos
+  * MS 408 f5v.4,+P0   (Botanical plate): отвар/decoctio сбор/species трава/herba дай_в/da_in цветок/flos также/item жидкость/настой
+  * MS 408 f6v.11,+P0  (Botanical plate): вещество/subst готово/fiat цветок_основа/flos часть_маркер/pars_m есть/est
+  * MS 408 f6v.17,+P0  (Botanical plate): также/item есть/est
+     [B] Matching 15th–16th c. Incunabula Flower Formulas (flos/blumen + liquid + heat):
+==============================================================================================

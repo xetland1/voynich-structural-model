@@ -1,0 +1,13 @@
+==============================================================================================
+  46 — CRITICAL-EDITION LABELED SYNOPSES & INTERACTIVE 15th-C. GLOSSARY (V177)
+==============================================================================================
+  Updated Encyclopedia File    : VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html
+  Editorial Synopses Added     : 521 / 521 prescriptions (explicitly labeled)
+  Interactive Glossary Entries : 11 core apothecary & apparatus terms
+
+  SAMPLE LABELED EDITORIAL SYNOPSES:
+  * Prescription #1 -> Take medicinal herb, root, flowers, powder with aqueous liquid; mix thoroughly, simmer in a vessel [until a uniform medicinal preparation is obtained].
+  * Prescription #15 -> Take fresh herb, medicinal herb, root, leaves; mix thoroughly, simmer, boil in a vessel [until a uniform medicinal preparation is obtained].
+  * Prescription #480 -> Take medicinal herb, root, leaves, powder with distillate water and water; grind finely, mix thoroughly, simmer, boil in a cauldron [until a uniform medicinal preparation is obtained].
+  * Prescription #521 -> Take medicinal herb, leaves, powder with distillate water and water; mix thoroughly, digest warmly, simmer, boil in an alembic [until a uniform medicinal preparation is obtained].
+==============================================================================================

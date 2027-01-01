@@ -1,0 +1,30 @@
+==============================================================================================
+  35 — 3-GRAM LATIN RECIPE BENCHMARK (88 BOOKS) & 5-COLUMN MASTER EDITION (V174)
+==============================================================================================
+  Generated 5-Column Master File : VOYNICH_FIVE_COLUMN_MASTER_v174.txt (4,885 aligned lines)
+
+  1. 3-WORD LATIN PHRASE COLLOCATION BENCHMARK (15th–16th C. INCUNABULA):
+     * Reconstructed V173 Latin Trigrams (N=30) : Mean attestation = 0.07 books / 3-gram
+     * Shuffled Same-Lexicon Null 3-Grams (N=30) : Mean attestation = 0.00 books / 3-gram
+     * 3-Gram Syntax Lift = 66.67x | Z-score vs Random Word Order = +1.33
+
+     Attested 3-Word Latin Formulas from V173:
+       - "in vase in"                 : V173 freq= 90x | Attested in  2 / 88 books
+
+  2. SAMPLE 5-COLUMN ALIGNMENT FROM VOYNICH_FIVE_COLUMN_MASTER_v174.txt (f1r.8 & f107r.4):
+     * [f1r.8,+P0]
+       1) EVA   : yshey shody okchoy otchol chocthy os chy dain chor kos
+       2) LAT15 : И смешай/трав misce herbam recipe herbam recipe et coque herbam purus et calidus subst purus da in radicem (wurtzel) vas cum speciebus.
+       3) GLOSS : ⟦и_смешай/трав:QUAL⟧ ⟦смешай/трав:PROC⟧ ⟦возьми_трав:QUAL⟧ ⟦возьми_вари/трав:SUBST⟧ ⟦чист_тепл:QUAL⟧ 【субст_форма/subst】 【признак/qual】 【дай_в/da_in】 【корень/radix】 ⟦сосуд/сбор:STEM⟧
+       4) RUS   : И смешай/трав смешай траву возьми трав возьми вари/трав чист тепл субст форма очищенный добавь в корень сосуд/сбор.
+     * [f107r.4,+P0]
+       1) EVA   : teeody chedain qoteey qokar deeoltedy otar ain chady otokcho qoked okchedy
+       2) LAT15 : Кипяти варён в сосуде хорошо in olla dilutam pulverem aquam destillatam (gebrannt wasser) coque herbam возьми возьми трав в сосуде продукт recipe et coque herbam.
+       3) GLOSS : ⟦кипяти:PROC⟧ ⟦варён:FLUID⟧ 【в_сосуде_хорошо】 【в_котле/in_olla】 ≈【разбавленный_раствор/diluta】 【порошок/pulvis】 【дистиллят_вода/aqua_dest】 ⟦вари/трав:PROC⟧ ⟦возьми_возьми_трав:STEM⟧ ⟦в_сосуде_продукт:STEM⟧ ⟦возьми_вари/трав:PROC⟧
+       4) RUS   : Кипяти варён в сосуде хорошо в котле разбавленный раствор порошок перегнанную воду (дистиллят) отвари траву возьми возьми трав в сосуде продукт возьми вари/трав.
+     * [f116r.1,@P0]
+       1) EVA   : kchdpy shey qokain otalsh?dy qoteey shear ain or llory i'hearamom
+       2) LAT15 : Tere cum in aqua возьми в смешай/трав в сосуде хорошо misce folium aquam destillatam (gebrannt wasser) substantiam порошок.
+       3) GLOSS : ≈【разотри/tere】 【и_с/cum】 【в_воде/in_aqua】 ⟦возьми_в_смешай/трав:PROC⟧ 【в_сосуде_хорошо】 ⟦смешай/лист:SUBST⟧ 【дистиллят_вода/aqua_dest】 【вещество_энкл/subst】 ⟦порошок:QUAL⟧ ⟦редк:FIAT:КОНТ⟧
+       4) RUS   : Разотри и с в воде возьми в смешай/трав в сосуде хорошо смешай лист перегнанную воду (дистиллят) вещество порошок.
+==============================================================================================

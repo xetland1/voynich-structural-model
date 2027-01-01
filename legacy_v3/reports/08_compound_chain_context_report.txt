@@ -1,0 +1,18 @@
+==============================================================================================
+  08 — EXTENDED COMPOUND (P1), CHAIN-AFFIX (P3) & PARALLEL CONTEXT (P5) ABLATION
+==============================================================================================
+  Total prose tokens                  : 37839
+  Base Attested + ED=1 + T1+T1        : 33056 (87.36%)
+
+  NEW ALGORITHMIC RESOLUTIONS:
+  + P1 [COMPOUND T1+T2 / T2+T1 / T2+T2]: +1534 (+4.05%)  [Null shuffled hit: 110 -> Lift = 13.95x]
+       Examples                        : cthaiin=cth[T2]+aiin[T1], shodary=sho[T1]+dary[T2], pydeey=py[T1]+deey[T2], kchsy=kch[T2]+sy[T1]
+  + P3 [CHAIN-AFFIX >=2 Affixes+Root]  : + 554 (+1.46%)
+       Examples                        : otchol=ot-ch+[ol]+, shcthaiin=sh+[cth]+aiin, sochey=so-ch+[ey]+, otchal=ot-ch+[al]+
+  + P5 [CONTEXT-CLUSTER Parallel Frame]: + 971 (+2.57%)
+       Examples                        : START -> [X:c'y] -> BOTANICAL | START -> [X:cphey] -> FLUID | BOTANICAL -> [X:pshol] -> END
+  ------------------------------------------------------------------------------------------
+  * Remaining MORPH-DERIVED            :  1417 (3.74%)
+  * TRUE IRREDUCIBLE HAPAX FLOOR       :   307 (0.81%)  <-- Unattested isolated hapaxes
+  * TOTAL STRUCTURALLY/LEXICALLY BOUND : 37532 (99.19%)
+==============================================================================================

@@ -1,0 +1,16 @@
+==============================================================================================
+  09 — PARADIGM CLOSURE, AFFIX ED=1 & FINAL HAPAX CATALOG AUDIT (V134)
+==============================================================================================
+  Total prose tokens                  : 37839
+  Prior bound (after Script 08)       : 37532 (99.19%)
+
+  NEW PARADIGM & CONTEXT RESOLUTIONS:
+  + Paradigm Isomorphism (R+A,B -> C) : + 209 (+0.55%)  e.g. ckhar (root=ckh, family=25), cfhaiin (root=cfh, family=3), dcho (root=cho, family=2)
+  + Triple-Chain & Stem/Affix ED=1    : + 388 (+1.03%)  e.g. cthiar [+cthi+ar], cphar [+cph+ar], cfhoaiin [+cfho+aiin]
+  + Extended Semantic Pairs (T2 nbr)  : +  50 (+0.13%)
+  ------------------------------------------------------------------------------------------
+  * Remaining unclosed MORPH          :   473 (1.25%)
+  * FINAL IRREDUCIBLE HAPAX FLOOR     :   212 (0.56%)  (of which 89 have ZL scribal uncertainty flags)
+  * FINAL STRUCTURAL/LEXICAL BOUND    : 37627 (99.44%)
+  * Full folio catalog saved to       : reports/09_irreducible_hapax_catalog.txt
+==============================================================================================

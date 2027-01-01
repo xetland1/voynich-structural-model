@@ -1,0 +1,39 @@
+==============================================================================================
+  30 — COMPLETE DOSSIER OF THE 16 MID-LINE CORE HAPAXES & TRANSPOSITION TEST
+==============================================================================================
+  Damerau Transposition (ab <-> ba) vs Null : 0/16 (0.00% vs 0.00% -> Lift = 0.00x)
+
+  DETAILED LINE-BY-LINE CONTEXT DOSSIER:
+   1. f9r.2,+P0     | EVA: toeoky       | ISOLATED UNIQUE
+      Context: okchody⟦возьми_вари/трав:PROC⟧  --->  [toeoky]  --->  okoiin⟦возьми_жидкость:STEM⟧
+   2. f17r.7,+P0    | EVA: zepchy       | ISOLATED UNIQUE
+      Context: choldshy⟦редк:QUAL:КОНТ⟧  --->  [zepchy]  --->  dc'a【дай_форма/da】
+   3. f20v.1,@P0    | EVA: pofochey     | ISOLATED UNIQUE
+      Context: shy【признак/qual】  --->  [pofochey]  --->  opchy⟦возьми_вари/трав:QUAL⟧
+   4. f26v.9,+P0    | EVA: peshy        | ISOLATED UNIQUE
+      Context: shody⟦смешай/трав:PROC⟧  --->  [peshy]  --->  todydy⟦редк:PROC:КОНТ⟧
+   5. f35v.6,+P0    | EVA: chkcheeu     | ISOLATED UNIQUE
+      Context: tcheey⟦вари/трав:QUAL⟧  --->  [chkcheeu]  --->  chcthaiin⟦чист_тепл:FLUID⟧
+   6. f52r.1,@P0    | EVA: ycphko       | ISOLATED UNIQUE
+      Context: tdokchcfhy⟦редк:QUAL:КОНТ⟧  --->  [ycphko]  --->  ytair⟦и_жидкость:STEM⟧
+   7. f57v.4,+Cc    | EVA: yf           | ISOLATED UNIQUE
+      Context: dkedar⟦дай_продукт:SUBST⟧  --->  [yf]  --->  aros⟦часть_энкл_субст_форма:COMP⟧
+   8. f57v.4,+Cc    | EVA: vo           | ISOLATED UNIQUE
+      Context: deeodal⟦дай_редк:SUBST:КОНТ⟧  --->  [vo]  --->  tchor⟦вари/трав:SUBST⟧
+   9. f58r.26,+P0   | EVA: ofadain      | ISOLATED UNIQUE
+      Context: opcheear⟦возьми_вари/лист:SUBST⟧  --->  [ofadain]  --->  opsheolaiin⟦возьми_смешай:FLUID⟧
+  10. f66v.9,+P0    | EVA: aofchal      | ISOLATED UNIQUE
+      Context: kchy【признак/qual】  --->  [aofchal]  --->  END
+  11. f67v1.21,@Ro  | EVA: ypeeeg       | ISOLATED UNIQUE
+      Context: daiin【дай_в/da_in】  --->  [ypeeeg]  --->  oty【состояние_объекта】
+  12. f68v3.5,@Cc   | EVA: yakeg        | ISOLATED UNIQUE
+      Context: ykos⟦термин_основа_субст_форма:COMP⟧  --->  [yakeg]  --->  s【и_частица/et_part】
+  13. f87v.1,@P0    | EVA: oeeepchody   | ISOLATED UNIQUE
+      Context: todor⟦дай_вещ:SUBST⟧  --->  [oeeepchody]  --->  oldar⟦это_дай_часть:STEM⟧
+  14. f106v.30,+P0  | EVA: oeesysarx    | ISOLATED UNIQUE
+      Context: qody【состояние_объекта】  --->  [oeesysarx]  --->  okeey【хорошо/bene】
+  15. f107r.4,+P0   | EVA: deeoltedy    | ISOLATED UNIQUE
+      Context: qokar【в_котле/in_olla】  --->  [deeoltedy]  --->  otar【порошок/pulvis】
+  16. f107r.42,+P0  | EVA: paichy       | ISOLATED UNIQUE
+      Context: ykchey⟦и_вари/трав:QUAL⟧  --->  [paichy]  --->  okeey【хорошо/bene】
+==============================================================================================

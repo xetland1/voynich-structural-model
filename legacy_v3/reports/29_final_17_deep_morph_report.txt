@@ -1,0 +1,18 @@
+==============================================================================================
+  29 — DEEP TIER 1–4 MORPHOLOGICAL & THERMAL-SHIFT AUDIT ON FINAL 17 TOKENS
+==============================================================================================
+  Resolved vs Null Control : 8/17 (47.06% vs 5.90% shuffled null -> Lift = 7.98x)
+
+  NEWLY RESOLVED FORMS:
+  * f7v.7      | okshodeeeb    -> oksh⟦возьми_смешай/трав:STEM⟧ + odeeed(~oleeed⟦это_кипяти:PROC⟧)
+  * f58r.26    | ofadain       -> ofa(~opa⟦o_мера_a:MORPH3⟧) + dain【дай_в/da_in】
+  * f67v1.21   | ypeeeg        -> yp(~op⟦o_мера:MORPH3⟧) + eeey⟦кипяти:QUAL⟧
+  * f68v3.5    | yakeg         -> ya(~yo【дай_форма/da】) + key【и_также/et】
+  * f86v3.29   | toeeedchy     -> toeee[IGNIS_MAX] + dchy⟦дай_вари/трав:QUAL⟧
+  * f87r.11    | psheodshy     -> psheo(~pshey⟦смешай/трав:QUAL⟧) + dshy⟦дай_смешай/трав:QUAL⟧
+  * f87v.1     | oeeepchody    -> oeee[IGNIS_MAX] + pchody⟦вари/трав:PROC⟧
+  * f114v.22   | ykedckhy      -> yke(~oke⟦варён:STEM⟧) + dckhy⟦дай_мелко_чист:QUAL⟧
+
+  * TRUE IRREDUCIBLE FLOOR : 9 tokens (0.024% of MS 408)
+  * Remaining list         : toeoky@f9r.2, oaorar@f16v.13, pofochey@f20v.1, peshy@f26v.9, tdokchcfhy@f52r.1, ycphko@f52r.1, yf@f57v.4, vo@f57v.4, opailo@f114r.11
+==============================================================================================

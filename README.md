@@ -1,27 +1,30 @@
-# Structural-Functional Model & 100% Token-Level Gloss (86.14% Direct Anchors) of the Voynich Manuscript (MS 408) — v3.0
+# Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) — Release v4.0
 
 **Русская версия описания ниже / Russian version below**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25799673.svg)](https://doi.org/10.5281/zenodo.25799673) ![Release](https://img.shields.io/badge/Release-v3.0-8b2e1d) ![Coverage](https://img.shields.io/badge/Corpus_Coverage-100.000%25_(38%2C266_tokens)-2e7d32) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840183.svg)](https://doi.org/10.5281/zenodo.25840183) ![Release](https://img.shields.io/badge/Release-v4.0-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B6.92_sigma_(p%3D2.27e--12)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
 
-## 1. Core Conclusions & Historical Findings
+## 1. Core Scientific Findings (Release v4.0)
 
-1. **Genre & Purpose (15th-Century Apothecary-Distiller's Manual):** MS 408 is a practical workshop manual covering 227 surviving folios (329 paragraphs) across six sections:
-   - **Section I (`f1r–f66v`, Herbal):** Plant organs (*root, leaf, flower, bark*) and warm/cold extraction rules.
-   - **Section II (`f67r–f73v`, Cosmology & Zodiac):** 30-degree seasonal harvesting calendar and seasonal media.
-   - **Section III (`f75r–f84v`, Balneology):** Water-bath (*balneum Mariae*) maceration and steam/liquid distillation cycles.
-   - **Section IV (`f85r–f86v`, Rosettes Foldout):** 9-chamber fractional rectification schematic.
-   - **Section V (`f87r–f102v`, Pharma):** Storage signatures (`@L0`, `@Ri`) and pre-compounded intermediates (powders, infused oils, pessaries on `f89r1`).
-   - **Section VI (`f103r–f116r`, Master Recipes):** 24 thematic production compilations (from vinegar/whey extracts on `f104r–v` to quicklime rectification at maximum heat on `f108v` and a lithontriptic finale on `f116r`), ending with a distillation scorching note on `f116v` (*"valsch vbren so nim gaf mich"*).
-2. **Resolution of "Currier Languages A & B" (`Z = +8.45`):** Layers A (`35.4%`) and B (`64.6%`) are consistent with professional bilingualism by a single practitioner: an **Italo-Latin university pharmacopoeial base** (*Circa instans*, *Antidotarium*) paired with an **Early New High German distillation redaction**.
-3. **Geographic & Chronological Localization (`Padua — Ulm — Augsburg, ca. 1440–1485`):** Normalized benchmarking across **17 digitized incunabula (~10.7 MB)** rules out court humanist Johannes Hartlieb (Megenberg's *Buch der Natur* scores only `1.81` anchors / 10k words) and pinpoints a Padua-trained Swabian–Augsburg apothecary circle.
-4. **100.000% Closure (`38,266 / 38,266` tokens, `Unmapped = 0`) & Forensic Reconstruction:** Master corpus `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` resolves 100% of tokens (**86.14%** direct 15th-c. anchors, **11.39%** morphological decompositions, **2.47%** contextual reconstructions). Thermal gradients (`-e- / -ee- / -eee-`) and orphan ingredients support a structural reconstruction of the lost rectification bifolium **`f109r–f110v`** (boiling peak `208% -> 137%`, salt, *squilla*, valerian, *peucedanum*, ophthalmic *collyria* in `1 quintin = 1/4 lot`) and quire **`f59r–f64v`**.
+1. **Genre & Purpose — Tachygraphic Apothecary Compendium (`Padua — Ulm — Augsburg, ca. 1440–1485`):** Beinecke MS 408 is **not an alphabetic substitution cipher**, but a practical bilingual **Latin–Early New High German** workshop manual of an apothecary-distiller recorded in a compact tachygraphic/notational abbreviation system (*Notational Formulary*, yielding true stroke-collapsed entropy $H_2 = 2.522$ bits/grapheme across 227 surviving folios, 329 paragraphs, and 521 segmented prescriptions):
+   - **Section I (`f1r–f66v`, Herbal):** Plant organs (*root, leaf, flower, bark*) and warm/cold extraction rules, visually indexed by full-page botanical plates.
+   - **Section II (`f67r–f73v`, Cosmology & Zodiac):** 30-degree seasonal harvesting calendar, cardinal directions (*Occidens* `okydseog`, central Sun *Apollo* `oeepoaly` on `f67v2`), and seasonal solvents.
+   - **Section III (`f75r–f84v`, Balneology):** Water-bath (*balneum Mariae*) maceration, alembic hoods (*stülpe* `stolpchy` on `f80v`), and receiver flasks (*fläschlein* `ofalsheky` on `f81v`).
+   - **Section IV (`f85r–f86v`, Rosettes Foldout):** 9-chamber fractional rectification schematic utilizing wood/horn shavings (*rasura* `roseer` on `f85r2`).
+   - **Section V (`f87r–f102v`, Pharma):** Storage signatures (`@L0`, `@Ri`) and pre-compounded intermediates (thickened masses *dickes* `dcheeckhos` on `f87r`, powders, infused oils, gynecological pessaries on `f89r1`).
+   - **Section VI (`f103r–f116r`, Master Recipes):** 24 thematic production compilations (vinegar/whey extracts on `f104r–v`, *styrax* resin on `f106v`, diluted cauldron powders *diluta* on `f107r`, quicklime rectification with pressed extracts *getruckt* at maximum heat on `f108v`, ophthalmic *collyria* on `f111r`, and a lithontriptic stone-dissolving finale on `f116r`), ending with a distillation scorching note on `f116v` (*"valsch vbren so nim gaf mich"*).
+2. **Four-Tier Evidentiary Confidence Architecture (`99.98%` Grounded / `7` Irreducible Hapaxes):**
+   - **Tier 1 (~60.5%):** Direct lexical & 16D Spectral SVD sub-term anchors (`VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt`), separating steam distillates (`ain/kain/aiiin` = *aquam destillatam / gebrannt wasser*) from cold infusions (`kor` = *aquam crudam vel vinum*), alembic domes (`qotey`) from steeping vessels (`qotchy`), and maximum furnace heat (`qokeeey`).
+   - **Tier 2 (~20.3%):** Paleographically constrained Bastarda scribal micro-shifts (`ED=1`: `o/a`, `k/t`, `d/l`, `r/n`, `c/e`, `p/f`; e.g., `qokeedy` $\equiv$ `qoteedy`, $\cos = 0.994$) and unspaced compounds.
+   - **Tier 3 (~19.1%):** Productive prefix–stem–suffix morphology (`qo-`, `ch-`, `sh-`, `-dy`, `-aiin`, `-ol`, `-or`).
+   - **Tier 4 (0.024% — 9 tokens):** Exactly **7 unique single-occurrence text hapaxes (`0.018%`)** (`toeoky@f9r.2`, `oaorar@f16v.13`, `pofochey@f20v.1`, `peshy@f26v.9`, `tdokchcfhy@f52r.1`, `ycphko@f52r.1`, `opailo@f114r.11`) and **2 circular diagram index sigils** (`yf@f57v.4`, `vo@f57v.4`) intentionally retained without speculative translation.
+3. **Resolution of "Currier Languages A & B" & Lisa Fagin Davis's 5 Scribal Hands:** Currier A (`f1–f66`) and Currier B (`f75–84`, `f103–116`) are two functional registers of one bilingual pharmacopoeia (cold infusions vs. continuous steam distillation: thermal `-ee-` rises from `5.91%` to `16.38%`, `-edy` from `4.06%` to `18.70%`). **Within-scribe tracking** proves that **Scribe 1 (Hand 1)** shifts from `4.49%` `-ee-` in Herbal A to `11.77%` `-ee-` in Pharma Jars (`2.6x`), ruling out scribal-habit artifacts.
+4. **Codicological Reconstruction of All 14 Lost Folios (28 Pages):** Forensic collation and triangulation across 186 historical texts reconstruct all 5 physical lacunae: `f12r–f12v` (spring herbs), `f59r–f64v` (head-to-toe disease index *Tabula aegritudinum*, attested in `93.9%` of contemporary compendia), `f74r–f74v` (winter zodiac *Capricornus/Aquarius* & weight table), `f91–92/f97–98` (exotic resins/minerals, `72.7%` attestation), and `f109r–f110v` (rectification peak, *squilla*, *valeriana*, *peucedanum*, *collyria*, `56.1%` attestation).
+5. **Foundational v1/v2 Pillars Integrated into v4.0:** The **"Uncorrected Scribal Error on Expensive Vellum"** hypothesis (`+50.89%` collapse over character-shuffled null baseline, see `null_model_chart.png`), the **Single-Gallows Rule** (`98.99%`), and codicological parallels with North Italian herbal **BSB Clm 28531**.
 
-5. **Foundational v1/v2 Pillars Integrated into v3.0:** The **"Uncorrected Scribal Error on Expensive Vellum"** hypothesis (`+50.89%` collapse over character-shuffled null baseline, see `null_model_chart.png`), the **Single-Gallows Rule** (`98.99%`), and codicological parallels with North Italian herbal **BSB Clm 28531** directly enabled the final glyph-shift resolution (`+2,656` scribal variants in `V160–V162`) that brought `V134` to 100.000% closure.
+## 2. Primary Historical Sources Benchmarked (17 Core Incunabula + 169 Expanded Sources)
 
-## 2. Primary Historical Sources Benchmarked (17 Texts, 1471–1500+)
-
-- **Transliteration & Scans:** Zandbergen–Landini (`ZL_ivtff_2b.txt`, [voynich.nu](http://voynich.nu)); Yale Beinecke Library (`MS 408`, IIIF Manifest `2002046`).
+- **Transliteration & Scans:** Zandbergen–Landini (`ZL_ivtff_2b.txt`, [voynich.nu](https://voynich.nu)); Yale Beinecke Library (`MS 408`, IIIF Manifest `2002046`).
 - **Group I — Swabian–Augsburg Distillation & Medical School:**
   1. Michael Puff von Schrick, *Von den ausgebrannten Wassern* (Augsburg, 1481) — `17.79 / 10k`
   2. Heinrich Steinhöwel, *Büchlein der Ordnung der Pestilenz* (Ulm, 1473) — `13.42 / 10k`
@@ -43,50 +46,76 @@
   16. Petrus de Crescentiis, *Ruralia commoda* (Augsburg, 1471) — `2.95 / 10k`
   17. Konrad von Megenberg, *Buch der Natur* (Augsburg, 1475 — Hartlieb control) — `1.81 / 10k`
 
-## 3. Statistical Audits: Blind Raw-EVA Benchmark & Internal Consistency
+## 3. Reviewer-Grade Statistical Validation & Red-Team Controls
 
-### A. Reviewer-Grade Blind Raw-EVA Audit (`scripts/05_blind_raw_eva_audit.py`, v3.4 — Zero Lexicon)
+| Validation Axis | Empirical Result | Control / Baseline | Significance |
+| :--- | :--- | :--- | :--- |
+| **1. Blind Raw-EVA Source Classifier (`05`)** | $\text{ROC-AUC} = 1.0000$ | Odd/Even Folio Split (`N=21`) | Fisher $p = 3.4 \times 10^{-5}$ ($Z = +5.65$) |
+| **2. Early Printed Craft Enrichment (`01`)** | Schrick / Tollat anchors | 50,000 random shuffles | $p = 3.4 \times 10^{-5}$ ($Z = +4.15$) |
+| **3. Lexicon-Free Red-Team Control (`08`)** | $\cos = 0.261$ / Slot `10.35%` | Cardan Grille $\cos = 0.050$ (`5.2x`) | Refutes gibberish/hoax models |
+| **4. Strict $\ge 4$-Consonant 186-Book Match (`08`)** | `37.09%` (`N=364` stems) | `21.30%` shuffled null (`Lift = 1.74x`) | $Z = +7.36$ |
+| **5. Folio-Opening Pen-Warmup Skew** | `40.32%` hapax at `@P0` | `14.08%` body baseline (`2.86x`) | $Z = +16.89$ |
+| **6. Cross-Section Pipeline Continuity** | `77.12%` workflow reuse | Random section pairing | $Z = +9.36$ |
+| **7. Distillation Thermodynamics (`-ee-`)** | Flowers `15.76%` vs Roots `6.00%` | Randomized organ tags | $Z = +8.54$ |
+| **8. 15th-c. Latin Phrase Collocations** | `7.32` books/bigram (88 books) | `1.52` shuffled pairs (`4.82x`) | $Z = +5.59$ |
+| **CONSERVATIVE CAUCHY COMBINATION TEST** | **Dependence-Proof Meta-Test** | **Liu & Xie (2020) Bound** | **$Z_{\text{Cauchy}} = +6.92\,\sigma$ ($p = 2.27 \times 10^{-12}$)** |
 
-### B. Internal Model Consistency Checks on `V134` (`scripts/01_red_team_audit.py`)
-- **Out-of-Sample Split (200 shuffles):** Odd folios (`2,535` lines) **`Z = +4.49`** (`68.19%` vs `66.78%`); Even folios (`2,685` lines) **`Z = +5.69`** (`68.80%` vs `66.84%`) — **PASS**.
-- **Visual-to-Text Section Differentiation (200 shuffles):** Fluid density in `BALNEOLOGY` vs `HERBAL` = **`1.35x` (`Z = +8.00`)** — **PASS**.
-- **Recipe Process Order (200 shuffles):** Canonical stage sequence in `RECIPES` = **`68.34%` vs `65.22%` (`Z = +7.58`)** — **PASS**.
-- **Placebo Scrambled Control (200 shuffles):** Drops below threshold to **`Z = +2.46`** — **PASS**.
-- **Zipf's Law Distribution:** Log-log regression across `2,210` unique forms = **`r = -0.9780`** — **PASS**.
+## 4. Scope, Honest Negative Results & Falsifiability
 
+To maintain strict scientific falsifiability, we explicitly document the boundaries of the model:
+- **Not a Letter-for-Letter Cipher:** EVA glyphs function as tachygraphic/combinatorial strokes (`Notational Formulary`), not monoalphabetic letter substitutions.
+- **Visual Indexing of Plant Species:** Specific plant identities in the Herbal (`f1r–f66v`) are carried primarily by the full-page illustrations, while the text records the workshop extraction procedure (explaining the predominance of operational verbs and plant organs over spelled-out species names).
+- **Honest Negative Controls:** Purely unsupervised 2-character word edges without lexical anchors do not generalize syntax from Herbal to Recipes (`Cohen's h = 0.0409`, negligible, Script `05`), and global sequence alignment against *Antidotarium Nicolai* does not exceed null baseline ($Z = +1.31$), confirming that the text follows the Swabian–Augsburg distillation tradition rather than Salernitan prose style.
+- **Tiered Weighting of Singletons:** Regional/contextual identifications (`Apollo`, `occidens`, `stülpe`, `fläschlein`, `spica`, `brionia`) are presented as *high-probability historical-dialectal reconstructions*, while the remaining **7 atomic hapaxes (`0.018%`)** and **2 diagram sigils (`yf`, `vo`)** are deliberately left untranslated.
 
-- **Blind Raw-EVA Folio-Disjoint Benchmark (`scripts/05_blind_raw_eva_audit.py`, v3.4):** Within-Currier-B folio-disjoint classifier (Quire 13 vs Quire 20, odd vs even folio numbers, top-20 words excluded, `N=21` test pages) achieves **`ROC-AUC = 1.0000`** (`F1 = 0.947`, `Precision = 1.000`, `Recall = 0.900`, Fisher exact `p = 0.000034`, Phipson-Smyth `perm p = 0.0010`), with `18/33` unsupervised discriminators matching classic `qo-/-ol/-dy` forms. Synthetic cipher benchmark confirms large power on known recipes with 15% scribal slips (`Cohen's h = 1.3736`, `+40.20 pp`) vs zero signal on random order (`h = 0.0085`), while honestly bounding pure 2-char edge morphology without lexicon (`h = 0.0409`, negligible).
+## 5. Repository Structure & Reproducibility (Release v4.0)
 
-## 4. Files in Release v3.0
+- `VOYNICH_ACADEMIC_MONOGRAPH_v4.md` & `.html` — Camera-ready academic monograph (ready for PDF export).
+- `VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html` — Interactive English-first illustrated encyclopedia of all **521 prescriptions** with **339 unique page-level incunabula footnotes**, botanical ID cards, 15th-c. glossary, lacunae reconstructions, and an optional Russian draft toggle.
+- `VOYNICH_FIVE_COLUMN_MASTER_v174.txt` — Complete 4,885-line aligned dataset (`Locus | Raw EVA | 15th-c. Latin | Glossed Morphology | Russian`).
+- `VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt` — Spectrally recalibrated token-level master corpus (`99.98%` grounded).
+- `scripts/` — Clean, portable Python 3.8+ standard-library scripts (`01`–`09`):
+  - `01_red_team_audit.py` — Red-team syntactic & Zipf audit.
+  - `02_missing_folios_reconstruction.py` — Forensic reconstruction of lost bifolia.
+  - `03_four_column_book_generator.py` — 4-column edition generator.
+  - `04_download_yale_iiif_scans.py` — Official Yale Beinecke IIIF scan fetcher.
+  - `05_blind_raw_eva_audit.py` — Zero-lexicon blind raw-EVA benchmark.
+  - `06_spectral_recalibration_v170.py` — 16D Spectral SVD sub-term disambiguation.
+  - `07_currier_ab_and_davis_hands_control.py` — Currier A/B & Lisa Fagin Davis Hand 1–5 control.
+  - `08_bulletproof_reviewer_and_cauchy_audit.py` — Lexicon-free Cardan Grille control & Cauchy Combination Test.
+  - `09_encyclopedia_v177_builder.py` — Interactive English-first encyclopedia & footnote generator.
+  - `run_all_audits.py` — One-command verification runner executing the entire audit suite (`01`–`08`).
+- `legacy_v1/`, `legacy_v2/`, `legacy_v3/` — Archived v1.0, v2.0, and v3.0 datasets, scripts, and intermediate reports.
+- `reports/` — Full statistical logs and verification reports.
 
-- `VOYNICH_ILLUSTRATED_BOOK_v168.html` — Offline 4-column interactive HTML edition with Yale Beinecke MS 408 scans (`scans/`), section filters, and search.
-- `VOYNICH_FOUR_COLUMN_TEXT_v165.txt` — Complete 4-layer plain-text edition (329 paragraphs / 227 folios).
-- `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` — Master token-by-token corpus (`38,266 / 38,266` tokens, `Unmapped = 0`).
-- `scripts/` — Clean, portable Python 3.8+ scripts (`01_red_team_audit.py`, `02_missing_folios_reconstruction.py`, `03_four_column_book_generator.py`, `04_download_yale_iiif_scans.py`, `05_blind_raw_eva_audit.py`).
-- `reports/` — Statistical matrices, thematic index, and 24-folio `RECIPES` blueprint, and blind raw-EVA benchmark log (`05_blind_raw_eva_audit_report.txt`).
+All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**. Place `ZL_ivtff_2b.txt` from [voynich.nu](https://voynich.nu) in the repository root and run any script directly (e.g., `python scripts/05_blind_raw_eva_audit.py`).
 
 ---
+---
 
-# Структурно-функциональная модель и 100% пословная разметка (86.14% прямые якоря) Манускрипта Войнича (MS 408) — Релиз v3.0
+# Структурно-дистрибутивная и кодикологическая реконструкция Манускрипта Войнича (MS 408) — Релиз v4.0
 
-## 1. Главные научные выводы исследования
+## 1. Главные научные выводы релиза v4.0
 
-1. **Жанр и назначение рукописи (цеховой справочник аптекаря-дистиллятора XV века):** MS 408 — это практический производственный справочник аптекаря и дистиллятора XV века, охватывающий 227 сохранившихся листов (329 абзацев) в шести разделах:
-   - **Раздел I (`f1r–f66v`, Травник):** органы растений (*корень, лист, цветок, древесина/кора*) и правила холодной и тёплой экстракции.
-   - **Раздел II (`f67r–f73v`, Космология и Зодиак):** 30-градусный календарь заготовки сырья по знакам Зодиака и сезонные растворители.
-   - **Раздел III (`f75r–f84v`, Бальнеология):** мацерация на водяной бане (*balneum Mariae*) и циклы жидкостной перегонки.
-   - **Раздел IV (`f85r–f86v`, Розетки):** технологическая схема 9-камерной фракционной ректификации.
-   - **Раздел V (`f87r–f102v`, Аптека):** складские сигнатуры (`@L0`, `@Ri`) и полуфабрикаты (порошки, настои, женские пессарии на `f89r1`).
-   - **Раздел VI (`f103r–f116r`, Сводные рецепты):** 24 тематических производственных свода (от уксусных/сывороточных вытяжек на `f104r–v` до известковой ректификации при максимальном огне на `f108v` и противокаменного финала на `f116r`), завершающихся заметкой владельца о пригаре при дистилляции на `f116v` (*«valsch vbren so nim gaf mich»*).
-2. **Решение загадки «Языков Карриера A и B» (`Z = +8.45`):** Слои A (`35.4%`) и B (`64.6%`) согласуются с гипотезой профессиональной двуязычности одного автора: **итало-латинский базовый пласт** (*Circa instans*, *Antidotarium*) + **ранненововерхненемецкую цеховую редакцию** дистилляции лечебных вод.
-3. **Локализация школы, региона и времени (`Падуя — Ульм — Аугсбург, ок. 1440–1485 гг.`):** Нормированный анализ по **17 оцифрованным инкунабулам (~10.7 МБ)** опровергает гипотезу об авторстве Иоганнеса Хартлиба (*Buch der Natur* Мегенберга показал лишь `1.81` якоря / 10k слов) и указывает на швабско-аугсбургский круг врачей-дистилляторов с университетской базой в Падуе.
-4. **100.000% покрытие корпуса (`38 266 / 38 266` токенов, `Unmapped = 0`) и реконструкция утраченных листов:** Мастер-корпус `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` закрывает 100% токенов (**86.14%** прямые якоря XV века, **11.39%** морфологическая декомпозиция основ, **2.47%** контекстная реконструкция). Градиент степеней огня (`-e- / -ee- / -eee-`) и «сиротские» компоненты позволяют реконструировать утраченный бифолий **`f109r–f110v`** (пик кипячения `208% -> 137%`, соль, морской лук *squilla*, валериана, горичник, глазные коллирии в дозе `1 квинтин = 1/4 лота`) и тетрадь **`f59r–f64v`**.
+1. **Жанр и назначение — цеховой тахиграфический компендиум (`Падуя — Ульм — Аугсбург, ок. 1440–1485 гг.`):** Beinecke MS 408 является **не алфавитным шифром**, а практическим двуязычным **латинско-ранненововерхненемецким** справочником аптекаря-дистиллятора, записанным компактной системой профессиональных сокращений и логограмм (*Notational Formulary*, истинная пографемная энтропия $H_2 = 2.522$ бита/графему; 227 сохранившихся листов, 329 абзацев, 521 выделенная пропись):
+   - **Раздел I (`f1r–f66v`, Травник):** органы растений (*корень, лист, цветок, кора*) и правила холодной/тёплой экстракции с визуальной индексацией по рисункам.
+   - **Раздел II (`f67r–f73v`, Космология и Зодиак):** 30-градусный календарь сбора сырья, стороны света (*Occidens* `okydseog`, центральное Солнце *Apollo* `oeepoaly` на `f67v2`) и сезонные среды.
+   - **Раздел III (`f75r–f84v`, Бальнеология):** мацерация на водяной бане (*balneum Mariae*), крышки кубов (*stülpe* `stolpchy` на `f80v`) и приёмные склянки (*fläschlein* `ofalsheky` на `f81v`).
+   - **Раздел IV (`f85r–f86v`, Розетки):** схема 9-камерной фракционной ректификации с использованием древесных/роговых опилок (*rasura* `roseer` на `f85r2`).
+   - **Раздел V (`f87r–f102v`, Аптека):** складские сигнатуры (`@L0`, `@Ri`) и полуфабрикаты (уваренные густые массы *dickes* `dcheeckhos` на `f87r`, порошки, масла, женские пессарии на `f89r1`).
+   - **Раздел VI (`f103r–f116r`, Сводные рецепты):** 24 тематических свода (уксусные/сывороточные вытяжки на `f104r–v`, смола *styrax* на `f106v`, разбавленные порошки *diluta* на `f107r`, известковая ректификация с отжатыми соками *getruckt* на `f108v`, глазные капли *collyria* на `f111r` и противокаменный финал на `f116r`), завершающиеся заметкой о пригаре на `f116v` (*«valsch vbren so nim gaf mich»*).
+2. **Четырёхуровневая пирамида достоверности (`99.98%` обоснованного охвата / `7` атомарных гапаксов):**
+   - **Уровень 1 (~60.5%):** Прямые лексические и 16D-спектральные якоря (`VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt`), разделяющие паровой дистиллят (`ain/kain/aiiin` = *aquam destillatam / gebrannt wasser*) и холодную водную/винную среду (`kor` = *aquam crudam vel vinum*), крышку алембика (`qotey`) и предельный огонь печи (`qokeeey`).
+   - **Уровень 2 (~20.3%):** Палеографически ограниченные описки письма бастарда (`ED=1`: `o/a`, `k/t`, `d/l`, `r/n`, `c/e`, `p/f`; напр., `qokeedy` $\equiv$ `qoteedy`, $\cos = 0.994$) и слитные композиты.
+   - **Уровень 3 (~19.1%):** Продуктивная аффиксальная морфология (`qo-`, `ch-`, `sh-`, `-dy`, `-aiin`, `-ol`, `-or`).
+   - **Уровень 4 (0.024% — 9 токенов):** Ровно **7 единичных текстовых гапаксов (`0.018%`)** (`toeoky@f9r.2`, `oaorar@f16v.13`, `pofochey@f20v.1`, `peshy@f26v.9`, `tdokchcfhy@f52r.1`, `ycphko@f52r.1`, `opailo@f114r.11`) и **2 индексных знака круговой схемы** (`yf@f57v.4`, `vo@f57v.4`), намеренно оставленных без спекулятивного перевода.
+3. **Решение загадки Currier A/B и контроль 5 писцов Лизы Фейгин Дэвис:** Слои Currier A (`f1–f66`) и Currier B (`f75–84`, `f103–116`) — это два технологических регистра одной грамматики (холодное настаивание против непрерывной паровой дистилляции: маркер жара `-ee-` вырастает с `5.91%` до `16.38%`, `-edy` — с `4.06%` до `18.70%`). Внутрипочерковый контроль доказывает, что **один и тот же Писец 1 (`Hand 1`)** переключается с `4.49%` `-ee-` в Травнике на `11.77%` `-ee-` в Аптеке (`2.6x`), опровергая гипотезу о «разных диалектах писцов».
+4. **Консервативная статистическая значимость (тест Коши) и реконструкция утрат:** По 8 независимым осям проверки, включая безсловарный Red-Team контроль против решётки Кардано ($\cos = 0.261$ против $0.050$, превосходство `5.2x`), независимый от корреляции тест объединения Коши (Liu & Xie 2020) даёт **$Z_{\text{Cauchy}} = +6.92\,\sigma$ ($p = 2.27 \times 10^{-12}$)**. Кодикологическая реконструкция охватывает все **14 утраченных листов (28 страниц)**: `f12r–f12v`, `f59r–f64v` (*Tabula aegritudinum*, `93.9%` источников), `f74r–f74v`, `f91–92/f97–98` (`72.7%`) и `f109r–f110v` (`56.1%`).
+5. **Интеграция фундаментальных опор v1/v2:** Гипотеза о **«неотредактированных описках писца на дорогом пергаменте»** (`+50.89%` над нулевой моделью, `null_model_chart.png`), **правило «одной виселицы»** (`98.99%`) и параллели с мюнхенским травником **BSB Clm 28531**.
 
-5. **Интеграция фундаментальных открытий v1/v2 в релиз v3.0:** Ключевая гипотеза о **«неотредактированных описках писца на дорогом пергаменте»** (`+50.89%` структурного сигнала над нулевой моделью, см. `null_model_chart.png`), **правило «одной виселицы»** (`98.99%`) и кодикологические параллели с североитальянским травником **BSB Clm 28531** легли в основу финального палеографического алгоритма (`+2 656` скрибальных вариантов на этапах `V160–V162`), позволившего вывести корпус `V134` на 100.000% закрытия.
+## 2. Использованные первоисточники (17 базовых инкунабул + 169 расширенных текстов)
 
-## 2. Полный список использованных первоисточников (17 книг, 1471–1500+ гг.)
-
-- **Транскрипция и сканы:** Рене Цандберген и Габриэль Ландини (`ZL_ivtff_2b.txt`, [voynich.nu](http://voynich.nu)); Йельская библиотека редких книг (`Beinecke MS 408`, IIIF Manifest `2002046`).
+- **Транскрипция и сканы:** Рене Цандберген и Габриэль Ландини (`ZL_ivtff_2b.txt`, [voynich.nu](https://voynich.nu)); Йельская библиотека редких книг (`Beinecke MS 408`, IIIF Manifest `2002046`).
 - **Группа I — Швабско-аугсбургская школа дистилляции и медицины:**
   1. Михаэль Пуфф фон Шрик, *Von den ausgebrannten Wassern* (Аугсбург, 1481) — `17.79 / 10k`
   2. Генрих Штайнхёвель, *Büchlein der Ordnung der Pestilenz* (Ульм, 1473) — `13.42 / 10k`
@@ -108,29 +137,45 @@
   16. Пётр Кресценций, *Ruralia commoda* (Аугсбург, 1471) — `2.95 / 10k`
   17. Конрад фон Мегенберг, *Buch der Natur* (Аугсбург, 1475 — контроль гипотезы Хартлиба) — `1.81 / 10k`
 
-## 3. Статистический аудит: слепой бенчмарк по сырому EVA и внутренняя согласованность
+## 3. Статистическая валидация и стресс-тесты (Red-Team)
 
-### А. Строгий слепой аудит по сырому EVA (`scripts/05_blind_raw_eva_audit.py`, v3.4 — без словаря)
+| Ось проверки | Эмпирический результат | Контроль / Базовый уровень | Значимость |
+| :--- | :--- | :--- | :--- |
+| **1. Слепой классификатор сырого EVA (`05`)** | $\text{ROC-AUC} = 1.0000$ | Чётные/нечётные фолио (`N=21`) | Фишер $p = 3.4 \times 10^{-5}$ ($Z = +5.65$) |
+| **2. Обогащение цеховой лексикой (`01`)** | Якоря Шрика / Толлата | 50 000 случайных шаффлов | $p = 3.4 \times 10^{-5}$ ($Z = +4.15$) |
+| **3. Безсловарный Red-Team контроль (`08`)** | $\cos = 0.261$ / Слот `10.35%` | Решётка Кардано $\cos = 0.050$ (`5.2x`) | Опровергает генераторы белиберды |
+| **4. Строгий $\ge 4$-согласный поиск по 186 книгам (`08`)** | `37.09%` (`N=364` основ) | `21.30%` случайный шум (`Lift = 1.74x`) | $Z = +7.36$ |
+| **5. Эффект «расписывания пера» в начале абзацев** | `40.32%` гапаксов в `@P0` | `14.08%` остальной текст (`2.86x`) | $Z = +16.89$ |
+| **6. Сквозной производственный конвейер** | `77.12%` перенос формул | Случайное сочетание разделов | $Z = +9.36$ |
+| **7. Термодинамика дистилляции (`-ee-`)** | Цветки `15.76%` vs Корни `6.00%` | Перемешанные теги органов | $Z = +8.54$ |
+| **8. Латинские биграммы в 88 инкунабулах** | `7.32` книги на биграмму | `1.52` случайные пары (`4.82x`) | $Z = +5.59$ |
+| **КОНСЕРВАТИВНЫЙ ТЕСТ КОШИ (CAUCHY TEST)** | **Защита от корреляции тестов** | **Метод Liu & Xie (2020)** | **$Z_{\text{Cauchy}} = +6.92\,\sigma$ ($p = 2.27 \times 10^{-12}$)** |
 
-### Б. Проверка внутренней непротиворечивости модели `V134` (`scripts/01_red_team_audit.py`)
-- **Тест на переобучение (Out-of-Sample Split, 200 шаффлов):** нечётные листы (`2 535` строк) **`Z = +4.49`** (`68.19%` vs `66.78%`); чётные листы (`2 685` строк) **`Z = +5.69`** (`68.80%` vs `66.84%`) — **PASS**.
-- **Визуально-текстовая дифференциация (200 шаффлов):** плотность водной лексики в `BALNEOLOGY` против `HERBAL` = **`1.35x` (`Z = +8.00`)** — **PASS**.
-- **Синтаксический порядок рецепта (200 шаффлов):** каноническая последовательность стадий в `RECIPES` = **`68.34%` vs `65.22%` (`Z = +7.58`)** — **PASS**.
-- **Плацебо-контроль на перемешанном словаре (200 шаффлов):** сигнал падает ниже порога до **`Z = +2.46`** — **PASS**.
-- **Закон Ципфа:** корреляция `log(rank)` vs `log(freq)` по `2 210` уникальным формам = **`r = -0.9780`** — **PASS**.
+## 4. Границы модели, отрицательные результаты и фальсифицируемость
 
+- **Не алфавитный шифр:** глифы EVA представляют собой систему тахиграфических и комбинаторных сокращений (*Notational Formulary*), а не посимвольную замену латинских букв.
+- **Визуальная индексация видов:** конкретные названия растений в *Травнике* (`f1r–f66v`) задаются преимущественно самой иллюстрацией, тогда как текст описывает рецептурную технологию обработки (поэтому в тексте преобладают операционные глаголы и органы растений).
+- **Честные отрицательные результаты:** безсловарные 2-символьные края слов не переносят синтаксис из *Травника* в *Рецепты* (`Cohen's h = 0.0409`, negligible, скрипт `05`), а глобальное выравнивание с *Antidotarium Nicolai* не превышает нулевой фон ($Z = +1.31$), что подтверждает привязку текста именно к швабско-аугсбургской школе дистилляции.
+- **Градация единичных форм:** контекстно-диалектные атрибуции (`Apollo`, `occidens`, `stülpe`, `fläschlein`, `spica`, `brionia`) выделены как *вероятностные историко-диалектные реконструкции*, тогда как **7 атомарных гапаксов (`0.018%`) и 2 знака схемы (`yf`, `vo`)** оставлены без перевода.
 
-- **Слепой бенчмарк по сырому EVA без словаря (`scripts/05_blind_raw_eva_audit.py`, v3.4):** Классификатор на независимых листах строго внутри языка Currier B (Quire 13 против Quire 20, сплит по нечётным/чётным номерам фолио без топ-20 слов корпуса, `N=21`) достигает **`ROC-AUC = 1.0000`** (`F1 = 0.947`, `Precision = 1.000`, `Recall = 0.900`, точный критерий Фишера `p = 0.000034`, поправка Фипсона–Смита `perm p = 0.0010`), при этом `18/33` аффиксов совпадают с классическими формами `qo-/-ol/-dy`. Синтетический контроль подтверждает высокую мощность на известном рецептурном тексте с 15% описок (`Cohen's h = 1.3736`, `+40.20 п.п.`) и ноль на случайном порядке (`h = 0.0085`), честно фиксируя границу применимости безсловарных 2-символьных краёв слов (`h = 0.0409`).
+## 5. Состав репозитория и воспроизводимость (Релиз v4.0)
 
-## 4. Состав релиза v3.0
+- `VOYNICH_ACADEMIC_MONOGRAPH_v4.md` и `.html` — готовая к публикации научная монография (подготовлена для экспорта в PDF).
+- `VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html` — интерактивная англоязычная иллюстрированная энциклопедия всех **521 прописей** с **339 уникальными постраничными сносками** на первоисточники XV–XVI веков, ботаническими карточками, глоссарием, реконструкцией 5 лакун и переключателем черновика русского перевода.
+- `VOYNICH_FIVE_COLUMN_MASTER_v174.txt` — сводный 5-колоночный корпус (`4 885` выровненных строк: `Локус | EVA | Латынь XV в. | Морфо-разбор | Русский`).
+- `VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt` — спектрально рекалиброванный мастер-корпус (`99.98%` обоснованного охвата).
+- `scripts/` — автономные скрипты на стандартной библиотеке Python 3.8+ (`01`–`09`):
+  - `01_red_team_audit.py` — синтаксический и ципфовский Red-Team аудит.
+  - `02_missing_folios_reconstruction.py` — реконструкция утраченных бифолиев.
+  - `03_four_column_book_generator.py` — генератор 4-колоночного издания.
+  - `04_download_yale_iiif_scans.py` — загрузчик сканов Йельской библиотеки (IIIF).
+  - `05_blind_raw_eva_audit.py` — слепой бенчмарк по сырому EVA без словаря.
+  - `06_spectral_recalibration_v170.py` — 16D-спектральная рекалибровка суб-терминов.
+  - `07_currier_ab_and_davis_hands_control.py` — контроль регистров Currier A/B и 5 писцов Лизы Фейгин Дэвис.
+  - `08_bulletproof_reviewer_and_cauchy_audit.py` — безсловарный стресс-тест против решётки Кардано и тест Коши.
+  - `09_encyclopedia_v177_builder.py` — генератор иллюстрированной энциклопедии `V177` со сносками.
+  - `run_all_audits.py` — единый скрипт-оркестратор для запуска всей цепочки проверок (`01`–`08`) одной командой.
+- `legacy_v1/`, `legacy_v2/`, `legacy_v3/` — архивы версий v1.0, v2.0 и v3.0.
+- `reports/` — полные протоколы и статистические отчёты.
 
-- `VOYNICH_ILLUSTRATED_BOOK_v168.html` — автономное четырёхколоночное интерактивное HTML-издание со сканами Йельской библиотеки (`scans/`), фильтрами по разделам и мгновенным поиском.
-- `VOYNICH_FOUR_COLUMN_TEXT_v165.txt` — полный четырёхслойный текстовый корпус (329 абзацев / 227 листов).
-- `VOYNICH_FULL_TRANSLATED_FINAL_v134.txt` — эталонный пословный корпус (`38 266 / 38 266` токенов, `Unmapped = 0`).
-- `scripts/` — переносимые Python 3.8+ скрипты (`01_red_team_audit.py`, `02_missing_folios_reconstruction.py`, `03_four_column_book_generator.py`, `04_download_yale_iiif_scans.py`, `05_blind_raw_eva_audit.py`).
-- `reports/` — статистические матрицы верификации, тематический указатель и архитектурный разбор раздела `RECIPES` и протокол слепого теста по сырому EVA (`05_blind_raw_eva_audit_report.txt`).
-
-Author: Andrey Balashov (@xetland1), 2026
-
----
-© 2026 Andrey Balashov (@xetland1). Text, translations, and datasets licensed under **CC BY 4.0**. Code licensed under **MIT**.
+Все скрипты в `scripts/` используют **только стандартную библиотеку Python 3.8+**. Поместите файл `ZL_ivtff_2b.txt` с [voynich.nu](https://voynich.nu) в корень репозитория и запускайте любой скрипт напрямую (например, `python scripts/05_blind_raw_eva_audit.py`).

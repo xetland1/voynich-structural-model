@@ -28,7 +28,7 @@ from pathlib import Path
 from collections import Counter, defaultdict
 
 BASE = Path(__file__).resolve().parent.parent
-V134 = BASE / 'VOYNICH_FULL_TRANSLATED_FINAL_v134.txt'
+V134 = BASE / 'legacy_v3' / 'VOYNICH_FULL_TRANSLATED_FINAL_v134.txt'
 OUT_REPORT = BASE / 'reports' / 'V153_missing_folios_reconstruction_report.txt'
 
 ALL_MARKERS = {

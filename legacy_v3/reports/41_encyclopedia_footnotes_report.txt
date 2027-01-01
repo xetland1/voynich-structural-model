@@ -1,0 +1,14 @@
+==============================================================================================
+  41 — ENCYCLOPEDIA EDITION WITH PAGE-LEVEL 15th–16th C. FOOTNOTES (V176)
+==============================================================================================
+  Generated Encyclopedia File     : VOYNICH_ENCYCLOPEDIA_WITH_FOOTNOTES_v176.html
+  Total Prescriptions Annotated   : 499 / 521 (95.8%)
+  Historical Pages Indexed        : 4,871 pages across 15th–16th c. corpus
+
+  SAMPLE GENERATED BIBLIOGRAPHIC & PAGE FOOTNOTES:
+  * Пропись #1 (f1r.1,@P0) -> Mappae Clavicula (Medieval Workshop & Distillation Recipes), стр. 54 | «t postquam residererit sic vitriolum, tere ipsam urinam in mortario, quantu...»
+  * Пропись #15 (f2v.3,+P0) -> Mappae Clavicula (Medieval Workshop & Distillation Recipes), стр. 78 | «de atrinia solidum . amoris aquae libram . balsami . oleo ex olivis denar. ...»
+  * Пропись #120 (f28r.1,@P0) -> Historical Medical / Craft Source (9413021_nlm_nih_gov), стр. 30 | «vngant pul us manuum v aer ir s aR luc P rl TEENURET TONO S ane IM TNR Wee....»
+  * Пропись #480 (f108r.7,+P0) -> Mappae Clavicula (Medieval Workshop & Distillation Recipes), стр. 78 | «de atrinia solidum . amoris aquae libram . balsami . oleo ex olivis denar. ...»
+  * Пропись #521 (f116r.15,+P0) -> Mappae Clavicula (Medieval Workshop & Distillation Recipes), стр. 78 | «de atrinia solidum . amoris aquae libram . balsami . oleo ex olivis denar. ...»
+==============================================================================================

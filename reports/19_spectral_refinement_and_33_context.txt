@@ -1,0 +1,61 @@
+==============================================================================================
+  19 — 16D SPECTRAL EMBEDDINGS & FULL CORPUS LEXICON RECALIBRATION (V134 -> V170)
+==============================================================================================
+  Spectral vocabulary embedded (16D SVD) : 1200 core types
+  Total sub-term disambiguations applied : 741 tokens across 16 lexical rules
+  Specific locus upgrades applied        : 10 hapax resolutions
+  Saved clean master corpus              : VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt
+
+  1. APPLIED SPECTRAL SUB-TERM REFINEMENTS (TOP RULES):
+     * otaiin: 【настой】 -> 【горячая_вытяжка/digestio】           :  145 tokens
+     * sho: 【трава_основа/herb】 -> 【свежая_трава/herba_cruda】   :  125 tokens
+     * otain: 【настой】 -> 【горячая_вытяжка/digestio】            :   91 tokens
+     * ain: 【жидкость_энкл/aqua】 -> 【дистиллят_вода/aqua_dest】  :   87 tokens
+     * qotchy: 【в_сосуде_призн】 -> 【сосуд_настоя/vas_macer】     :   61 tokens
+     * cthol: 【трава/herba】 -> 【свежая_трава/herba_cruda】       :   56 tokens
+     * kain: 【жидкость_энкл/aqua】 -> 【дистиллят_вода/aqua_dest】 :   43 tokens
+     * aiiin: 【жидкость_энкл/aqua】 -> 【дистиллят_вода/aqua_dest】 :   41 tokens
+     * otair: 【настой】 -> 【горячая_вытяжка/digestio】            :   24 tokens
+     * qotey: 【в_сосуде_призн】 -> 【перегонный_куб/alembicus】    :   22 tokens
+     * qokeor: 【отвар/decoctio】 -> 【крепкий_отвар/decoctum_forte】 :   21 tokens
+     * cheeo: 【трава_основа/herb】 -> 【уваренный_экстракт/extractum】 :   21 tokens
+     * kor: 【жидкость_энкл/aqua】 -> 【сырая_вода_вино/aqua_cruda】 :    1 tokens
+     * qokeeey: 【и/et】 -> 【предельный_жар/ignis_max】            :    1 tokens
+     * qokeody: 【трава/herba】 -> 【уваренный_экстракт/extractum】 :    1 tokens
+     * ckhey: 【настой】 -> 【холодная_мацерация/maceratio】        :    1 tokens
+
+  2. ALL 33 REMAINING UNRESOLVED TOKENS IN CLARIFIED V170 CONTEXT:
+   1. f4r.1,@P0     | kodalchy     | >>>[kodalchy]<<< ⟦вари/трав:PROC⟧ 【лист/folium】 【в_среде/in_liq】 【и_с/cum】 【перегонный_куб/alembicus】 ⟦дай_жидкость:STEM⟧ 【корень/radix】 【и_состояние/qual】
+   2. f7v.7,+P0     | okshodeeeb   | >>>[okshodeeeb]<<< ⟦корень_корень_лист:COMP⟧ 【дай_жидкость】 【stechen】 ⟦дай_сосуд/сбор:STEM⟧ ⟦дай_сосуд/сбор:STEM⟧ 【дай_часть/da_pars】 【жидкость_энкл/aqua】
+   3. f9r.2,+P0     | toeoky       | ⟦и_кипячён:QUAL⟧ 【трава/herba】 ⟦и_жидкость:STEM⟧ ⟦возьми_вари/трав:PROC⟧ >>>[toeoky]<<< ⟦возьми_жидкость:STEM⟧ 【есть/est】 【вещество_энкл/subst】 ⟦вари/трав:FLUID⟧
+   4. f16v.13,+P0   | oaorar       | ⟦возьми_часть:STEM⟧ >>>[oaorar]<<<
+   5. f17r.7,+P0    | zepchy       | ≈【трава_основа/herb】 【в_сосуде_призн】 ⟦редк:QUAL:КОНТ⟧ >>>[zepchy]<<< 【дай_форма/da】 ⟦возьми_вари:PROC⟧
+   6. f20v.1,@P0    | pofochey     | 【дай_в/da_in】 【часть_энкл/pars】 ≈【хорошо/bene】 【признак/qual】 >>>[pofochey]<<< ⟦возьми_вари/трав:QUAL⟧ 【в_сосуд/in_ollam】 【вари】 ⟦op_и_dy:MORPH3⟧ ⟦сосуд:QUAL⟧
+   7. f26v.9,+P0    | peshy        | ⟦и_смешай/трав:QUAL⟧ ⟦возьми_смешай/трав:QUAL⟧ ⟦смешай/трав:PROC⟧ >>>[peshy]<<< ⟦редк:PROC:КОНТ⟧
+   8. f52r.1,@P0    | tdokchcfhy   | >>>[tdokchcfhy]<<< ⟦и_редк:TERM:КОНТ⟧ ⟦и_жидкость:STEM⟧ 【трава_часть/herb】 【в_сосуд/in_ollam】 【дай_в/da_in】 ⟦и_вари/трав:QUAL⟧ ⟦возьми_вари/трав:SUBST⟧ 【часть_дай/pars】 【и_состояние/qual】
+   9. f52r.1,@P0    | ycphko       | ⟦редк:QUAL:КОНТ⟧ >>>[ycphko]<<< ⟦и_жидкость:STEM⟧ 【трава_часть/herb】 【в_сосуд/in_ollam】 【дай_в/da_in】 ⟦и_вари/трав:QUAL⟧ ⟦возьми_вари/трав:SUBST⟧ 【часть_дай/pars】 【и_состояние/qual】
+  10. f57r.1,@P0    | poeeockhey   | >>>[poeeockhey]<<< ⟦дай_вещ:FLUID⟧ 【трава_основа/herb】 ⟦смешай/лист:PROC⟧ ⟦редк:QUAL:КОНТ⟧ 【есть/est】 ≈【и_с/cum】 ⟦смешай/лист:PROC⟧ ⟦сосуд:FIAT⟧
+  11. f57v.4,+Cc    | yf           | 【дай_в/da_in】 【и_возьми/et_rec】 ≈【и_возьми/et_rec】 ⟦смешай/лист:FORM⟧ 【объект_маркер/obj】 【в_частица/in_part】 ≈【объект_форма/rec】 【в_частица/in_part】 【объект_маркер/obj】 ⟦кипяти:SUBST⟧ ⟦дай_продукт:SUBST⟧ >>>[yf]<<< ⟦часть_энкл_субст_форма:COMP⟧ 【и_частица/et_part】 【также/item】 ⟦варён:FLUID⟧ 【мера_маркер/mod】 【состояние_объекта】 ⟦ключ_диагр_символ:КОНТ⟧ ⟦дай_редк:SUBST:КОНТ⟧ ⟦признак_связка:КОНТ⟧ ⟦вари/трав:SUBST⟧ 【термин_основа/term】 ⟦продукт:SUBST⟧ 【добавь_в/adde】 【дай_в/da_in】 【жидкость_энкл/aqua】 【сбор/species】 【часть_дай/pars】 ⟦ключ_диагр_символ:КОНТ⟧
+  12. f57v.4,+Cc    | vo           | 【дай_в/da_in】 【и_возьми/et_rec】 ≈【и_возьми/et_rec】 ⟦смешай/лист:FORM⟧ 【объект_маркер/obj】 【в_частица/in_part】 ≈【объект_форма/rec】 【в_частица/in_part】 【объект_маркер/obj】 ⟦кипяти:SUBST⟧ ⟦дай_продукт:SUBST⟧ ⟦конт_субст:SUBST:КОНТ⟧ ⟦часть_энкл_субст_форма:COMP⟧ 【и_частица/et_part】 【также/item】 ⟦варён:FLUID⟧ 【мера_маркер/mod】 【состояние_объекта】 ⟦ключ_диагр_символ:КОНТ⟧ ⟦дай_редк:SUBST:КОНТ⟧ >>>[vo]<<< ⟦вари/трав:SUBST⟧ 【термин_основа/term】 ⟦продукт:SUBST⟧ 【добавь_в/adde】 【дай_в/da_in】 【жидкость_энкл/aqua】 【сбор/species】 【часть_дай/pars】 ⟦ключ_диагр_символ:КОНТ⟧
+  13. f58r.26,+P0   | ofadain      | ⟦смешай/трав:SUBST⟧ 【признак/qual】 ⟦возьми_вари/лист:SUBST⟧ >>>[ofadain]<<< ⟦возьми_смешай:FLUID⟧ ⟦возьми_и_дай_жидкость:STEM⟧ ⟦дай_вещ:FLUID⟧
+  14. f66v.9,+P0    | aofchal      | ⟦дай_вещ:QUAL⟧ ⟦смешай/лист:PROC⟧ ⟦варён:SUBST⟧ 【и_с/cum】 ⟦кипячён:QUAL⟧ ⟦редк:QUAL:КОНТ⟧ 【признак/qual】 >>>[aofchal]<<<
+  15. f67v2.13,@Ro  | okydseog     | >>>[okydseog]<<< ⟦редк:QUAL:КОНТ⟧
+  16. f67v2.13,@Ro  | oeepoaly     | ⟦возьми_редк:TERM:КОНТ⟧ >>>[oeepoaly]<<<
+  17. f67v1.21,@Ro  | ypeeeg       | 【хорошо/bene】 【трава_основа/herb】 【дай_в/da_in】 >>>[ypeeeg]<<< 【состояние_объекта】
+  18. f68r1.7,+Pb   | chkchykoly   | >>>[chkchykoly]<<<
+  19. f68v3.5,@Cc   | yakeg        | 【состояние_объекта】 【сбор/species】 ⟦кипяти:FORM⟧ ⟦чист_тепл:QUAL⟧ ⟦варён:SUBST⟧ ⟦возьми_вари/трав:PROC⟧ 【и_частица/et_part】 【часть_энкл/pars】 ≈【жидкость/aqua】 ⟦возьми_лист:STEM⟧ 【часть_дай/pars】 【трава_основа/herb】 【дай_жидкость/da_liq】 ⟦qo_кипячён_o:MORPH⟧ 【жидкость/aqua】 ⟦возьми_вари/трав:QUAL⟧ 【добавь_в/adde】 ⟦трав_призн:QUAL⟧ ⟦термин_основа_субст_форма:COMP⟧ >>>[yakeg]<<< 【и_частица/et_part】 【в_среде/in_liq】 【часть_энкл/pars】 ⟦и_кипячён:FORM⟧ 【и_состояние/qual】 【есть/est】 【есть/est】 【вари】 【сбор/species】 【в_среде/in_liq】 ⟦кипяти:FORM⟧ 【состояние_объекта】 【часть_дай/pars】 【в_сосуде_сост】 ≈【и_возьми/et_rec】 【и/et】 ⟦дай_вещ:SUBST⟧ 【часть_дай/pars】 ⟦смешай/лист:PROC⟧ ⟦смешай/лист:FORM⟧ 【дай_в/da_in】 ⟦объект_форма_признак:COMP⟧ ⟦объект_форма_сбор:COMP⟧ 【в_среде/in_liq】 【сбор/species】 ≈【и_в_сосуд/et_vas】 ⟦сосуд/сбор:STEM⟧ 【жар/calor】 【хорошо/bene】 ⟦редк:QUAL:КОНТ⟧ ⟦возьми_вари/трав:QUAL⟧ ⟦сосуд_преф_термин_основа_признак:COMP⟧ ⟦дай_вари/трав:SUBST⟧ ⟦раст_компонент:КОНТ⟧
+  20. f80v.7,+P0    | stolpchy     | ⟦это_смешай/трав:SUBST⟧ ⟦вари/трав:QUAL⟧ 【отвар/decoctio】 【смешай/misce】 ⟦в_сосуде_смешай/трав:QUAL⟧ ⟦сбор:QUAL⟧ 【и/et】 >>>[stolpchy]<<<
+  21. f81v.1,@P0    | ofalsheky    | ⟦часть:STEM⟧ 【и_с/cum】 【вари/coque】 ⟦смешай/лист:SUBST⟧ 【добавь_в/adde】 【часть_дай/pars】 【в_среде/in_liq】 ⟦вари/трав:PROC⟧ ≈【признак/qual】 【дай_в/da_in】 >>>[ofalsheky]<<<
+  22. f85r2.6,+Pb   | roseer       | >>>[roseer]<<<
+  23. f86v5.12,+P0  | poraiiidy    | >>>[poraiiidy]<<< ⟦возьми_смешай/трав:FORM⟧ 【сбор_энкл/spec】 【часть_энкл/pars】 【и_с/cum】 ⟦жидкость:STEM⟧ ⟦смешай/лист:PROC⟧ ≈【вари_в_сосуде】 ⟦часть:STEM⟧ 【жидкость_энкл/liq】 ⟦готово_энкл_раст_субст:COMP⟧
+  24. f86v3.29,@Pb  | toeeedchy    | >>>[toeeedchy]<<< ⟦возьми_вари/трав:QUAL⟧ 【вари_в_сосуде】 【смешай/misce】 ⟦и_редк:SUBST:КОНТ⟧
+  25. f87r.2,+P0    | dcheeckhos   | >>>[dcheeckhos]<<< 【и/et】 ⟦цветок_основа_добавь_в:COMP⟧ ⟦и_сосуд:FIAT⟧ ≈【чистый_тепл/purus】 【и_состояние/qual】
+  26. f87r.11,+P0   | psheodshy    | >>>[psheodshy]<<< 【добавь_в/adde】 ≈【трава_основа/herb】 ⟦сбор_добавь_в:COMP⟧ 【трава/herba】 ≈【это_вари/hoc_proc】
+  27. f87v.1,@P0    | oeeepchody   | 【и/et】 【дай_в/da_in】 ⟦ввод_класс:INIT⟧ ⟦смешай/трав:PROC⟧ ⟦дай_вари/лист:PROC⟧ ⟦дай_вещ:SUBST⟧ >>>[oeeepchody]<<< ⟦это_дай_часть:STEM⟧
+  28. f105r.14,+P0  | kesoar       | >>>[kesoar]<<< ⟦в_сосуде_кипяти:PROC⟧ ⟦кипяти:PROC⟧ 【добавь_в/adde】 【жидкость_энкл/liq】 【мелко_чисто/subtiliter】 ≈【приготовь_в_сосуде】 【вари/coque】 ⟦кипячён:QUAL⟧ ⟦в_сосуде_кипяти:PROC⟧ 【трава_основа/herb】 【хорошо/bene】
+  29. f105v.32,+P0  | rairapy      | ⟦часть:STEM⟧ ⟦сосуд:FLUID⟧ ⟦в_сосуде_жидкость:STEM⟧ 【часть_энкл/pars】 ⟦редк:QUAL:КОНТ⟧ ⟦в_сосуде_кипяти:PROC⟧ 【в_воде/in_aqua】 ⟦в_сосуде_продукт:FLUID⟧ ⟦a_мера_o:MORPH3⟧ >>>[rairapy]<<<
+  30. f108r.17,+P0  | fcheokair    | >>>[fcheokair]<<< ⟦возьми_продукт:FLUID⟧ 【вари/coque】 ⟦в_сосуде_кипячён:STEM⟧ 【жидкость/aqua】 【разотри/tere】 ⟦жидкость:STEM⟧ ⟦часть:STEM⟧ 【вари/coque】 ⟦продукт:FIAT⟧
+  31. f111v.12,+P0  | kshartar     | ⟦в_сосуде_часть:STEM⟧ 【дистиллят_вода/aqua_dest】 【и_с/cum】 【хорошо/bene】 【в_воде/in_aqua】 【мелко_чисто/subtiliter】 【свежая_трава/herba_cruda】 ⟦вари/трав:SUBST⟧ 【и_с/cum】 【мелко_чисто/subtiliter】 >>>[kshartar]<<<
+  32. f114r.11,+P0  | opailo       | ⟦дай_в_вари/трав:QUAL⟧ ≈【состояние_объекта】 ⟦в_сосуде_продукт:FLUID⟧ ⟦дай_это_порошок:STEM⟧ 【смешай/misce】 【вари_в_сосуде】 ⟦вари:PROC⟧ ⟦это_трав:QUAL⟧ ≈【дай_в/da_in】 【мелко_чисто/subtiliter】 >>>[opailo]<<<
+  33. f114v.22,+P0  | ykedckhy     | ⟦и_варён:SUBST⟧ ≈【смешай/misce】 【в_воде/in_aqua】 ⟦в_сосуде_вари/трав:QUAL⟧ 【мелко_чисто/subtiliter】 ⟦это_продукт:QUAL⟧ ⟦возьми_вари/трав:QUAL⟧ >>>[ykedckhy]<<<
+==============================================================================================

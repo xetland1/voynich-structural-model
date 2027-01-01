@@ -1,0 +1,19 @@
+==============================================================================================
+  06 — CONFIDENCE PYRAMID ABLATION & HELD-OUT SKELETON VALIDATION (V134)
+==============================================================================================
+  Total prose tokens evaluated : 37839
+  Held-out medieval files      : 25 independent texts (7523 unique >=4-cons skeletons)
+
+  CONFIDENCE PYRAMID (MUTUALLY EXCLUSIVE ABLATION):
+  * Tier 1 [DIRECT — Attested 15th-c. |Z|>=2.5]  : 22407 ( 59.22%)
+  * Tier 2 [DIRECT-SHIFT — d=1 Scribal Variants] :  7693 (+20.33%)  [tagged: 1381, algo ED=1: +6312]
+    -> New ED=1 scribal matches found          : ykal->ykl【признак/qual】, kor->kar【часть/pars】, sholdy->shldy【смешай/misce】, sory->sor【вещество/subst】
+    => Subtotal DIRECT+ (Attested + d=1 Shift)   : 30100 ( 79.55%)
+  * Tier 3 [MORPH-ATTESTED — Verified Root+Affix]:  6813 (+18.01%)
+    => Subtotal Lexically Grounded (Tiers 1–3)   : 36913 ( 97.55%)
+  * Tier 4 [SKELETON-HELD-OUT — >=4-cons Root]   :    71 (+ 0.19%)  e.g. dlocto[dlct]->⟦дай_редк:TERM:КОНТ⟧, cholcthom[lctm]->⟦редк:FIAT:КОНТ⟧, rchealcham[rclcm]->⟦редк:FIAT:КОНТ⟧
+    -> Held-Out Skeleton Hit vs Random Null      : 18.44% observed vs 4.40% random noise (4.19x)
+  * Tier 5 [CONTEXT-ONLY — Rare Contextual]      :   855 (+ 2.26%)
+  ------------------------------------------------------------------------------------------
+  * TOTAL CORPUS COVERAGE                        : 37839 (100.00%)
+==============================================================================================

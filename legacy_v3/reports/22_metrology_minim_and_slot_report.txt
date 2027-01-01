@@ -1,0 +1,45 @@
+==============================================================================================
+  22 — APOTHECARY METROLOGY, BASTARDA MINIM-CONFUSION & CONTEXT-SLOT AUDIT (CORE-30)
+==============================================================================================
+  1. FULL RAW LINE AT f105v.32 (COMMA BOUNDARY CHECK):
+     * <%>poar.keeodaiin.qoair.ar.a{iphh}ey.qoeedeody.qokaiin.qotedair.apo,rairapy
+
+  2. MEDIEVAL APOTHECARY METROLOGY & MEASURES: 2/30 tokens
+  * f105r.14,+P0  | kesoar       | skel=[ksr] -> caesura / cassia / kesar (мера отсечения / кассия)
+  * f111v.12,+P0  | kshartar     | skel=[krtr] -> quartarium / quartar (кварта — мера объёма/веса 1/4)
+
+  3. BASTARDA MINIM-CHAIN CONFUSION (iii/ii/n/m/u/r -> M): 0/30 (0.00% vs 0.00% shuffled null -> Lift = 0.00x)
+     (none)
+
+  4. MARKOV CONTEXT-SLOT IMPUTATION FOR REMAINING ISOLATED TOKENS:
+  * f4r.1,@P0     | kodalchy     -> Predicted Slot: QUAL_MOD      (L=START | R=⟦вари/трав:PROC⟧)
+  * f7v.7,+P0     | okshodeeeb   -> Predicted Slot: QUAL_MOD      (L=START | R=⟦корень_корень_лист:COMP⟧)
+  * f9r.2,+P0     | toeoky       -> Predicted Slot: QUAL_MOD      (L=⟦возьми_вари/трав:PROC⟧ | R=⟦возьми_жидкость:STEM⟧)
+  * f16v.13,+P0   | oaorar       -> Predicted Slot: VESSEL_DOSE   (L=⟦возьми_часть:STEM⟧ | R=END)
+  * f17r.7,+P0    | zepchy       -> Predicted Slot: QUAL_MOD      (L=⟦редк:QUAL:КОНТ⟧ | R=【дай_форма/da】)
+  * f20v.1,@P0    | pofochey     -> Predicted Slot: QUAL_MOD      (L=【признак/qual】 | R=⟦возьми_вари/трав:QUAL⟧)
+  * f26v.9,+P0    | peshy        -> Predicted Slot: QUAL_MOD      (L=⟦смешай/трав:PROC⟧ | R=⟦редк:PROC:КОНТ⟧)
+  * f52r.1,@P0    | tdokchcfhy   -> Predicted Slot: QUAL_MOD      (L=START | R=⟦и_редк:TERM:КОНТ⟧)
+  * f52r.1,@P0    | ycphko       -> Predicted Slot: QUAL_MOD      (L=⟦редк:QUAL:КОНТ⟧ | R=⟦и_жидкость:STEM⟧)
+  * f57r.1,@P0    | poeeockhey   -> Predicted Slot: QUAL_MOD      (L=START | R=⟦дай_вещ:FLUID⟧)
+  * f57v.4,+Cc    | yf           -> Predicted Slot: DIAGRAM_SIGIL (L=⟦дай_продукт:SUBST⟧ | R=⟦часть_энкл_субст_форма:COMP⟧)
+  * f57v.4,+Cc    | vo           -> Predicted Slot: QUAL_MOD      (L=⟦дай_редк:SUBST:КОНТ⟧ | R=⟦вари/трав:SUBST⟧)
+  * f58r.26,+P0   | ofadain      -> Predicted Slot: QUAL_MOD      (L=⟦возьми_вари/лист:SUBST⟧ | R=⟦возьми_смешай:FLUID⟧)
+  * f66v.9,+P0    | aofchal      -> Predicted Slot: QUAL_MOD      (L=【признак/qual】 | R=END)
+  * f67v2.13,@Ro  | okydseog     -> Predicted Slot: QUAL_MOD      (L=START | R=⟦редк:QUAL:КОНТ⟧)
+  * f67v2.13,@Ro  | oeepoaly     -> Predicted Slot: SUBSTANCE     (L=⟦возьми_редк:TERM:КОНТ⟧ | R=END)
+  * f67v1.21,@Ro  | ypeeeg       -> Predicted Slot: QUAL_MOD      (L=【дай_в/da_in】 | R=【состояние_объекта】)
+  * f68r1.7,+Pb   | chkchykoly   -> Predicted Slot: QUAL_MOD      (L=START | R=END)
+  * f68v3.5,@Cc   | yakeg        -> Predicted Slot: QUAL_MOD      (L=⟦термин_основа_субст_форма:COMP⟧ | R=【и_частица/et_part】)
+  * f80v.7,+P0    | stolpchy     -> Predicted Slot: QUAL_MOD      (L=【и/et】 | R=END)
+  * f81v.1,@P0    | ofalsheky    -> Predicted Slot: QUAL_MOD      (L=【дай_в/da_in】 | R=END)
+  * f86v3.29,@Pb  | toeeedchy    -> Predicted Slot: QUAL_MOD      (L=START | R=⟦возьми_вари/трав:QUAL⟧)
+  * f87r.11,+P0   | psheodshy    -> Predicted Slot: QUAL_MOD      (L=START | R=【добавь_в/adde】)
+  * f87v.1,@P0    | oeeepchody   -> Predicted Slot: QUAL_MOD      (L=⟦дай_вещ:SUBST⟧ | R=⟦это_дай_часть:STEM⟧)
+  * f105r.14,+P0  | kesoar       -> Predicted Slot: QUAL_MOD      (L=START | R=⟦в_сосуде_кипяти:PROC⟧)
+  * f105v.32,+P0  | rairapy      -> Predicted Slot: QUAL_MOD      (L=⟦a_мера_o:MORPH3⟧ | R=END)
+  * f108r.17,+P0  | fcheokair    -> Predicted Slot: QUAL_MOD      (L=START | R=⟦возьми_продукт:FLUID⟧)
+  * f111v.12,+P0  | kshartar     -> Predicted Slot: QUAL_MOD      (L=【мелко_чисто/subtiliter】 | R=END)
+  * f114r.11,+P0  | opailo       -> Predicted Slot: QUAL_MOD      (L=【мелко_чисто/subtiliter】 | R=END)
+  * f114v.22,+P0  | ykedckhy     -> Predicted Slot: VESSEL_DOSE   (L=⟦возьми_вари/трав:QUAL⟧ | R=END)
+==============================================================================================

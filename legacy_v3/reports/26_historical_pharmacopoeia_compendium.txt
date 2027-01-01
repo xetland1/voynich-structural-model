@@ -1,0 +1,28 @@
+==============================================================================================
+  26A — HISTORICAL PHARMACOPOEIA COMPENDIUM (PADUA–ULM–AUGSBURG WORKSHOP MANUAL, MS 408)
+==============================================================================================
+  Систематический свод практических рецептов XV века по показаниям и технологиям:
+
+### 1. ОФТАЛЬМОЛОГИЯ И ГЛАЗНЫЕ КАПЛИ (COLLYRIA / TUTIA) (1 loci)
+  * f11v.4,+P0    : collirijs хорошо/bene цветок_основа/flos
+
+### 2. ЖЕНСКАЯ МЕДИЦИНА И ПЕССАРИИ (PESSARIA / MATRICARIA) (1 loci)
+  * f89r1.21,+P0  : жидкость/настой дай_готово/da_fiat признак/qual добавь_в/adde в_сосуде_призн в_среде/in_liq pessario жидкость_энкл/aqua
+
+### 3. ПРОТИВОКАМЕННЫЕ И МОЧЕГОННЫЕ СРЕДСТВА (LITHONTRIPTICA / CALCULUM) (10 loci)
+  * f3v.8,+P0     : признак/qual корень/radix камень/calculus сосуд/vas
+  * f18r.11,+P0   : камень/calculus корень/radix также/item
+  * f32r.11,+P0   : камень/calculus часть_маркер/pars_m
+  * f78r.27,+P0   : дай_в/da_in камень/calculus добавь_в/adde это_вари/hoc_proc
+  * f83r.39,+P1   : в_воде/in_aqua и_с/cum жидкость_энкл/aqua камень/calculus
+  * f111r.50,+P0  : хорошо/bene в_частица/in_part вари/coque мелко_чисто/subtiliter трава_сбор/herb лист/folium в_воде/in_aqua камень/calculus
+  * f111v.40,+P0  : жидкость/aqua мелко_чисто/subtiliter сок_жидкость/succus камень/calculus мелко_чисто/subtiliter хорошо/bene кипяти/bulliat
+  * f112v.34,+P0  : жидкость/aqua мелко_чисто/subtiliter обработай/proc кипяти/bulliat камень/calculus готово/fiat
+  * f113v.9,+P0   : дай_жидкость/da_liq часть_энкл/pars жидкость/aqua камень/calculus
+  * f116r.26,+P0  : в_воде/in_aqua камень/calculus в_сосуде_призн в_среде/in_liq вари/coque настой приготовь готово/fiat
+
+### 4. ИЗВЕСТКОВАЯ РЕКТИФИКАЦИЯ И ПРЕДЕЛЬНЫЙ ЖАР (CALX VIVA / IGNIS MAXIMUS) (0 loci)
+  (no direct markers)
+
+### 5. РАСТИТЕЛЬНЫЕ ЭКСТРАКТЫ И ВИННЫЕ/УКСУСНЫЕ НАСТОИ (ACETUM / VINUM / OLEUM) (0 loci)
+  (no direct markers)

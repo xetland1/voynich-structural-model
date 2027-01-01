@@ -1,0 +1,21 @@
+==============================================================================================
+  19 — DIRECTED TRANSITION GRAPH (PAGERANK) & WITHIN-PARAGRAPH SPATIAL GRADIENT AUDIT
+==============================================================================================
+  Graph vertices (unique EVA forms) : 7972 | Directed edges : 27731
+  Multi-line paragraphs evaluated   : 292 (>= 3 lines each)
+
+  1. TOP-12 STRUCTURAL HUBS BY PAGERANK:
+     daiin (0.0160), aiin (0.0118), ol (0.0115), chedy (0.0110), shedy (0.0096), ar (0.0091), s (0.0086), chol (0.0083), or (0.0081), chey (0.0075), dy (0.0069), dar (0.0068)
+
+  2. CONDITIONAL TRANSITION ENTROPY H(W_{t+1} | W_t) ACROSS SECTIONS:
+     * 1_HERBAL        : H = 3.435 bits  (transitions = 10041)
+     * 2_ZODIAC        : H = 1.906 bits  (transitions = 2253)
+     * 3_BALNEOLOGY    : H = 3.863 bits  (transitions = 6037)
+     * 4_ROSETTES      : H = 2.037 bits  (transitions = 1667)
+     * 5_PHARMA        : H = 2.489 bits  (transitions = 3322)
+     * 6_RECIPES       : H = 3.505 bits  (transitions = 9808)
+
+  3. WITHIN-PARAGRAPH VERTICAL GRADIENT (TOP LINE vs BOTTOM LINE, 500 SHUFFLES):
+     * Paragraph-Initial Botanical Input : 13.35% vs 12.85% shuffled null -> Z = +0.54
+     * Paragraph-Final Product/Dose      : 15.11% vs 16.37% shuffled null -> Z = -1.20
+==============================================================================================

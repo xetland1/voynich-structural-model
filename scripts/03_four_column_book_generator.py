@@ -25,7 +25,7 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent.parent
 ZL = BASE / 'ZL_ivtff_2b.txt'
-V134 = BASE / 'VOYNICH_FULL_TRANSLATED_FINAL_v134.txt'
+V134 = BASE / 'legacy_v3' / 'VOYNICH_FULL_TRANSLATED_FINAL_v134.txt'
 OUT_TXT = BASE / 'VOYNICH_FOUR_COLUMN_TEXT_v165.txt'
 OUT_HTML = BASE / 'VOYNICH_FOUR_COLUMN_BOOK_v165.html'
 

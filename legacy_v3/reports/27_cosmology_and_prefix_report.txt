@@ -1,0 +1,12 @@
+==============================================================================================
+  27 — COSMOLOGICAL SPHERES/DIRECTIONS & 2-CHAR PREFIX COMPOUND AUDIT (CORE-21)
+==============================================================================================
+  1. COSMOLOGICAL DIRECTIONS & SPHERES (f57v / f67–f68): 1 matches
+  * f67v2.13   | okydseog      | skel=[kds] -> occidens (запад — сторона света на 4-секторной карте)
+
+  2. 2-CHAR DETERMINATIVE + FUZZY STEM SPLIT: 1/21 (4.76% vs 1.80% shuffled null -> Lift = 2.65x)
+  * f66v.9     | aofchal       -> ao(~ay【часть_энкл/pars】) + fchal(~pchal【часть_энкл/pars】)
+
+  * REMAINING ISOLATED CORE : 19 tokens (0.050% of MS 408)
+  * Remaining list          : okshodeeeb@f7v.7, toeoky@f9r.2, oaorar@f16v.13, pofochey@f20v.1, peshy@f26v.9, tdokchcfhy@f52r.1, ycphko@f52r.1, yf@f57v.4, vo@f57v.4, ofadain@f58r.26, oeepoaly@f67v2.13, ypeeeg@f67v1.21, chkchykoly@f68r1.7, yakeg@f68v3.5, toeeedchy@f86v3.29, psheodshy@f87r.11, oeeepchody@f87v.1, opailo@f114r.11, ykedckhy@f114v.22
+==============================================================================================

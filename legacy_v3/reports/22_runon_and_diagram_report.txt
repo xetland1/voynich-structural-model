@@ -1,0 +1,37 @@
+==============================================================================================
+  22 — DIAGRAM SINGLE-GLYPHS & 3-PART MULTI-WORD RUN-ON SPLITTER AUDIT
+==============================================================================================
+  Remaining tokens evaluated        : 128
+  1. DIAGRAM-SINGLE-GLYPH (f57v ring/markers) : 10 tokens -> x (f57v.3,+Cc), x (f57v.3,+Cc), x (f57v.3,+Cc), x (f57v.3,+Cc), x (f57v.4,+Cc), v (f57v.5,+Cc), f (f57v.5,+Cc), x (f57v.5,+Cc), q (f76r.10,*L0), f (f107r.18,+P0)
+  2. 3-PART RUN-ON SPLITS (W1+W2+W3 in DIRECT+): 28 tokens (Null shuffled hit = 3 -> Lift = 9.33x):
+  * f21v.8,+P0     | kchochaiin      = kcho + ch + aiin
+  * f31v.8,+P0     | okechoked       = oke + ch + oked
+  * f42v.7,+P0     | chekeesshy      = che + kees + shy
+  * f43v.1,@P0     | dalteoshy       = dal + teo + shy
+  * f43v.8,+P0     | shetcheodchs    = she + tcheod + chs
+  * f45r.1,@P0     | pykydal         = py + ky + dal
+  * f66r.57,+P0    | dairykodas      = dair + yk + odas
+  * f66v.9,+P0     | cheoseesey      = cheos + ees + ey
+  * f67v1.15,@Ro   | otechodor       = ote + ch + odor
+  * f68v3.9,@Ri    | okolmom         = oko + lm + om
+  * f68v1.1,@Cc    | chesokcho       = ches + ok + cho
+  * f68v1.6,@Ro    | okechdaral      = oke + chd + aral
+  * f72r3.26,@Cc   | cheshees        = che + sh + ees
+  * f73r.33,@Cc    | chepcheesaly    = chep + chee + saly
+  * f73v.5,@Cc     | ykeesaly        = yk + ees + aly
+  * f77v.14,+P0    | darcheedal      = dar + chee + dal
+  * f78r.17,+P0    | tchdoltdy       = tch + do + ltdy
+  * f80v.20,+P0    | ysheeyqorar     = ysheey + qo + rar
+  * f82v.12,+P0    | qoteytyqoky     = qotey + ty + qoky
+  * f86v6.26,+P0   | olteedydar      = ol + teedy + dar
+  * f87v.12,+P0    | ytcheoqo        = yt + che + oqo
+  * f89r2.7,+P0    | dolchsyckheol   = dol + chsy + ckheol
+  * f89v1.19,+P0   | olkaycthy       = olk + ay + cthy
+  * f100r.13,+P0   | rorarydaiin     = ror + ar + ydaiin
+  * f105r.11,*P0   | tchedarchy      = tched + ar + chy
+  * f106v.13,+P0   | olkeealkchedy   = ol + keeal + kchedy
+  * f111v.11,+P0   | shedaitain      = she + dai + tain
+  * f114r.12,+P0   | ykcheshd        = yk + che + shd
+
+  * TRUE FINAL ISOLATED LEXEMES REMAINING : 90 tokens (0.24% of entire MS 408)
+==============================================================================================

@@ -1,0 +1,13 @@
+==============================================================================================
+  16 — CURRIER LINE-BOUNDARY PALEOGRAPHIC AUDIT (INITIAL GALLOWS & FINAL TITULUS)
+==============================================================================================
+  Evaluated 122 inline hapaxes: Initial (pos=0)=38, Final (pos=last)=18, Mid-line=66
+
+  1. LINE-INITIAL GALLOWS DECAPITALIZATION (pos == 0):
+     * Initial hit rate : 0/38 (0.00%) vs Mid-line control: 1/66 (1.52%) -> Lift = 0.00x
+     (no hits above baseline)
+
+  2. LINE-FINAL TITULUS / STROKE REDUCTION (pos == last):
+     * Final hit rate   : 0/18 (0.00%) vs Mid-line control: 0/66 (0.00%) -> Lift = 0.00x
+     (no hits above baseline)
+==============================================================================================

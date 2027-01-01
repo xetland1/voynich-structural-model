@@ -1,0 +1,11 @@
+==============================================================================================
+  30 — MICRO-SOLVER ON LAST 7 TEXTUAL TOKENS (+ 2 DIAGRAM SIGILS yf/vo AT f57v.4)
+==============================================================================================
+  Resolved vs Null Control : 1/7 (14.29% vs 11.45% shuffled null -> Lift = 1.25x)
+
+  RESOLVED COMPOSITES:
+  * f20v.1     | pofochey     -> po(~py【есть/est】) + fochey(~pochey⟦трав:QUAL⟧)
+
+  * ABSOLUTE ATOMIC MONO-TOKENS (0.008% of MS 408) : 6 text words + 2 diagram sigils (yf, vo)
+  * Atomic list                                    : toeoky@f9r.2, oaorar@f16v.13, peshy@f26v.9, tdokchcfhy@f52r.1, ycphko@f52r.1, opailo@f114r.11 + yf@f57v.4, vo@f57v.4
+==============================================================================================

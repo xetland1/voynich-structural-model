@@ -1,0 +1,10 @@
+==============================================================================================
+  28 — HISTORICAL TOPONYMS & ORIGIN MARKERS AUDIT (SOUTH GERMANY / N. ITALY / LEVANT)
+==============================================================================================
+  Indexed historical toponym skeletons (>=3 cons) : 41
+  Evaluated >=3-cons remaining hapaxes            : 21 (from 39 core tokens)
+  Toponym Hit vs Random Null Baseline             : 0/21 (0.00% vs 0.15% random -> Lift = 0.00x)
+
+  TOPONYM MATCHES:
+  (no matches above strict >=3-consonant threshold)
+==============================================================================================

@@ -1,0 +1,12 @@
+==============================================================================================
+  17 — KÖLNER PHONETIK (15th-C. SOUTH GERMAN/LATIN SOUNDEX) & SLOT TRIANGULATION
+==============================================================================================
+  Indexed 166 historical texts : 5370 high-frequency >=5-digit phonetic codes
+  Evaluated >=5-digit hapaxes  : 11 (from remaining 122 inline hapaxes)
+  Phonetic Hit vs Random Null  : 3/11 (27.27% vs 8.30% random noise -> Lift = 3.29x)
+
+  CANDIDATE MATCHES:
+  * f66r.57,+P0  | EVA: dairykodas     | Kölner=07428 -> irigidis (3), argtiit (2), irigidus (2)
+  * f106v.30,+P0 | EVA: oeesysarx      | Kölner=08748 -> ucrgit (4), icricas (2), icrcus (2)
+  * f108v.6,+P0  | EVA: kedarxy        | Kölner=42748 -> getruckt (12), gedruckt (8), gedrucket (6)
+==============================================================================================

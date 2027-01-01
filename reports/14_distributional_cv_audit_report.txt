@@ -1,0 +1,15 @@
+==============================================================================================
+  14 — DISTRIBUTIONAL PPMI-VECTOR SEMANTICS, SUBWORD PMI & 5-FOLD FOLIO CV AUDIT
+==============================================================================================
+  1. STRICT 5-FOLD FOLIO-DISJOINT CROSS-VALIDATION (OUT-OF-SAMPLE GENERALIZATION):
+     * Evaluated held-out tokens : 15126
+     * PPMI Context Accuracy     : 27.03% vs 19.62% random baseline (Lift = 1.38x | Z = +22.97)
+
+  2. RESOLUTION OF REMAINING NON-DIRECT TOKENS (⟦...⟧):
+     * Direct / Shift Anchors    : 23788 (62.87%)
+     + Distributional PPMI (cos>=0.65): +  17 (+0.04%)  e.g. qokeey -> QUALITY (cos=0.67), ar -> VESSEL_DOSE (cos=0.72), chol -> BOTANICAL (cos=0.73), ar -> VESSEL_DOSE (cos=0.72)
+     + Subword PMI Frame (PMI>0.5)    : +2901 (+7.67%)
+     ----------------------------------------------------------------------------------------
+     * Unresolved Residual       : 11133 (29.42%)
+     * TOTAL VECTOR/PMI BOUND    : 26706 (70.58%)
+==============================================================================================

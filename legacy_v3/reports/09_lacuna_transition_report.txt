@@ -1,0 +1,14 @@
+==============================================================================================
+  09 — LACUNA TRANSITION GRADIENT & FLANKING TOKEN AUDIT (MISSING f59–f64 & f109–f110)
+==============================================================================================
+  1. CONTINUOUS SEMANTIC GRADIENT ACROSS CODICOLOGICAL LACUNAE (PHYSICAL GAPS):
+     * I-A: Pre-Lacuna Herbal (f56–f58)           | N=1206 | Bot=14.3% | Heat/Boil= 8.7% | Astro/Dose=11.2%
+     * I-B: Post-Lacuna Bridge (f65–f66)          | N= 507 | Bot=12.2% | Heat/Boil=13.2% | Astro/Dose= 6.7%
+     * I-C: Zodiac/Cosmology Start (f67–f68)      | N=1110 | Bot=12.4% | Heat/Boil=13.4% | Astro/Dose= 8.9%
+     * II-A: Pre-Lacuna High-Heat (f107–f108)     | N=2018 | Bot= 8.3% | Heat/Boil=18.3% | Astro/Dose= 4.7%
+     * II-B: Post-Lacuna Cooling/Dose (f111–f112) | N=2003 | Bot= 8.6% | Heat/Boil=17.7% | Astro/Dose= 5.4%
+
+  2. LACUNA-FLANKING CORE TOKENS vs RECONSTRUCTED BRIDGE LEXICON:
+     * Matches : 0/5 (Null shuffled = 0.05%)
+     (no direct skeleton collision — flanking tokens remain unique boundary markers)
+==============================================================================================

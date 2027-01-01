@@ -1,0 +1,12 @@
+==============================================================================================
+  28 — COSMOLOGICAL SUN (APOLLO) & TIER 1–4 MORPHOLOGICAL COMPOUND AUDIT (CORE-19)
+==============================================================================================
+  1. COSMOLOGICAL DIAGRAM CENTRAL SUN VERIFICATION: 1 match
+  * f67v2.13   | oeepoaly      -> Apollo (Солнце — центральное светило на f67v2, attested in 16 books)
+
+  2. TIER 1–4 MORPHOLOGICAL 2-PART COMPOUND SPLIT: 1/19 (5.26% vs 0.90% shuffled null -> Lift = 5.85x)
+  * f68r1.7    | chkchykoly    -> chkchy⟦ch_признак:MORPH⟧ + koly⟦сосуд/сбор:QUAL⟧
+
+  * REMAINING ISOLATED CORE : 17 tokens (0.045% of MS 408)
+  * Remaining list          : okshodeeeb@f7v.7, toeoky@f9r.2, oaorar@f16v.13, pofochey@f20v.1, peshy@f26v.9, tdokchcfhy@f52r.1, ycphko@f52r.1, yf@f57v.4, vo@f57v.4, ofadain@f58r.26, ypeeeg@f67v1.21, yakeg@f68v3.5, toeeedchy@f86v3.29, psheodshy@f87r.11, oeeepchody@f87v.1, opailo@f114r.11, ykedckhy@f114v.22
+==============================================================================================

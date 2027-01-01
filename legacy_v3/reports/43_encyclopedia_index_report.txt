@@ -1,0 +1,8 @@
+==============================================================================================
+  43 — ENCYCLOPEDIA FRONT-MATTER, SUBJECT INDEX & HAPAX TOOLTIPS ADDED (V176)
+==============================================================================================
+  Updated Encyclopedia File : VOYNICH_ENCYCLOPEDIA_WITH_FOOTNOTES_v176.html
+  Local Scan Images Linked  : 228 folio scans detected on disk (with Yale Beinecke fallback)
+  Subject Index Landmarks   : 17 clickable encyclopedic entries
+  Annotated Atomic Hapaxes  : 7 paleographic hover-tooltips embedded
+==============================================================================================

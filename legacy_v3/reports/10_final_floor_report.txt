@@ -1,0 +1,15 @@
+==============================================================================================
+  10 — FINAL MORPH CLOSURE & HAPAX STRATIFICATION (UNCERTAIN ZL vs TRUE HAPAX)
+==============================================================================================
+  Total prose tokens                        : 37839
+  Prior bound (after Script 09)             : 37627 (99.44%)
+
+  ADDITIONAL MORPHOLOGICAL CLOSURE:
+  + Root + Free Morpheme Compound           : + 163 (+0.43%)  e.g. kdchy=kd+chy, soleeg=sol+eeg, fchodaiin=fch+odaiin, ctodaiin=ct+odaiin
+  + Extended Verified Root + Affix          : +  14 (+0.04%)  e.g. chcphhy [ch+cphh+y], dod [d+od+], coy [+co+y], dod [d+od+]
+  ------------------------------------------------------------------------------------------
+  * Remaining unclosed MORPH                :   295 (0.78%)
+  * HAPAX-TRANSCRIPTION-UNCERTAIN (ZL flags):    31 (0.08%)  -> HTML visual audit: reports/10_yale_facsimile_audit_89.html
+  * HAPAX-TRUE (Clean reading, unique word) :   154 (0.41%)  -> Saved to: reports/10_true_hapax_list.txt
+  * TOTAL RESOLVED / GROUNDED CORPUS        : 37654 (99.51%)
+==============================================================================================

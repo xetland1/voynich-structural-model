@@ -1,0 +1,9 @@
+==============================================================================================
+  29 — TRUE PALEOGRAHIC LIGATURE EQUIVALENCE AUDIT (FINAL 39 CORE TOKENS)
+==============================================================================================
+  Evaluated >=4-grapheme forms     : 37 (from 39 remaining core words)
+  Ligature-Class Match vs Null     : 1/37 (2.70% vs 0.25% shuffled -> Lift = 10.81x | ACCEPTED)
+
+  LIGATURE EQUIVALENCE MATCHES:
+  * f106r.18   | sheopchy      -> Graph[SEoGy] == cheocthy【чистый_тепл/purus】
+==============================================================================================

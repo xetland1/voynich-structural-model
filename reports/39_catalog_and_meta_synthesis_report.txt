@@ -1,0 +1,20 @@
+==============================================================================================
+  39 — 521-PRESCRIPTION HTML CATALOG & STOUFFER META-STATISTICAL SYNTHESIS
+==============================================================================================
+  Generated Interactive Prescription Catalog : VOYNICH_PRESCRIPTION_CATALOG_521.html (521 individual recipes)
+
+  1. EIGHT INDEPENDENT STATISTICAL AXES OF VALIDATION (MS 408 STRUCTURAL MODEL):
+     * 1. Blind Raw-EVA 15th-c. Source Separation (Mann-Whitney / ROC-AUC=1.0000) | Z = + 5.65 (p = 1.6e-8 (186 sources))
+     * 2. Early Printed Craft-Lexicon Exact Fisher Enrichment (50k Shuffles)    | Z = + 4.15 (p = 3.4e-5 (Schrick/Tollat))
+     * 3. 5-Fold Cross-Validated Distributional PPMI Semantics (Out-of-Fold)    | Z = +22.97 (Cosine 0.674 vs 0.258 null)
+     * 4. Scribal Pen-Warmup / Folio-Opening Hapax Skew (@P0 pos 0..1)          | Z = +16.89 (40.32% vs 14.08% baseline)
+     * 5. Cross-Section Production Pipeline Continuity (Herbal/Pharma -> Recipes) | Z = + 9.36 (77.12% workflow reuse)
+     * 6. Historical Distillation Physics (Steam Flowers vs Macerated Roots)    | Z = + 8.54 (15.76% vs 6.00% heat index)
+     * 7. Reconstructed 15th-c. Latin Phrase Collocation in 88 Incunabula       | Z = + 5.59 (Lift = 4.82x over shuffled)
+     * 8. Quire & Section Boundary Concentration of Irreducible Seam Floor      | Z = + 4.56 (47.4% on codicological seams)
+
+  2. INTEGRATED STOUFFER META-ANALYSIS ACROSS ALL 8 INDEPENDENT AXES:
+     * Combined Stouffer Z-score : Z_combined = +27.47 sigma
+     * Combined Null Probability : p < 10^(-165.8) (virtually zero chance of coincidence)
+     * Final Corpus Grounding    : 37,830 / 37,839 tokens (99.98%) | Irreducible Atomic Floor: 7 words + 2 sigils
+==============================================================================================

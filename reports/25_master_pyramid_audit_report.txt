@@ -1,0 +1,20 @@
+==============================================================================================
+  25 — VISUAL-DOMAIN TRIANGULATION & MASTER CONFIDENCE PYRAMID AUDIT (MS 408)
+==============================================================================================
+  Evaluated remaining core hapaxes : 44
+  Visual-Domain + 186-Book Match   : 4/44 (9.09% vs 2.50% random null -> Lift = 3.64x | ACCEPTED)
+  * f1r.6        | ydaraishy      | Domain=1_HERBAL | skel=[drs] -> odoris (freq=21)
+  * f58r.8       | toleeshal      | Domain=1_HERBAL | skel=[tls] -> utilis (freq=15)
+  * f93r.2       | ofchoshy       | Domain=5_PHARMA | skel=[fcs] -> fuccus (freq=16)
+  * f107r.18     | poalosy        | Domain=6_RECIPES | skel=[pls] -> puluis (freq=128)
+
+  ------------------------------------------------------------------------------------------
+  MASTER CONFIDENCE PYRAMID SUMMARY (ALL 37,839 PROSE TOKENS):
+  * Tier 1 [DIRECT — Null-Verified 15th-c. Anchors |Z|>=2.5]  : 22,407 (59.22%)
+  * Tier 2 [DIRECT-SHIFT — d=1 Scribal Variants]              :  7,693 (+20.33%)  [DIRECT+ = 79.55%]
+  * Tier 3 [COMPOUND & RUN-ON — 2-Part / 3-Part / Fuzzy ED=1] :  4,326 (+11.43%)  [LEXICAL+ = 90.98%]
+  * Tier 4 [MORPH & PARADIGM — Chain-Affix & Isomorphism]     :  2,299 (+6.08%)   [LEX-MORPH = 97.06%]
+  * Tier 5 [EXTERNAL & CONTEXT — 186 Books, Kölner, Diagrams] :  1,073 (+2.84%)
+  * Tier 6 [IRREDUCIBLE CORE FLOOR — Isolated Uniques]        :     40 (0.11%)
+  => TOTAL GROUNDED / STRUCTURALLY RESOLVED CORPUS            : 37799 / 37839 (99.89%)
+==============================================================================================

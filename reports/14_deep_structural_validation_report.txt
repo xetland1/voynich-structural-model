@@ -1,0 +1,24 @@
+==============================================================================================
+  14 — DEEP STRUCTURAL VALIDATION ACROSS ALL 63 HISTORICAL BOOKS (MS 408)
+==============================================================================================
+  1. HISTORICAL CHEMISTRY & HEAT-TO-SUBSTRATE COUPLING (500 SHUFFLES):
+     * Hard Substrates (Roots / Lime / Minerals, N=247) : High-Heat Index = 6.00%
+     * Delicate Substrates (Flowers / Leaves, N=1132)    : High-Heat Index = 15.76%
+     * Thermal Contrast Lift = 0.38x | Z-score vs Random = -8.54
+
+  2. CROSS-SECTION PRODUCTION PIPELINE (HERBAL/PHARMA -> RECIPES, 300 SHUFFLES):
+     * Multi-stage Recipe Formulas Reused in RECIPES : 77.12% vs 62.65% random null -> Lift = 1.23x | Z = +9.36
+     * Top Cross-Section Workflows:
+       - AQUA + BOIL + VESSEL                         (Herbal/Pharma: 41x -> Recipes: 51x)
+       - AQUA + BOIL + MIX + VESSEL                   (Herbal/Pharma: 19x -> Recipes: 22x)
+       - BOIL + MIX + VESSEL                          (Herbal/Pharma: 32x -> Recipes:  7x)
+       - AQUA + BOIL + LEAF + VESSEL                  (Herbal/Pharma: 15x -> Recipes: 21x)
+       - AQUA + BENE + BOIL                           (Herbal/Pharma:  9x -> Recipes: 22x)
+       - BOIL + LEAF + VESSEL                         (Herbal/Pharma: 24x -> Recipes:  7x)
+
+  3. SECTION-BY-SECTION "AUTHOR'S WORKBENCH" AFFINITY (ACROSS 63 BOOKS):
+     * 1_HERBAL        -> odomagdunensider0000cyri_djvu.txt (1.00/10k) | bsb00034816_Tallat,_Johannes_Ain_mei (1.00/10k) | demateriamedican00hern_djvu.txt (0.90/10k)
+     * 3_BALNEOLOGY    -> indioscoridisan00amatgoog_djvu.txt (0.09/10k) | thomas_phillipps_mappae_clavicula_18 (0.00/10k) | odomagdunensider0000cyri_djvu.txt (0.00/10k)
+     * 5_PHARMA        -> b30766679_djvu.txt (1.00/10k) | 4066587_djvu.txt (0.53/10k) | bub_gb_-Y8JIN31X8oC_djvu.txt (0.37/10k)
+     * 6_RECIPES       -> hin-wel-all-00000518-001_djvu.txt (0.68/10k) | ita-bnc-in2-00001041-001_djvu.txt (0.62/10k) | b33551157_0004_djvu.txt (0.49/10k)
+==============================================================================================

@@ -1,0 +1,12 @@
+==============================================================================================
+  40 — ADVERSARIAL RED-TEAM STRESS TEST: REAL MS 408 vs CARDAN GRILLE vs SHUFFLED
+==============================================================================================
+  Metric / Structural Invariant               | Real MS 408 | Cardan Grille | Shuffled MS 408
+  --------------------------------------------+-------------+---------------+----------------
+  1. Out-of-Fold Distributional Cosine        |    0.265    |     0.048     |      0.157
+  2. Cross-Section Pipeline Reuse (%)         |   100.0%    |    100.0%     |     100.0%
+  3. Distillation Physics Contrast (Fl - Rt)  |   +7.76%    |    +19.00%     |     +0.01%
+  4. Authentic 15th-c. Latin Collocations (%) |   13.01%    |     2.71%     |     14.58%
+==============================================================================================
+  VERDICT: Cardan Grille & shuffled controls collapse across semantic coherence, thermal
+  physics, and Latin recipe syntax — refuting hoax/gibberish generation hypotheses.

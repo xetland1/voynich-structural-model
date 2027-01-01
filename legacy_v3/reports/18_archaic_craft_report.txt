@@ -1,0 +1,6 @@
+
+  ARCHAIC & CRAFT CORPUS MATCHING RESULTS:
+  * Evaluated long remaining hapaxes : 25
+  * Matches vs Random Null Baseline  : 1/25 (4.00% vs 1.25% random -> Lift = 3.20x)
+  * f66r.57,+P0  | dairykodas     | Phon[07428] -> euergetes (10), arquatos (10), argutis (2)
+==============================================================================================

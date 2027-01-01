@@ -29,7 +29,7 @@ from pathlib import Path
 from collections import Counter
 
 BASE = Path(__file__).resolve().parent.parent
-V134 = BASE / 'VOYNICH_FULL_TRANSLATED_FINAL_v134.txt'
+V134 = BASE / 'legacy_v3' / 'VOYNICH_FULL_TRANSLATED_FINAL_v134.txt'
 OUT_REPORT = BASE / 'reports' / 'V163_red_team_audit_report.txt'
 
 random.seed(42)

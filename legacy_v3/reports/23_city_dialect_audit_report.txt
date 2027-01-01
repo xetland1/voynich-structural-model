@@ -1,0 +1,13 @@
+==============================================================================================
+  23 — REGIONAL DIALECT & CRAFT-CITY LEXICON AUDIT (ULM / AUGSBURG / NUREMBERG / VENICE)
+==============================================================================================
+  1. REMAINING CORE-28 DIALECT & WORKSHOP-VESSEL MATCHES: 2/28 (7.14% vs 0.50% null -> Lift = 14.29x)
+  * f80v.7     | stolpchy     | skel=[stlpc] -> [AUGSBURG / BAVARIA] stülpe (крышка / колпак перегонного куба)
+  * f81v.1     | ofalsheky    | skel=[flsk] -> [AUGSBURG / BAVARIA] flasche / fläschlein (склянка / фляга)
+
+  2. FULL-CORPUS REGIONAL ORTHOGRAPHIC SIGNATURE DISTRIBUTION (MS 408):
+     * 2. AUGSBURG / BAVARIA (initial p-/f- hardening)        :   601 tokens
+     * 3. PADUA / VENICE (x / z orthography)                  :    50 tokens
+     * 1. ULM / SWABIA (diminutive -lo/-li/-le)               :    25 tokens
+     * 4. NUREMBERG / FRANCONIA (-er / -en endings)           :    19 tokens
+==============================================================================================

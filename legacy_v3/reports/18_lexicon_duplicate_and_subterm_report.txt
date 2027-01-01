@@ -1,0 +1,56 @@
+==============================================================================================
+  18 — LEXICON DUPLICATE (ALLOGRAPH) vs HIDDEN SUB-TERM DISAMBIGUATION AUDIT
+==============================================================================================
+  Evaluated Tier-1 frequent words (freq >= 10) : 330
+  Shared-gloss groups analyzed                 : 65
+
+  1. VERIFIED GRAPHIC DUPLICATES / ALLOGRAPHS (Cosine >= 0.85, 406 pairs):
+  * 【кипяти/bulliat】           | qokeedy   (307) == qoteedy   ( 77) | cos=0.994 (Allograph/Duplicate)
+  * 【вари_в_сосуде】            | qokedy    (274) == qotedy    ( 88) | cos=0.989 (Allograph/Duplicate)
+  * 【трава/herba】              | chol      (396) == shol      (184) | cos=0.986 (Allograph/Duplicate)
+  * 【признак/qual】             | chy       (164) == shy       ( 99) | cos=0.985 (Allograph/Duplicate)
+  * 【признак/qual】             | kchy      ( 35) == tchy      ( 28) | cos=0.984 (Allograph/Duplicate)
+  * 【хорошо/bene】              | okeey     (179) == oteey     (140) | cos=0.982 (Allograph/Duplicate)
+  * 【корень/radix】             | chor      (212) == shor      ( 95) | cos=0.982 (Allograph/Duplicate)
+  * 【жидкость/aqua】            | raiin     ( 64) == lkain     ( 34) | cos=0.982 (Allograph/Duplicate)
+  * 【дай_в/da_in】              | daiin     (838) == daiiin    ( 21) | cos=0.979 (Allograph/Duplicate)
+  * 【трава_основа/herb】        | sho       (125) == cho       ( 80) | cos=0.977 (Allograph/Duplicate)
+  * 【лист/folium】              | cheol     (170) == sheol     (107) | cos=0.977 (Allograph/Duplicate)
+  * 【приготовь】                | otedy     (155) == okeedy    (109) | cos=0.976 (Allograph/Duplicate)
+  * 【жидкость/aqua】            | okaiin    (211) == kaiin     ( 79) | cos=0.974 (Allograph/Duplicate)
+  * 【вари_в_сосуде】            | qokchedy  ( 40) == qotchedy  ( 25) | cos=0.974 (Allograph/Duplicate)
+  * 【признак/qual】             | kchy      ( 35) == ykchy     ( 22) | cos=0.974 (Allograph/Duplicate)
+  * 【мелко_чисто/subtiliter】   | shckhy    ( 60) == sheckhy   ( 33) | cos=0.973 (Allograph/Duplicate)
+  * 【мелко_чисто/subtiliter】   | shckhy    ( 60) == checkhy   ( 48) | cos=0.973 (Allograph/Duplicate)
+  * 【приготовь】                | okeedy    (109) == oteedy    ( 99) | cos=0.972 (Allograph/Duplicate)
+  * 【хорошо/bene】              | qokeey    (307) == okeey     (179) | cos=0.971 (Allograph/Duplicate)
+  * 【корень/radix】             | shor      ( 95) == kchor     ( 20) | cos=0.971 (Allograph/Duplicate)
+
+  2. HIDDEN TECHNOLOGICAL SUB-TERMS UNDER UMBRELLA GLOSSES (Cosine < 0.55, 30 pairs):
+     (Same umbrella gloss in V134, but statistically distinct section & thermal behavior!)
+  * 【настой】                   | ckhey     ( 28, 1_HERBAL, ee=50.0%) vs otair     ( 25, 6_RECIPES, ee=72.0%) | cos=0.332
+  * 【жидкость_энкл/aqua】       | kain      ( 43, 6_RECIPES, ee=67.4%) vs kor       ( 26, 1_HERBAL, ee=30.8%) | cos=0.348
+  * 【трава_основа/herb】        | sho       (125, 1_HERBAL, ee=40.8%) vs cheeo     ( 21, 6_RECIPES, ee=100.0%) | cos=0.376
+  * 【жидкость_энкл/aqua】       | aiiin     ( 44, 6_RECIPES, ee=59.1%) vs kor       ( 26, 1_HERBAL, ee=30.8%) | cos=0.395
+  * 【признак/qual】             | oly       ( 54, 3_BALNEOLOGY, ee=61.1%) vs ykchy     ( 22, 1_HERBAL, ee=18.2%) | cos=0.406
+  * 【настой】                   | otain     ( 95, 6_RECIPES, ee=68.4%) vs ckhey     ( 28, 1_HERBAL, ee=50.0%) | cos=0.412
+  * 【жидкость_энкл/aqua】       | ain       (112, 6_RECIPES, ee=67.0%) vs kor       ( 26, 1_HERBAL, ee=30.8%) | cos=0.423
+  * 【признак/qual】             | oly       ( 54, 3_BALNEOLOGY, ee=61.1%) vs kchy      ( 35, 1_HERBAL, ee=25.7%) | cos=0.424
+  * 【дай_часть/da_pars】        | dor       ( 67, 1_HERBAL, ee=44.8%) vs chdar     ( 21, 6_RECIPES, ee=57.1%) | cos=0.437
+  * 【в_сосуде_призн】           | qotchy    ( 61, 1_HERBAL, ee=27.9%) vs qotey     ( 23, 6_RECIPES, ee=87.0%) | cos=0.441
+  * 【признак/qual】             | oly       ( 54, 3_BALNEOLOGY, ee=61.1%) vs tchy      ( 28, 1_HERBAL, ee=25.0%) | cos=0.458
+  * 【мелко_чисто/subtiliter】   | sheckhy   ( 33, 3_BALNEOLOGY, ee=60.6%) vs chockhy   ( 22, 5_PHARMA, ee=36.4%) | cos=0.459
+  * 【признак/qual】             | kchy      ( 35, 1_HERBAL, ee=25.7%) vs ldy       ( 24, 3_BALNEOLOGY, ee=54.2%) | cos=0.461
+  * 【в_среде/in_liq】           | ol        (542, 3_BALNEOLOGY, ee=67.5%) vs ckhol     ( 21, 1_HERBAL, ee=33.3%) | cos=0.468
+  * 【в_частица/in_part】        | l         (187, 6_RECIPES, ee=75.4%) vs d         ( 65, 1_HERBAL, ee=35.4%) | cos=0.475
+  * 【признак/qual】             | tchy      ( 28, 1_HERBAL, ee=25.0%) vs ldy       ( 24, 3_BALNEOLOGY, ee=54.2%) | cos=0.494
+  * 【отвар/decoctio】           | qokal     (194, 3_BALNEOLOGY, ee=55.7%) vs qotor     ( 26, 1_HERBAL, ee=50.0%) | cos=0.496
+  * 【признак/qual】             | oly       ( 54, 3_BALNEOLOGY, ee=61.1%) vs ckhy      ( 36, 1_HERBAL, ee=33.3%) | cos=0.504
+  * 【отвар/decoctio】           | qotor     ( 26, 1_HERBAL, ee=50.0%) vs qokeor    ( 21, 5_PHARMA, ee=85.7%) | cos=0.512
+  * 【трава_основа/herb】        | cho       ( 80, 1_HERBAL, ee=47.5%) vs cheeo     ( 21, 6_RECIPES, ee=100.0%) | cos=0.517
+  * 【трава/herba】              | cthol     ( 56, 1_HERBAL, ee=17.9%) vs qokeody   ( 33, 5_PHARMA, ee=75.8%) | cos=0.522
+  * 【настой】                   | otaiin    (152, 6_RECIPES, ee=62.5%) vs ckhey     ( 28, 1_HERBAL, ee=50.0%) | cos=0.523
+  * 【признак/qual】             | sheky     ( 34, 3_BALNEOLOGY, ee=44.1%) vs ykchy     ( 22, 1_HERBAL, ee=18.2%) | cos=0.536
+  * 【и/et】                     | qokeeey   ( 28, 6_RECIPES, ee=100.0%) vs kchey     ( 21, 1_HERBAL, ee=42.9%) | cos=0.536
+  * 【признак/qual】             | ckhy      ( 36, 1_HERBAL, ee=33.3%) vs ldy       ( 24, 3_BALNEOLOGY, ee=54.2%) | cos=0.537
+==============================================================================================

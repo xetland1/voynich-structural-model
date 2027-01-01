@@ -1,0 +1,83 @@
+==============================================================================================
+  21 — VISUAL & CODICOLOGICAL ATLAS OF REMAINING UNRESOLVED HAPAXES
+==============================================================================================
+  Total remaining unresolved tokens : 128 (across 79 folios)
+
+  1. BREAKDOWN BY MANUSCRIPT SECTION & ILLUSTRATION TYPE:
+     * 1_HERBAL           :  42 tokens ( 32.8%)
+     * 2_ZODIAC_COSMO     :  23 tokens ( 18.0%)
+     * 3_BALNEOLOGY       :  13 tokens ( 10.2%)
+     * 4_ROSETTES         :   8 tokens (  6.2%)
+     * 5_PHARMA           :  16 tokens ( 12.5%)
+     * 6_RECIPES          :  26 tokens ( 20.3%)
+
+  2. FOLIOS WITH MULTIPLE UNRESOLVED HAPAXES (HOTSPOTS + ILLUSTRATIONS):
+     * f57v    [10 words] -> Травник (лист f57v): крупный ботанический рисунок растения (корень, стебель, листья, цветок) + рецепт экстракции
+       Words: x (f57v.3,+Cc), x (f57v.3,+Cc), x (f57v.3,+Cc), x (f57v.3,+Cc), yf (f57v.4,+Cc), x (f57v.4,+Cc), vo (f57v.4,+Cc), v (f57v.5,+Cc), f (f57v.5,+Cc), x (f57v.5,+Cc)
+     * f107r   [5 words] -> Сводные рецепты (лист f107r): сплошной цеховой текст без рисунков со звёздами-маркерами рецептов на левом поле
+       Words: deeoltedy (f107r.4,+P0), poalosy (f107r.18,+P0), f (f107r.18,+P0), ychklkaiin (f107r.37,+P0), paichy (f107r.42,+P0)
+     * f105r   [3 words] -> Сводные рецепты (лист f105r): сплошной цеховой текст без рисунков со звёздами-маркерами рецептов на левом поле
+       Words: tchedarchy (f105r.11,*P0), kesoar (f105r.14,+P0), aeeodchy (f105r.23,+P0)
+     * f106r   [3 words] -> Сводные рецепты (лист f106r): сплошной цеховой текст без рисунков со звёздами-маркерами рецептов на левом поле
+       Words: arojy (f106r.4,+P0), podaroar (f106r.15,+P0), sheopchy (f106r.18,+P0)
+     * f114r   [3 words] -> Сводные рецепты (лист f114r): сплошной цеховой текст без рисунков со звёздами-маркерами рецептов на левом поле
+       Words: fdeechdy (f114r.4,+P0), opailo (f114r.11,+P0), ykcheshd (f114r.12,+P0)
+     * f58r    [3 words] -> Травник (лист f58r): крупный ботанический рисунок растения (корень, стебель, листья, цветок) + рецепт экстракции
+       Words: ykechod (f58r.3,+P0), toleeshal (f58r.8,+P0), ofadain (f58r.26,+P0)
+     * f68v3   [3 words] -> Космология: спиральная/круговая диаграмма с нимфами
+       Words: yakeg (f68v3.5,@Cc), shoekechy (f68v3.9,@Ri), okolmom (f68v3.9,@Ri)
+     * f72r3   [3 words] -> Зодиак: Рак (Cancer — солнцестояние)
+       Words: chakees (f72r3.1,@Cc), cheshees (f72r3.26,@Cc), okaipchy (f72r3.26,@Cc)
+     * f86v6   [3 words] -> Розетки (лист f86v6): 9-камерная технологическая схема фракционной ректификации
+       Words: pcheypchdar (f86v6.1,@P0), sheopchey (f86v6.19,+P0), olteedydar (f86v6.26,+P0)
+     * f89r2   [3 words] -> Аптека (лист f89r2): аптекарские сосуды/банки с сигнатурами и ряды мелких корней/листьев
+       Words: cpheeedol (f89r2.6,@P0), dolchsyckheol (f89r2.7,+P0), porachol (f89r2.12,@P0)
+     * f100r   [2 words] -> Аптека (лист f100r): аптекарские сосуды/банки с сигнатурами и ряды мелких корней/листьев
+       Words: rorarydaiin (f100r.13,+P0), deeomchol (f100r.13,+P0)
+     * f106v   [2 words] -> Сводные рецепты (лист f106v): сплошной цеховой текст без рисунков со звёздами-маркерами рецептов на левом поле
+       Words: olkeealkchedy (f106v.13,+P0), oeesysarx (f106v.30,+P0)
+     * f111v   [2 words] -> Сводные рецепты (лист f111v): сплошной цеховой текст без рисунков со звёздами-маркерами рецептов на левом поле
+       Words: shedaitain (f111v.11,+P0), kshartar (f111v.12,+P0)
+     * f43v    [2 words] -> Травник (лист f43v): крупный ботанический рисунок растения (корень, стебель, листья, цветок) + рецепт экстракции
+       Words: dalteoshy (f43v.1,@P0), shetcheodchs (f43v.8,+P0)
+     * f52r    [2 words] -> Травник (лист f52r): крупный ботанический рисунок растения (корень, стебель, листья, цветок) + рецепт экстракции
+       Words: tdokchcfhy (f52r.1,@P0), ycphko (f52r.1,@P0)
+     * f66v    [2 words] -> Травник (лист f66v): крупный ботанический рисунок растения (корень, стебель, листья, цветок) + рецепт экстракции
+       Words: cheoseesey (f66v.9,+P0), aofchal (f66v.9,+P0)
+     * f67v1   [2 words] -> Космология: 4-секторная карта сторон света и сфер
+       Words: otechodor (f67v1.15,@Ro), ypeeeg (f67v1.21,@Ro)
+     * f67v2   [2 words] -> Космология: центральное солнце/луна и 8 лучей с подписями
+       Words: okydseog (f67v2.13,@Ro), oeepoaly (f67v2.13,@Ro)
+     * f68r3   [2 words] -> Астрономия: лунные фазы / 8 секторов с подписями
+       Words: cheockhedchy (f68r3.1,@Cc), daleeed (f68r3.1,@Cc)
+     * f68v1   [2 words] -> Космология: 12-лучевая звезда/светило с круговыми подписями
+       Words: chesokcho (f68v1.1,@Cc), okechdaral (f68v1.6,@Ro)
+     * f73v    [2 words] -> Зодиак: Стрелец (Sagittarius — зимняя заготовка)
+       Words: ykeesaly (f73v.5,@Cc), chfaikchy (f73v.5,@Cc)
+     * f80v    [2 words] -> Бальнеология (лист f80v): купальни, водяные бани (balneum Mariae), зелёные/синие потоки и перегонные трубы
+       Words: stolpchy (f80v.7,+P0), ysheeyqorar (f80v.20,+P0)
+     * f81v    [2 words] -> Бальнеология (лист f81v): купальни, водяные бани (balneum Mariae), зелёные/синие потоки и перегонные трубы
+       Words: ofalsheky (f81v.1,@P0), ashyteed (f81v.10,+P0)
+     * f85r2   [2 words] -> Розетки (лист f85r2): 9-камерная технологическая схема фракционной ректификации
+       Words: chcphdar (f85r2.1,@Cc), roseer (f85r2.6,+Pb)
+     * f86v3   [2 words] -> Розетки (лист f86v3): 9-камерная технологическая схема фракционной ректификации
+       Words: toeeedchy (f86v3.29,@Pb), daiiraii@175; (f86v3.35,+Pb)
+     * f87r    [2 words] -> Аптека (лист f87r): аптекарские сосуды/банки с сигнатурами и ряды мелких корней/листьев
+       Words: dcheeckhos (f87r.2,+P0), psheodshy (f87r.11,+P0)
+     * f87v    [2 words] -> Аптека (лист f87v): аптекарские сосуды/банки с сигнатурами и ряды мелких корней/листьев
+       Words: oeeepchody (f87v.1,@P0), ytcheoqo (f87v.12,+P0)
+     * f89v2   [2 words] -> Аптека (лист f89v2): аптекарские сосуды/банки с сигнатурами и ряды мелких корней/листьев
+       Words: psheoepoain (f89v2.19,+P0), chockh[:y] (f89v2.21,+P0)
+     * f93r    [2 words] -> Аптека (лист f93r): аптекарские сосуды/банки с сигнатурами и ряды мелких корней/листьев
+       Words: oepchksheey (f93r.1,@P0), ofchoshy (f93r.2,+P0)
+     * f96v    [2 words] -> Аптека (лист f96v): аптекарские сосуды/банки с сигнатурами и ряды мелких корней/листьев
+       Words: psheessheeor (f96v.1,@P0), qoepsheody (f96v.1,@P0)
+
+  3. SAMPLE SINGLE-HAPAX FOLIOS BY SECTION:
+     * 1_HERBAL           : ydaraishy@f1r, kodalchy@f4r, deeeese@f7r, okshodeeeb@f7v, toeoky@f9r, tu@f11v, ychealod@f16r, oaorar@f16v
+     * 2_ZODIAC_COSMO     : ytoeopchey@f67r2, okydseog@f67v2, oeepoaly@f67v2, otechodor@f67v1, ypeeeg@f67v1, chkchykoly@f68r1, cheockhedchy@f68r3, daleeed@f68r3
+     * 3_BALNEOLOGY       : pcheykeeor@f75r, q@f76r, lsheetal@f76v, qeteiiin@f77r, darcheedal@f77v, tchdoltdy@f78r, lsheckhedy@f79v, qokechckhy@f80r
+     * 4_ROSETTES         : chcphdar@f85r2, roseer@f85r2, pcheypchdar@f86v6, sheopchey@f86v6, olteedydar@f86v6, poraiiidy@f86v5, toeeedchy@f86v3, daiiraii@175;@f86v3
+     * 5_PHARMA           : dcheeckhos@f87r, psheodshy@f87r, oeeepchody@f87v, ytcheoqo@f87v, cpheeedol@f89r2, dolchsyckheol@f89r2, porachol@f89r2, psheoepoain@f89v2
+     * 6_RECIPES          : tchedarchy@f105r, kesoar@f105r, aeeodchy@f105r, rairapy@f105v, arojy@f106r, podaroar@f106r, sheopchy@f106r, olkeealkchedy@f106v
+==============================================================================================

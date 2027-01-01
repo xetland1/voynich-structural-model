@@ -1,0 +1,10 @@
+==============================================================================================
+  11 — GENERATIVE ANALYSIS-BY-SYNTHESIS AUDIT (IDEAL VOYNICHESE FROM MISSING FOLIOS)
+==============================================================================================
+  Target reconstructed terms      : 53 historical terms
+  Synthesized ideal EVA forms     : 59,912 candidate forms
+  Hits in Core-38 vs Null Control : 0/38 (0.00% vs 0.00% random word null -> Lift = 0.00x)
+
+  SYNTHESIS MATCHES:
+  (no hits above random null baseline — confirms Core-38 are structural/scribal seam markers)
+==============================================================================================

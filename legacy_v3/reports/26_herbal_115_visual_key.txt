@@ -1,0 +1,239 @@
+==============================================================================================
+  26B — HERBAL SECTION (f1r–f66v) VISUAL-TO-TEXT BOTANICAL KEY (115 ILLUSTRATED FOLIOS)
+==============================================================================================
+  Сопоставление акцента рисунка (целевой орган растения) и режима экстракции для каждого листа:
+
+  * f1r    | Target organ: HERB (трава целиком)=18, ROOT (корень)=4 | Mode: INFUSION_AQUA (настой/вода)=14, HOT_DECOCTION (варка)=7
+           Key anchors : wachsen, часть_энкл/pars, настой, трава/herba, корень/radix, ters
+  * f1v    | Target organ: HERB (трава целиком)=6, FLOWER (цветок)=1 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=2
+           Key anchors : в_среде/in_liq, готово_энкл/fiat, вещество_энкл/subst, вари, дай_форма/da, мелко_чисто/subtiliter
+  * f2r    | Target organ: HERB (трава целиком)=7, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=7
+           Key anchors : дай_в/da_in, и_частица/et_part, корень/radix, сухой_тепл/qual, в_настое, также/item
+  * f2v    | Target organ: HERB (трава целиком)=8, ROOT (корень)=7 | Mode: HOT_DECOCTION (варка)=4, INFUSION_AQUA (настой/вода)=1
+           Key anchors : трава_основа/herb, настой, корень/radix, дай_жидкость/da_liq, трава/herba, в_сосуде_сост
+  * f3r    | Target organ: LEAF (лист)=11, HERB (трава целиком)=9 | Mode: HOT_DECOCTION (варка)=12, INFUSION_AQUA (настой/вода)=6
+           Key anchors : трава/herba, дай_в/da_in, корень/radix, дай_готово/da_fiat, готово/fiat, сухой_тепл/qual
+  * f3v    | Target organ: HERB (трава целиком)=7, LEAF (лист)=5 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=2
+           Key anchors : в_сосуде_призн, трава_основа/herb, и_частица/et_part, дай_в/da_in, часть_дай/pars, готово/fiat
+  * f4r    | Target organ: HERB (трава целиком)=6, ROOT (корень)=5 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=5
+           Key anchors : лист/folium, в_среде/in_liq, и_с/cum, в_сосуде_призн, корень/radix, и_состояние/qual
+  * f4v    | Target organ: HERB (трава целиком)=10, ROOT (корень)=5 | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=5
+           Key anchors : трава_основа/herb, в_среде/in_liq, сухой_тепл/qual, корень_лист/rad, вари, дай_в/da_in
+  * f5r    | Target organ: HERB (трава целиком)=4, ROOT (корень)=2 | Mode: INFUSION_AQUA (настой/вода)=5, HOT_DECOCTION (варка)=4
+           Key anchors : жидкость/aqua, вари, хорошо/bene, в_воде/in_aqua, трава_основа/herb, сбор/species
+  * f5v    | Target organ: HERB (трава целиком)=5, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=3
+           Key anchors : мера_маркер/mod, корень_лист/rad, корень/radix, трава/herba, дай_в/da_in, настой
+  * f6r    | Target organ: HERB (трава целиком)=7, ROOT (корень)=5 | Mode: INFUSION_AQUA (настой/вода)=7, HOT_DECOCTION (варка)=5
+           Key anchors : также/item, трава/herba, корень/radix, дай_в/da_in, мелко_чисто/subtiliter, часть/pars
+  * f6v    | Target organ: HERB (трава целиком)=8, ROOT (корень)=6 | Mode: HOT_DECOCTION (варка)=12, INFUSION_AQUA (настой/вода)=4
+           Key anchors : часть/pars, корень/radix, и_частица/et_part, трава_часть/herb, мелко_чисто/subtiliter, трава_форма/herb
+  * f7r    | Target organ: HERB (трава целиком)=5, ROOT (корень)=2 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=3
+           Key anchors : сосуд_преф/vas, и_с/cum, часть_маркер/pars_m, корень/radix, вари/coque, влей_жидкость/infunde
+  * f7v    | Target organ: HERB (трава целиком)=5, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=3, INFUSION_AQUA (настой/вода)=3
+           Key anchors : и_с/cum, дай_в/da_in, сухой_тепл/qual, хорошо/bene, трава/herba, в_сосуде_призн
+  * f8r    | Target organ: HERB (трава целиком)=13, ROOT (корень)=5 | Mode: HOT_DECOCTION (варка)=13, INFUSION_AQUA (настой/вода)=8
+           Key anchors : корень/radix, вари, трава_основа/herb, дай_форма/da, дай_в/da_in, сбор_энкл/spec
+  * f8v    | Target organ: HERB (трава целиком)=12, LEAF (лист)=6 | Mode: HOT_DECOCTION (варка)=12, INFUSION_AQUA (настой/вода)=9
+           Key anchors : трава/herba, сбор/spec, сбор/species, жидкость/aqua, часть/pars, корень/radix
+  * f9r    | Target organ: HERB (трава целиком)=7, ROOT (корень)=3 | Mode: INFUSION_AQUA (настой/вода)=8, HOT_DECOCTION (варка)=5
+           Key anchors : трава/herba, цветок/flos, и_частица/et_part, дай_жидкость, корень/radix, сухой_тепл/qual
+  * f9v    | Target organ: HERB (трава целиком)=5, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=5
+           Key anchors : в_среде/in_liq, корень/radix, дай_в/da_in, трава/herba, цветок/flos, состояние_объекта
+  * f10r   | Target organ: FLOWER (цветок)=5, ROOT (корень)=4   | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=6
+           Key anchors : корень/radix, готово_энкл/fiat, цветок/flos, сухой_тепл/qual, субст_форма/subst, состояние_объекта
+  * f10v   | Target organ: HERB (трава целиком)=4, FLOWER (цветок)=1 | Mode: HOT_DECOCTION (варка)=3, INFUSION_AQUA (настой/вода)=2
+           Key anchors : дай_в/da_in, трава_основа/herb, в_сосуде_сост, цветок/flos, жидкость/aqua, сухой_тепл/qual
+  * f11r   | Target organ: HERB (трава целиком)=4, ROOT (корень)=1 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=2
+           Key anchors : влей_жидкость/infunde, и_с/cum, также/item, дай_в/da_in, трава/herba, в_сосуде_сост
+  * f11v   | Target organ: HERB (трава целиком)=3, FLOWER (цветок)=2 | Mode: HOT_DECOCTION (варка)=5               
+           Key anchors : в_сосуде_сост, трава/herba, часть_дай/pars, также/item, мелко_чисто/subtiliter, чистый_тепл/purus
+  * f13r   | Target organ: HERB (трава целиком)=6, ROOT (корень)=1 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=2
+           Key anchors : трава/herba, в_сосуде_сост, дай_в/da_in, и_частица/et_part, также/item, корень/radix
+  * f13v   | Target organ: HERB (трава целиком)=3, FLOWER (цветок)=2 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=5
+           Key anchors : сбор/species, цветок/flos, состояние_объекта, отвар/decoctio, в_сосуде_призн, и_частица/et_part
+  * f14r   | Target organ: HERB (трава целиком)=6, ROOT (корень)=2 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=5
+           Key anchors : дай_в/da_in, хорошо/bene, жидкость/aqua, трава_основа/herb, в_сосуде_призн, дай_форма/da
+  * f14v   | Target organ: HERB (трава целиком)=3, FLOWER (цветок)=1 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=4
+           Key anchors : дай_в/da_in, состояние_объекта, сухой_тепл/qual, трава/herba, термин_основа/term, и_состояние/qual
+  * f15r   | Target organ: HERB (трава целиком)=10, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=6
+           Key anchors : и_с/cum, трава_сбор/herb, дай_в/da_in, в_воде/in_aqua, в_сосуде_призн, трава/herba
+  * f15v   | Target organ: ROOT (корень)=6, HERB (трава целиком)=6 | Mode: INFUSION_AQUA (настой/вода)=7, HOT_DECOCTION (варка)=6
+           Key anchors : корень/radix, вещество_энкл/subst, часть_маркер/pars_m, жидкость_энкл/aqua, сухой_тепл/qual, часть_дай/pars
+  * f16r   | Target organ: ROOT (корень)=3, HERB (трава целиком)=2 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=6
+           Key anchors : дай_часть/da_pars, дай_в/da_in, корень/radix, готово/fiat, и_возьми/et_rec, состояние_объекта
+  * f16v   | Target organ: HERB (трава целиком)=6, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=3
+           Key anchors : мелко_чисто/subtiliter, и_частица/et_part, также/item, корень/radix, в_сосуде_сост, субстанция/subst
+  * f17r   | Target organ: HERB (трава целиком)=8, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=5
+           Key anchors : трава_основа/herb, дай_часть/da_pars, трава/herba, вещество_энкл/subst, корень/radix, отвар/decoctio
+  * f17v   | Target organ: LEAF (лист)=12, HERB (трава целиком)=12 | Mode: HOT_DECOCTION (варка)=11, INFUSION_AQUA (настой/вода)=11
+           Key anchors : корень/radix, и_также/et, сбор/species, дай_жидкость, сосуд/vas, настой/liq_rec
+  * f18r   | Target organ: ROOT (корень)=7, HERB (трава целиком)=5 | Mode: HOT_DECOCTION (варка)=12, INFUSION_AQUA (настой/вода)=5
+           Key anchors : часть_дай/pars, готово_энкл/fiat, мелко_чисто/subtiliter, цветок/flos, добавь_в/adde, дай_в/da_in
+  * f18v   | Target organ: ROOT (корень)=2, HERB (трава целиком)=2 | Mode: HOT_DECOCTION (варка)=4, INFUSION_AQUA (настой/вода)=3
+           Key anchors : корень/radix, вещество_энкл/subst, жидкость/aqua, в_сосуде_призн, и_частица/et_part, также/item
+  * f19r   | Target organ: ROOT (корень)=5, HERB (трава целиком)=4 | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=2
+           Key anchors : в_сосуде_призн, хорошо/bene, дай_в/da_in, корень/radix, также/item, трава/herba
+  * f19v   | Target organ: HERB (трава целиком)=5, FLOWER (цветок)=3 | Mode: HOT_DECOCTION (варка)=11, INFUSION_AQUA (настой/вода)=2
+           Key anchors : цветок/flos, в_сосуде_призн, трава/herba, вещество/subst, дай_в/da_in, отвар/decoctio
+  * f20r   | Target organ: HERB (трава целиком)=7, ROOT (корень)=2 | Mode: HOT_DECOCTION (варка)=12, INFUSION_AQUA (настой/вода)=2
+           Key anchors : отвар_травы/decoctio, в_сосуде_хорошо, вари/coque, субстанция/subst, в_сосуде_призн, трава_основа/herb
+  * f20v   | Target organ: HERB (трава целиком)=9, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=6
+           Key anchors : дай_в/da_in, часть_энкл/pars, хорошо/bene, в_сосуд/in_ollam, вари, сбор/spec
+  * f21r   | Target organ: LEAF (лист)=9, HERB (трава целиком)=6 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=5
+           Key anchors : мелко_чисто/subtiliter, настой, жидкость/aqua, состояние_объекта, отвар_травы/decoctio, объект_форма/rec
+  * f21v   | Target organ: HERB (трава целиком)=7, ROOT (корень)=1 | Mode: HOT_DECOCTION (варка)=4, INFUSION_AQUA (настой/вода)=1
+           Key anchors : мелко_чисто/subtiliter, дай_жидкость, и_с/cum, в_сосуде_призн, вари, дай_в/da_in
+  * f22r   | Target organ: HERB (трава целиком)=8, ROOT (корень)=2 | Mode: INFUSION_AQUA (настой/вода)=9, HOT_DECOCTION (варка)=8
+           Key anchors : сбор/species, трава/herba, состояние_объекта, дай_в/da_in, и_частица/et_part, в_среде/in_liq
+  * f22v   | Target organ: HERB (трава целиком)=6, LEAF (лист)=1 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=7
+           Key anchors : состояние_объекта, приготовь, вещество/subst, в_сосуд/in_ollam, дай_в/da_in, также/item
+  * f23r   | Target organ: HERB (трава целиком)=2, ROOT (корень)=1 | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=8
+           Key anchors : состояние_объекта, также/item, дай_в/da_in, добавь_в/adde, часть_энкл/pars, корень/radix
+  * f23v   | Target organ: HERB (трава целиком)=8, ROOT (корень)=3 | Mode: INFUSION_AQUA (настой/вода)=8, HOT_DECOCTION (варка)=5
+           Key anchors : трава_основа/herb, сбор_энкл/spec, сбор/species, в_среде/in_liq, мелко_чисто/subtiliter, и_частица/et_part
+  * f24r   | Target organ: LEAF (лист)=7, HERB (трава целиком)=7 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=3
+           Key anchors : вещество_энкл/subst, также/item, корень/radix, трава_лист/herb, лист/folium, дай_в/da_in
+  * f24v   | Target organ: HERB (трава целиком)=9, LEAF (лист)=3 | Mode: INFUSION_AQUA (настой/вода)=8, HOT_DECOCTION (варка)=7
+           Key anchors : мелко_чисто/subtiliter, смешай/misce, мера_маркер/mod, готово_энкл/fiat, трава_основа/herb, сбор/species
+  * f25r   | Target organ: LEAF (лист)=2, ROOT (корень)=1       | Mode: HOT_DECOCTION (варка)=4, INFUSION_AQUA (настой/вода)=1
+           Key anchors : дай_в/da_in, и_признак/qual, корень/radix, в_сосуд/in_ollam, в_сосуде_призн, и_частица/et_part
+  * f25v   | Target organ: HERB (трава целиком)=4, ROOT (корень)=2 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=1
+           Key anchors : сосуд_преф/vas, дай_в/da_in, сбор/spec, цветок/flos, корень/radix, и_частица/et_part
+  * f26r   | Target organ: HERB (трава целиком)=4, LEAF (лист)=1 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=6
+           Key anchors : в_сосуд/in_ollam, жидкость_энкл/aqua, трава_основа/herb, вари/coque, дай_в/da_in, жидкость/aqua
+  * f26v   | Target organ: LEAF (лист)=2, HERB (трава целиком)=2 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=5
+           Key anchors : дай_в/da_in, мелко_чисто/subtiliter, и_частица/et_part, жидкость_энкл/liq, смешай/misce, в_сосуд/in_ollam
+  * f27r   | Target organ: HERB (трава целиком)=8, LEAF (лист)=4 | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=2
+           Key anchors : и_с/cum, смешай/misce, жидкость_энкл/aqua, трава/herba, дай_в/da_in, часть_дай/pars
+  * f27v   | Target organ: HERB (трава целиком)=6, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=6               
+           Key anchors : трава_основа/herb, трава/herba, корень/radix, часть_дай/pars, трава_энкл/herb, дай_форма/da
+  * f28r   | Target organ: HERB (трава целиком)=7, ROOT (корень)=2 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=2
+           Key anchors : смешай/misce, мелко_чисто/subtiliter, дай_в/da_in, сосуд_преф/vas, трава/herba, корень/radix
+  * f28v   | Target organ: HERB (трава целиком)=6, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=3
+           Key anchors : корень/radix, в_сосуде_сост, корень_лист/rad, трава/herba, сухой_тепл/qual, отвар/decoctio
+  * f29r   | Target organ: HERB (трава целиком)=8, LEAF (лист)=5 | Mode: INFUSION_AQUA (настой/вода)=3, HOT_DECOCTION (варка)=3
+           Key anchors : трава_лист/herb, жидкость_энкл/aqua, трава_основа/herb, состояние_объекта, в_сосуде_призн, в_сосуде_сост
+  * f29v   | Target organ: HERB (трава целиком)=9, ROOT (корень)=4 | Mode: INFUSION_AQUA (настой/вода)=6, HOT_DECOCTION (варка)=5
+           Key anchors : корень/radix, в_среде/in_liq, сухой_тепл/qual, трава_основа/herb, дай_в/da_in, и_частица/et_part
+  * f30r   | Target organ: ROOT (корень)=8, HERB (трава целиком)=8 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=3
+           Key anchors : хорошо/bene, и_с/cum, трава_форма/herb, корень_лист/rad, трава_лист/herb, и_признак/qual
+  * f30v   | Target organ: HERB (трава целиком)=7, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=3
+           Key anchors : трава_основа/herb, корень/radix, трава_лист/herb, порошок_сбор/pulv, в_среде/in_liq, дай_в/da_in
+  * f31r   | Target organ: LEAF (лист)=9, HERB (трава целиком)=6 | Mode: HOT_DECOCTION (варка)=11, INFUSION_AQUA (настой/вода)=9
+           Key anchors : вари_в_сосуде/proc_vas, жидкость/aqua, дай_в/da_in, приготовь, хорошо/bene, жидкость/liq
+  * f31v   | Target organ: HERB (трава целиком)=6, LEAF (лист)=6 | Mode: INFUSION_AQUA (настой/вода)=8, HOT_DECOCTION (варка)=5
+           Key anchors : смешай/misce, приготовь, и_частица/et_part, часть_энкл/pars, хорошо/bene, объект_форма/rec
+  * f32r   | Target organ: HERB (трава целиком)=4, LEAF (лист)=2 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=4
+           Key anchors : дай_в/da_in, трава_основа/herb, состояние_объекта, в_сосуд/in_ollam, добавь_в/adde, отвар_травы/decoctio
+  * f32v   | Target organ: HERB (трава целиком)=7, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=4, INFUSION_AQUA (настой/вода)=2
+           Key anchors : влей_жидкость/infunde, трава/herba, в_настое, дай_в/da_in, корень/radix, мелко_чисто/subtiliter
+  * f33r   | Target organ: LEAF (лист)=1, HERB (трава целиком)=1 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=5
+           Key anchors : дай_в/da_in, в_котле/in_olla, порошок/pulvis, также/item, вари_в_сосуде, смешай/misce
+  * f33v   | Target organ: HERB (трава целиком)=2, LEAF (лист)=1 | Mode: INFUSION_AQUA (настой/вода)=6, HOT_DECOCTION (варка)=4
+           Key anchors : часть_энкл/pars, дай_в/da_in, жидкость/aqua, разотри/tere, дай_готово/da_fiat, состояние_объекта
+  * f34r   | Target organ: LEAF (лист)=4, HERB (трава целиком)=4 | Mode: HOT_DECOCTION (варка)=11, INFUSION_AQUA (настой/вода)=9
+           Key anchors : смешай/misce, часть_дай/pars, и_состояние/qual, приготовь, и_возьми/et_rec, вари_в_сосуде
+  * f34v   | Target organ: HERB (трава целиком)=3, ROOT (корень)=2 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=7
+           Key anchors : разотри/tere, смешай/misce, в_сосуде_призн, очисти_свари/purga, жидкость_энкл/aqua, готово/fiat
+  * f35r   | Target organ: HERB (трава целиком)=8, FLOWER (цветок)=1 | Mode: HOT_DECOCTION (варка)=12, INFUSION_AQUA (настой/вода)=10
+           Key anchors : трава_основа/herb, часть_маркер/pars_m, трава/herba, сосуд_преф/vas, дай_в/da_in, жидкость/настой
+  * f35v   | Target organ: HERB (трава целиком)=8, LEAF (лист)=4 | Mode: HOT_DECOCTION (варка)=16, INFUSION_AQUA (настой/вода)=4
+           Key anchors : жидкость/aqua, часть_энкл/pars, в_сосуде_призн, корень/radix, и_состояние/qual, сухой_тепл/qual
+  * f36r   | Target organ: HERB (трава целиком)=4, ROOT (корень)=1 | Mode: INFUSION_AQUA (настой/вода)=4, HOT_DECOCTION (варка)=3
+           Key anchors : горичник/peucedani, жидкость/aqua, сухой_тепл/qual, дай_жидкость/da_liq, корень/radix, в_настое
+  * f36v   | Target organ: HERB (трава целиком)=4, FLOWER (цветок)=2 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=5
+           Key anchors : мелко_чисто/subtiliter, настой, дай_в/da_in, отвар/decoctio, трава/herba, дай_готово/da_fiat
+  * f37r   | Target organ: HERB (трава целиком)=5, ROOT (корень)=4 | Mode: INFUSION_AQUA (настой/вода)=5, HOT_DECOCTION (варка)=5
+           Key anchors : отвар/decoctio, состояние_объекта, корень/radix, дай_в/da_in, вещество_энкл/subst, цветок/flos
+  * f37v   | Target organ: HERB (трава целиком)=7, ROOT (корень)=4 | Mode: INFUSION_AQUA (настой/вода)=8, HOT_DECOCTION (варка)=5
+           Key anchors : сбор/spec, дай_часть/da_pars, трава/herba, цветок/flos, дай_в/da_in, отвар/decoctio
+  * f38r   | Target organ: HERB (трава целиком)=3, ROOT (корень)=2 | Mode: INFUSION_AQUA (настой/вода)=4, HOT_DECOCTION (варка)=2
+           Key anchors : мелко_чисто/subtiliter, состояние_объекта, вари, настой, отвар/decoctio, жидкость/aqua
+  * f38v   | Target organ: HERB (трава целиком)=5, ROOT (корень)=1 | Mode: HOT_DECOCTION (варка)=4, INFUSION_AQUA (настой/вода)=4
+           Key anchors : трава/herba, субстанция/subst, хорошо/bene, и_частица/et_part, корень/radix, дай_в/da_in
+  * f39r   | Target organ: LEAF (лист)=7, HERB (трава целиком)=7 | Mode: INFUSION_AQUA (настой/вода)=12, HOT_DECOCTION (варка)=9
+           Key anchors : и_с/cum, в_среде/in_liq, и_возьми/et_rec, вари_в_сосуде, мелко_чисто/subtiliter, разотри/tere
+  * f39v   | Target organ: HERB (трава целиком)=6, LEAF (лист)=4 | Mode: INFUSION_AQUA (настой/вода)=11, HOT_DECOCTION (варка)=5
+           Key anchors : разотри/tere, вещество_энкл/subst, жидкость_энкл/liq, часть/pars, состояние_объекта, смешай/misce
+  * f40r   | Target organ: HERB (трава целиком)=2, LEAF (лист)=1 | Mode: INFUSION_AQUA (настой/вода)=10, HOT_DECOCTION (варка)=6
+           Key anchors : мера_маркер/mod, хорошо/bene, сосуд/vas, смешай/misce, часть_энкл/pars, в_котле/in_olla
+  * f40v   | Target organ: LEAF (лист)=2, HERB (трава целиком)=2 | Mode: HOT_DECOCTION (варка)=12, INFUSION_AQUA (настой/вода)=11
+           Key anchors : это_вари/hoc_proc, в_воде/in_aqua, в_среде/in_liq, и_частица/et_part, жидкость_энкл/liq, жидкость_энкл/aqua
+  * f41r   | Target organ: HERB (трава целиком)=5, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=11, INFUSION_AQUA (настой/вода)=2
+           Key anchors : вари_в_сосуде, хорошо/bene, дай_часть/da_pars, сосуд_преф/vas, сбор/spec, сухой_тепл/qual
+  * f41v   | Target organ: LEAF (лист)=6, HERB (трава целиком)=2 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=3
+           Key anchors : возьми_разотри, отвар/decoctio, часть_дай/pars, дай_смешай/da_misce, жидкость/aqua, приготовь
+  * f42r   | Target organ: HERB (трава целиком)=15, LEAF (лист)=4 | Mode: HOT_DECOCTION (варка)=13, INFUSION_AQUA (настой/вода)=8
+           Key anchors : трава_основа/herb, добавь_в/adde, корень/radix, трава_часть/herb, часть_дай/pars, в_котле/in_olla
+  * f42v   | Target organ: HERB (трава целиком)=10, LEAF (лист)=3 | Mode: INFUSION_AQUA (настой/вода)=6, HOT_DECOCTION (варка)=4
+           Key anchors : трава_основа/herb, и_с/cum, жидкость/настой, трава/herba, корень/radix, дай_в/da_in
+  * f43r   | Target organ: HERB (трава целиком)=7, LEAF (лист)=6 | Mode: HOT_DECOCTION (варка)=13, INFUSION_AQUA (настой/вода)=6
+           Key anchors : мелко_чисто/subtiliter, трава/herba, жидкость_энкл/aqua, часть_дай/pars, приготовь/proc, часть_энкл/pars
+  * f43v   | Target organ: LEAF (лист)=4, HERB (трава целиком)=3 | Mode: HOT_DECOCTION (варка)=14, INFUSION_AQUA (настой/вода)=8
+           Key anchors : и_с/cum, вещество_энкл/subst, часть_маркер/pars_m, жидкость/aqua, приготовь, смешай/misce
+  * f44r   | Target organ: HERB (трава целиком)=4               | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=2
+           Key anchors : также/item, состояние_объекта, настой, хорошо/bene, субстанция/subst, сбор/species
+  * f44v   | Target organ: HERB (трава целиком)=10, LEAF (лист)=5 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=5
+           Key anchors : трава/herba, корень/radix, сбор/species, лист/folium, дай_в/da_in, отвар/decoctio
+  * f45r   | Target organ: HERB (трава целиком)=4, LEAF (лист)=2 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=7
+           Key anchors : мелко_чисто/subtiliter, состояние_объекта, и_с/cum, корень/radix, сухой_тепл/qual, хорошо/bene
+  * f45v   | Target organ: HERB (трава целиком)=6, ROOT (корень)=3 | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=4
+           Key anchors : трава_основа/herb, корень/radix, сбор/species, дай_в/da_in, сухой_тепл/qual, готово_форма/fiat
+  * f46r   | Target organ: HERB (трава целиком)=13, LEAF (лист)=9 | Mode: HOT_DECOCTION (варка)=8, INFUSION_AQUA (настой/вода)=8
+           Key anchors : вари_в_сосуде, cafci, жидкость/aqua, трава_основа/herb, дай_в/da_in, лист/folium
+  * f46v   | Target organ: LEAF (лист)=1, HERB (трава целиком)=1 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=6
+           Key anchors : смешай/misce, возьми_обработай, порошок/pulvis, дай_в/da_in, жидкость_энкл/aqua, вари_в_сосуде
+  * f47r   | Target organ: HERB (трава целиком)=8, LEAF (лист)=2 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=5
+           Key anchors : трава/herba, дай_в/da_in, разотри/tere, вари, дай_жидкость/da_liq, жидкость_энкл/aqua
+  * f47v   | Target organ: HERB (трава целиком)=9, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=2
+           Key anchors : vast, корень_лист/rad, сбор/spec, дай_в/da_in, корень/radix, трава/herba
+  * f48r   | Target organ: LEAF (лист)=6, HERB (трава целиком)=5 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=4
+           Key anchors : добавь_в/adde, влей_жидкость/infunde, жидкость, дай_в/da_in, вари/coque, вари_в_сосуде
+  * f48v   | Target organ: HERB (трава целиком)=3, LEAF (лист)=2 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=5
+           Key anchors : дай_смешай/da_misce, обработай/proc, вещество/subst, жидкость_энкл/aqua, и_с/cum, разотри/tere
+  * f49r   | Target organ: HERB (трава целиком)=15, ROOT (корень)=7 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=3
+           Key anchors : корень/radix, трава/herba, желудок/stomachus, отвар/decoctio, трава_основа/herb, сосуд_преф/vas
+  * f49v   | Target organ: HERB (трава целиком)=21, ROOT (корень)=6 | Mode: HOT_DECOCTION (варка)=11, INFUSION_AQUA (настой/вода)=5
+           Key anchors : трава/herba, в_сосуде_призн, трава_основа/herb, часть_маркер/pars_m, также/item, дай_готово/da_fiat
+  * f50r   | Target organ: LEAF (лист)=4, ROOT (корень)=1       | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=8
+           Key anchors : дай_жидкость/da_liq, вещество/subst, часть/pars, состояние_объекта, дай_в/da_in, порошок/pulvis
+  * f50v   | Target organ: HERB (трава целиком)=2, ROOT (корень)=1 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=8
+           Key anchors : дай_форма/da, вари_в_сосуде, возьми_обработай, отвар/decoctio, корень/radix, жидкость/aqua
+  * f51r   | Target organ: LEAF (лист)=5, HERB (трава целиком)=4 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=6
+           Key anchors : в_сосуде_призн, влей_жидкость/infunde, вари/coque, вари, состояние_объекта, хорошо/bene
+  * f51v   | Target organ: HERB (трава целиком)=5, LEAF (лист)=3 | Mode: INFUSION_AQUA (настой/вода)=6, HOT_DECOCTION (варка)=4
+           Key anchors : влей_жидкость/infunde, отвар/decoctio, жидкость/aqua, хорошо/bene, дай_в/da_in, сухой_тепл/qual
+  * f52r   | Target organ: HERB (трава целиком)=2, ROOT (корень)=2 | Mode: HOT_DECOCTION (варка)=6, INFUSION_AQUA (настой/вода)=3
+           Key anchors : трава_часть/herb, в_сосуд/in_ollam, дай_в/da_in, часть_дай/pars, и_состояние/qual, состояние_объекта
+  * f52v   | Target organ: HERB (трава целиком)=8, LEAF (лист)=5 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=6
+           Key anchors : трава/herba, цветок_основа/flos, дай_жидкость/da_liq, субст_форма/subst, корень/radix, дай_готово/da_fiat
+  * f53r   | Target organ: HERB (трава целиком)=5, FLOWER (цветок)=1 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=1
+           Key anchors : состояние_объекта, дай_в/da_in, и_частица/et_part, трава_основа/herb, трава_лист/herb, субст_энкл/subst
+  * f53v   | Target organ: HERB (трава целиком)=6, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=4
+           Key anchors : и_с/cum, трава_основа/herb, дай_в/da_in, хорошо/bene, лист/folium, трава/herba
+  * f54r   | Target organ: HERB (трава целиком)=8, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=5, INFUSION_AQUA (настой/вода)=4
+           Key anchors : вари/coque, мелко_чисто/subtiliter, часть/pars, дай_жидкость/da_liq, сбор/species, в_среде/in_liq
+  * f54v   | Target organ: HERB (трава целиком)=6, LEAF (лист)=4 | Mode: INFUSION_AQUA (настой/вода)=12, HOT_DECOCTION (варка)=5
+           Key anchors : трава_сбор/herb, часть_дай/pars, хорошо/bene, и_частица/et_part, сбор_энкл/spec, часть_энкл/pars
+  * f55r   | Target organ: HERB (трава целиком)=7, LEAF (лист)=2 | Mode: INFUSION_AQUA (настой/вода)=9, HOT_DECOCTION (варка)=7
+           Key anchors : порошок/pulvis, термин_основа/term, вари_в_сосуде, субст_форма/subst, вари, также/item
+  * f55v   | Target organ: LEAF (лист)=2, HERB (трава целиком)=1 | Mode: INFUSION_AQUA (настой/вода)=11, HOT_DECOCTION (варка)=7
+           Key anchors : мелко_чисто/subtiliter, приготовь, приготовь_в_сосуде, субст_форма/subst, жидкость_энкл/aqua, сбор_энкл/spec
+  * f56r   | Target organ: HERB (трава целиком)=12, ROOT (корень)=4 | Mode: HOT_DECOCTION (варка)=14, INFUSION_AQUA (настой/вода)=2
+           Key anchors : состояние_объекта, мелко_чисто/subtiliter, трава/herba, и_возьми/et_rec, хорошо/bene, корень/radix
+  * f56v   | Target organ: HERB (трава целиком)=13, ROOT (корень)=3 | Mode: HOT_DECOCTION (варка)=9, INFUSION_AQUA (настой/вода)=4
+           Key anchors : отвар/coctio, трава/herba, корень/radix, в_сосуде_хорошо, дай_в/da_in, добавь_в/adde
+  * f57r   | Target organ: HERB (трава целиком)=6, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=7, INFUSION_AQUA (настой/вода)=5
+           Key anchors : трава_основа/herb, и_с/cum, дай_жидкость/da_liq, жидкость_энкл/liq, мелко_чисто/subtiliter, и_частица/et_part
+  * f57v   | Target organ: ROOT (корень)=1, LEAF (лист)=1       | Mode: INFUSION_AQUA (настой/вода)=4, HOT_DECOCTION (варка)=2
+           Key anchors : сбор/spec, также/item, часть_энкл/pars, хорошо/bene, часть/pars, и_состояние/qual
+  * f58r   | Target organ: HERB (трава целиком)=22, LEAF (лист)=14 | Mode: INFUSION_AQUA (настой/вода)=24, HOT_DECOCTION (варка)=23
+           Key anchors : трава/herba, состояние_сбора, добавь_в/adde, часть_маркер/pars_m, вещество_энкл/subst, сбор/spec
+  * f58v   | Target organ: HERB (трава целиком)=17, LEAF (лист)=14 | Mode: INFUSION_AQUA (настой/вода)=32, HOT_DECOCTION (варка)=18
+           Key anchors : дай_жидкость/da_liq, вещество_энкл/subst, также/item, жидкость/aqua, приготовь_в_сосуде, часть_энкл/pars
+  * f65v   | Target organ: HERB (трава целиком)=4, LEAF (лист)=2 | Mode: HOT_DECOCTION (варка)=4, INFUSION_AQUA (настой/вода)=1
+           Key anchors : мелко_чисто/subtiliter, в_сосуд/in_ollam, разотри/tere, дай_в/da_in, и_с/cum, состояние_объекта
+  * f66r   | Target organ: LEAF (лист)=21, HERB (трава целиком)=12 | Mode: HOT_DECOCTION (варка)=23, INFUSION_AQUA (настой/вода)=20
+           Key anchors : жидкость/aqua, отвар/decoctio, и_частица/et_part, также/item, жидкость_энкл/liq, часть_маркер/pars_m
+  * f66v   | Target organ: HERB (трава целиком)=3, LEAF (лист)=3 | Mode: HOT_DECOCTION (варка)=10, INFUSION_AQUA (настой/вода)=2
+           Key anchors : приготовь_в_сосуде, смешай/misce, добавь_в/adde, дай_часть/da_pars, и_с/cum, дай_и/da_et

@@ -1,0 +1,29 @@
+==============================================================================================
+  36 — PURE 15th-C. LATIN & CLEAN RUSSIAN SYNTHESIS + 3-GRAM BENCHMARK (88 BOOKS)
+==============================================================================================
+  Updated 5-Column Master File : VOYNICH_FIVE_COLUMN_MASTER_v174.txt (4,885 lines)
+
+  1. PURE LATIN 3-GRAM BENCHMARK IN 15th–16th C. INCUNABULA:
+     * Reconstructed Pure-Latin Trigrams (N=35) : Mean attestation = 0.14 books / 3-gram
+     * Shuffled Same-Lexicon Null 3-Grams (N=35) : Mean attestation = 0.03 books / 3-gram
+     * 3-Gram Syntax Lift = 5.00x | Z-score vs Random Word Order = +2.29
+
+     Top Attested 3-Word Latin Formulas:
+       - "et in vase"                   : V174 freq=212x | Attested in  2 / 88 books
+       - "coque in aqua"                : V174 freq=103x | Attested in  2 / 88 books
+       - "in da in"                     : V174 freq=104x | Attested in  1 / 88 books
+
+  2. CLEANED 5-COLUMN SHOWCASE (ZERO CYRILLIC LEAKAGE IN LATIN, ZERO SLASHES IN RUSSIAN):
+     * [f1r.8,+P0]
+       1) EVA   : yshey shody okchoy otchol chocthy os chy dain chor kos
+       2) LAT15 : Misce et misce recipe herbam recipe coque purus et calidus substantiam purus da in radicem vas.
+       3) RUS   : Смешай и смешай возьми траву возьми вари чистый и тёплый вещество очищенный добавь в корень сосуд.
+     * [f107r.4,+P0]
+       1) EVA   : teeody chedain qoteey qokar deeoltedy otar ain chady otokcho qoked okchedy
+       2) LAT15 : Bulliat coctus in vase bene in olla diluta pulverem aquam destillatam coque recipe herbam in vase compositionem recipe coque.
+       3) RUS   : Кипяти варёный в сосуде хорошо в котле разбавленный раствор порошок дистиллят вари возьми траву в сосуде состав возьми вари.
+     * [f116r.1,@P0]
+       1) EVA   : kchdpy shey qokain otalsh?dy qoteey shear ain or llory i'hearamom
+       2) LAT15 : Tere cum in aqua recipe misce in vase bene misce aquam destillatam substantiam pulverem.
+       3) RUS   : Разотри с в воде возьми смешай в сосуде хорошо смешай дистиллят вещество порошок.
+==============================================================================================

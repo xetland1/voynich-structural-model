@@ -1,0 +1,10 @@
+==============================================================================================
+  21 — IVTFF UNCERTAIN-SPACE (COMMA) & SWABIAN P<->B ORTHOGRAPHY AUDIT (CORE-31)
+==============================================================================================
+  1. IVTFF UNCERTAIN WORD-BOUNDARY (",") ADJACENCY: 2/31 tokens
+  * f20v.1,@P0    | pofochey     | raw: <%>faiis,ar.okoy.shy,pofochey.opchy.qopy.choldy.opydy.cphy
+  * f105v.32,+P0  | rairapy      | raw: <%>poar.keeodaiin.qoair.ar.a{iphh}ey.qoeedeody.qokaiin.qotedair.a
+
+  2. SWABIAN-BAVARIAN INITIAL P- <-> B- SHIFT MATCHES: 1/31 tokens
+  * f86v5.12,+P0  | poraiiidy    -> Swabian b-form [boraiiidy] (skel=brd) ~ brionia (переступень)
+==============================================================================================

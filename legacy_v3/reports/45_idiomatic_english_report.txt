@@ -1,0 +1,12 @@
+==============================================================================================
+  45 — IDIOMATIC ENGLISH APOTHECARY POLISHER & BOTANICAL IDENTIFICATION CARDS (V177)
+==============================================================================================
+  Updated Encyclopedia File     : VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html
+  Botanical & Folio ID Cards    : 23 landmark folios annotated
+  Idiomatic Syntax Rules Applied: 19 Renaissance apothecary smoothing patterns
+
+  POLISHED ENGLISH APOTHECARY PROSE SAMPLES:
+  * [f1r.8,+P0] -> Mix thoroughly take herb take and simmer pure and warm pure substance put into vessel with the root.
+  * [f107r.4,+P0] -> Boil cooked well in a vessel in a cauldron diluted powder solution and distillate water simmer take herb in a vessel compound; take and simmer.
+  * [f116r.1,@P0] -> Grind with water take and mix well in a vessel mix distillate water substance powder.
+==============================================================================================

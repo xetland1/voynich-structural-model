@@ -1,0 +1,12 @@
+==============================================================================================
+  26 — THERMAL-SHIFT CASCADE, 2-PART Y<->O SPLIT & VISUAL-BOTANICAL AUDIT (CORE-23)
+==============================================================================================
+  1. THERMAL-SHIFT & 2-PART FUZZY SPLIT: 1/23 (4.35% vs 0.65% shuffled null -> Lift = 6.69x)
+  * f108r.17   | fcheokair     -> fcheo(~pcheo≈【трава_основа/herb】) + kair(~kain【дистиллят_вода/aqua_dest】)
+
+  2. VISUAL-BOTANICAL & 186-BOOK VERIFICATION: 1/23
+  * f17r.7     | zepchy        -> spica (колос / лаванда колосовая — attested in 37 books, matches f17r spike illustration)
+
+  * REMAINING ISOLATED CORE : 21 tokens (0.055% of MS 408)
+  * Remaining list          : okshodeeeb@f7v.7, toeoky@f9r.2, oaorar@f16v.13, pofochey@f20v.1, peshy@f26v.9, tdokchcfhy@f52r.1, ycphko@f52r.1, yf@f57v.4, vo@f57v.4, ofadain@f58r.26, aofchal@f66v.9, okydseog@f67v2.13, oeepoaly@f67v2.13, ypeeeg@f67v1.21, chkchykoly@f68r1.7, yakeg@f68v3.5, toeeedchy@f86v3.29, psheodshy@f87r.11, oeeepchody@f87v.1, opailo@f114r.11, ykedckhy@f114v.22
+==============================================================================================
