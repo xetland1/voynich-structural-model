@@ -2,7 +2,7 @@
 
 **Русская версия описания ниже / Russian version below**
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840183.svg)](https://doi.org/10.5281/zenodo.25840183) ![Release](https://img.shields.io/badge/Release-v4.0-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B6.92_sigma_(p%3D2.27e--12)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25868081.svg)](https://doi.org/10.5281/zenodo.25868081) ![Release](https://img.shields.io/badge/Release-v4.0-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B6.92_sigma_(p%3D2.27e--12)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
 
 ## 1. Core Scientific Findings (Release v4.0)
 
