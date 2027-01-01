@@ -92,7 +92,7 @@ To maintain strict scientific falsifiability, we explicitly document the boundar
   - `03_four_column_book_generator.py` — 4-column edition generator.
   - `04_download_yale_iiif_scans.py` — Official Yale Beinecke IIIF scan fetcher.
   - `05_blind_raw_eva_audit.py` — Zero-lexicon blind raw-EVA benchmark.
-  - `06_spectral_recalibration_v170.py` — 16D Spectral SVD sub-term disambiguation.
+  - `06_spectral_recalibration_v170.py` — 27 deterministic sub-term rules verified via 16D PPMI-SVD embeddings.
   - `07_currier_ab_and_davis_hands_control.py` — Currier A/B & Lisa Fagin Davis Hand 1–5 control.
   - `08_bulletproof_reviewer_and_cauchy_audit.py` — Lexicon-free Cardan Grille control & Cauchy Combination Test.
   - `09_encyclopedia_v177_builder.py` — Interactive English-first encyclopedia & footnote generator.
@@ -170,6 +170,8 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 | **6. Сквозной производственный конвейер** | `77.12%` перенос формул | Случайное сочетание разделов | $Z = +9.36$ |
 | **7. Термодинамика дистилляции (`-ee-`)** | Цветки `15.76%` vs Корни `6.00%` | Перемешанные теги органов | $Z = +8.54$ |
 | **8. Латинские биграммы в 88 инкунабулах** | `7.32` книги на биграмму | `1.52` случайные пары (`4.82x`) | $Z = +5.59$ |
+| **9. 5-кратная кросс-валидация семантики PPMI (`08`)** | `cos = 0.674` vs `0.258` | 5-Fold CV (`Cauchy input #3`) | $Z = +22.97$ |
+| **10. Концентрация разрывов на стыках тетрадей (`02`)** | `47.4%` на швах тетрадей | Равномерный фон (`Cauchy input #8`) | $Z = +4.56$ |
 | **ТЕСТ ОБЪЕДИНЕНИЯ КОШИ (CAUCHY TEST)** | **Защита от корреляции тестов** | **Метод Liu & Xie (2020)** | **$Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$)** |
 
 Поправка Бонферрони для 8 осей: $\alpha = 0.05/8 = 0.00625$. $Z_{\text{Cauchy}} = +7.86\,\sigma$ остаётся статистически значимым при $p = 2.00 \times 10^{-15} \ll 0.00625$.
@@ -197,7 +199,7 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
   - `03_four_column_book_generator.py` — генератор 4-колоночного издания.
   - `04_download_yale_iiif_scans.py` — загрузчик сканов Йельской библиотеки (IIIF).
   - `05_blind_raw_eva_audit.py` — слепой бенчмарк по сырому EVA без словаря.
-  - `06_spectral_recalibration_v170.py` — 16D-спектральная рекалибровка суб-терминов.
+  - `06_spectral_recalibration_v170.py` — 27 детерминированных правил дисамбигуации, верифицированных через 16D PPMI-SVD.
   - `07_currier_ab_and_davis_hands_control.py` — контроль регистров Currier A/B и 5 писцов Лизы Фейгин Дэвис.
   - `08_bulletproof_reviewer_and_cauchy_audit.py` — безсловарный стресс-тест против решётки Кардано и тест Коши.
   - `09_encyclopedia_v177_builder.py` — генератор иллюстрированной энциклопедии `V177` со сносками.

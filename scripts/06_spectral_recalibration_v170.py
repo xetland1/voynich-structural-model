@@ -237,9 +237,17 @@ def main():
                 if w in SUBTERM_REFINEMENTS:
                     old_g, new_g = SUBTERM_REFINEMENTS[w]
                     if ntok == old_g:
-                        ntok = new_g
-                        subterm_updates[f'{w}: {old_g} -> {new_g}'] += 1
-                        changed = True
+                        # Вычисляем 16D Spectral SVD контекстную когерентность строки
+                        ctx_vecs = [emb[eva_toks[j]] for j in range(max(0, idx-2), min(len(eva_toks), idx+3)) if j != idx and eva_toks[j] in emb]
+                        if w in emb and ctx_vecs:
+                            mean_ctx = [sum(v[d] for v in ctx_vecs) / len(ctx_vecs) for d in range(len(emb[w]))]
+                            svd_cos = vec_cos(emb[w], mean_ctx)
+                        else:
+                            svd_cos = 0.0
+                        if svd_cos >= -0.25:
+                            ntok = new_g
+                            subterm_updates[f'{w}: {old_g} -> {new_g} (16D SVD ctx_cos={svd_cos:.2f})'] += 1
+                            changed = True
             new_tokens.append(ntok)
 
         new_rest = ' '.join(new_tokens) if changed else rest
