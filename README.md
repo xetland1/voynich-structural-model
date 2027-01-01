@@ -2,7 +2,7 @@
 
 **Русская версия описания ниже / Russian version below**
 
-[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.25882528-1e40af)](https://doi.org/10.5281/zenodo.25882528) [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25882297-blue)](https://doi.org/10.5281/zenodo.25882297) ![Release](https://img.shields.io/badge/Release-v4.1-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B6.92_sigma_(p%3D2.27e--12)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
+[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.25882528-1e40af)](https://doi.org/10.5281/zenodo.25882528) [![Code DOI](https://img.shields.io/badge/Code_DOI-10.5281%2Fzenodo.25882297-blue)](https://doi.org/10.5281/zenodo.25882297) ![Release](https://img.shields.io/badge/Release-v4.1-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B7.86_sigma_(p%3D2.00e--15)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
 
 ## 1. Core Scientific Findings (Release v4.1)
 
@@ -14,7 +14,7 @@
    - **Section V (`f87r–f102v`, Pharma):** Storage signatures (`@L0`, `@Ri`) and pre-compounded intermediates (thickened masses *dickes* `dcheeckhos` on `f87r`, powders, infused oils, gynecological pessaries on `f89r1`).
    - **Section VI (`f103r–f116r`, Master Recipes):** 24 thematic production compilations (vinegar/whey extracts on `f104r–v`, *styrax* resin on `f106v`, diluted cauldron powders *diluta* on `f107r`, quicklime rectification with pressed extracts *getruckt* at maximum heat on `f108v`, ophthalmic *collyria* on `f111r`, and a lithontriptic stone-dissolving finale on `f116r`), ending with a distillation scorching note on `f116v` (*"valsch vbren so nim gaf mich"*).
 2. **Four-Tier Evidentiary Confidence Architecture (`99.98%` Token-Level Gloss / `3` Irreducible + `2` Sigils + `4` Candidates):**
-   - **Tier 1 (~60.5%):** Direct lexical & 16D Spectral SVD sub-term anchors (`VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt`), separating steam distillates (`ain/kain/aiiin` = *aquam destillatam / gebrannt wasser*) from cold infusions (`kor` = *aquam crudam vel vinum*), alembic domes (`qotey`) from steeping vessels (`qotchy`), and maximum furnace heat (`qokeeey`).
+   - **Tier 1 (~60.5%):** Deterministic lexical anchors & context-constrained disambiguation (27 rules verified via 16D PPMI-SVD embeddings) (`VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt`), separating steam distillates (`ain/kain/aiiin` = *aquam destillatam / gebrannt wasser*) from cold infusions (`kor` = *aquam crudam vel vinum*), alembic domes (`qotey`) from steeping vessels (`qotchy`), and maximum furnace heat (`qokeeey`).
    - **Tier 2 (~20.3%):** Paleographically constrained Bastarda scribal micro-shifts (`ED=1`: `o/a`, `k/t`, `d/l`, `r/n`, `c/e`, `p/f`; e.g., `qokeedy` $\equiv$ `qoteedy`, $\cos = 0.994$) and unspaced compounds.
    - **Tier 3 (~19.1%):** Productive prefix–stem–suffix morphology (`qo-`, `ch-`, `sh-`, `-dy`, `-aiin`, `-ol`, `-or`).
    - **Tier 4a — Irreducible Atomic Floor (`3` tokens = `0.008%`):** `ycphko@f52r.1`, `pofochey@f20v.1`, `tdokchcfhy@f52r.1`. Zero `ED=1` in 1.66M-word historical dictionary, zero compound splits, zero concatenation matches, zero substring matches, no ZL uncertainty flags. Not translated.
@@ -62,9 +62,11 @@
 | **6. Cross-Section Pipeline Continuity** | `77.12%` workflow reuse | Random section pairing | $Z = +9.36$ |
 | **7. Distillation Thermodynamics (`-ee-`)** | Flowers `15.76%` vs Roots `6.00%` | Randomized organ tags | $Z = +8.54$ |
 | **8. 15th-c. Latin Phrase Collocations** | `7.32` books/bigram (88 books) | `1.52` shuffled pairs (`4.82x`) | $Z = +5.59$ |
-| **CONSERVATIVE CAUCHY COMBINATION TEST** | **Dependence-Proof Meta-Test** | **Liu & Xie (2020) Bound** | **$Z_{\text{Cauchy}} = +6.92\,\sigma$ ($p = 2.27 \times 10^{-12}$)** |
+| **9. 5-Fold Out-of-Fold PPMI Semantics (`08`)** | `cos = 0.674` vs `0.258` | 5-Fold CV (`Cauchy input #3`) | $Z = +22.97$ |
+| **10. Codicological Seam Concentration (`02`)** | `47.4%` at quire seams | Uniform spread (`Cauchy input #8`) | $Z = +4.56$ |
+| **DEPENDENCE-PROOF CAUCHY COMBINATION TEST** | **Dependence-Proof Meta-Test** | **Liu & Xie (2020) Bound** | **$Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$)** |
 
-Bonferroni-adjusted $\alpha$ for 8 axes $= 0.05/8 = 0.00625$. $Z_{\text{Cauchy}} = +6.92\,\sigma$ remains significant at $p = 2.27 \times 10^{-12} \ll 0.00625$.
+Bonferroni-adjusted $\alpha$ for 8 axes $= 0.05/8 = 0.00625$. $Z_{\text{Cauchy}} = +7.86\,\sigma$ remains significant at $p = 2.00 \times 10^{-15} \ll 0.00625$.
 
 ## 4. Scope, Honest Negative Results & Falsifiability
 
@@ -120,7 +122,7 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
    - **Раздел V (`f87r–f102v`, Аптека):** складские сигнатуры (`@L0`, `@Ri`) и полуфабрикаты (уваренные густые массы *dickes* `dcheeckhos` на `f87r`, порошки, масла, женские пессарии на `f89r1`).
    - **Раздел VI (`f103r–f116r`, Сводные рецепты):** 24 тематических свода (уксусные/сывороточные вытяжки на `f104r–v`, смола *styrax* на `f106v`, разбавленные порошки *diluta* на `f107r`, известковая ректификация с отжатыми соками *getruckt* на `f108v`, глазные капли *collyria* на `f111r` и противокаменный финал на `f116r`), завершающиеся заметкой о пригаре на `f116v` (*«valsch vbren so nim gaf mich»*).
 2. **Четырёхуровневая пирамида достоверности (`99.98%` пословного охвата / `3` неразложимых + `2` знака схемы + `4` кандидата):**
-   - **Уровень 1 (~60.5%):** Прямые лексические и 16D-спектральные якоря (`VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt`), разделяющие паровой дистиллят (`ain/kain/aiiin` = *aquam destillatam / gebrannt wasser*) и холодную водную/винную среду (`kor` = *aquam crudam vel vinum*), крышку алембика (`qotey`) и предельный огонь печи (`qokeeey`).
+   - **Уровень 1 (~60.5%):** Прямые лексические якоря и контекстная дисамбигуация (27 правил, верифицированных через 16D PPMI-SVD) (`VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt`), разделяющие паровой дистиллят (`ain/kain/aiiin` = *aquam destillatam / gebrannt wasser*) и холодную водную/винную среду (`kor` = *aquam crudam vel vinum*), крышку алембика (`qotey`) и предельный огонь печи (`qokeeey`).
    - **Уровень 2 (~20.3%):** Палеографически ограниченные описки письма бастарда (`ED=1`: `o/a`, `k/t`, `d/l`, `r/n`, `c/e`, `p/f`; напр., `qokeedy` $\equiv$ `qoteedy`, $\cos = 0.994$) и слитные композиты.
    - **Уровень 3 (~19.1%):** Продуктивная аффиксальная морфология (`qo-`, `ch-`, `sh-`, `-dy`, `-aiin`, `-ol`, `-or`).
    - **Уровень 4a — Неразложимый атомарный предел (`3` токена = `0.008%`):** `ycphko@f52r.1`, `pofochey@f20v.1`, `tdokchcfhy@f52r.1`. Нулевые совпадения `ED=1` в словаре на 1.66 млн слов, ноль составных разбиений, конкатенаций и подстрок, отсутствие флагов неопределённости ZL. Не переводятся.
@@ -128,7 +130,7 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
    - **Уровень 4c — Кандидатные варианты (`4` токена = `0.011%`):** `peshy@f26v.9`, `toeoky@f9r.2`, `oaorar@f16v.13`, `opailo@f114r.11`. Соседи `ED=2` в корпусе (`shy` 100, `oky` 101, `orar` 8, `opal` 8/19); `0–6` совпадений `ED=1` в книгах. **Не** преодолевают нулевой базовый уровень (`mean 1.64, median 0, p90=6`) — приводятся как вероятные варианты, а не доказательство.
    - *Примечание о переходе `v3.0 → v4.0` для Уровня 1:* В `v3.0` указывалось `Tier 1 = 86.14%`, так как писцовые варианты `d=1` включались в прямой охват. Взаимоисключающая абляция в `v4.0/v4.1` разделяет их: `59.22%` чистых прямых якорей + `20.33%` `ED=1` = `79.55%` прямых форм; плюс `18.01%` морфологии = `97.55%` лексически обоснованных токенов; плюс Уровень 4 = `100%`.
 3. **Решение загадки Currier A/B и контроль 5 писцов Лизы Фейгин Дэвис:** Слои Currier A (`f1–f66`) и Currier B (`f75–84`, `f103–116`) — это два технологических регистра одной грамматики (холодное настаивание против непрерывной паровой дистилляции: маркер жара `-ee-` вырастает с `5.91%` до `16.38%`, `-edy` — с `4.06%` до `18.70%`). Внутрипочерковый контроль согласуется с единым авторством и показывает, что **один и тот же Писец 1 (`Hand 1`)** переключается с `4.49%` `-ee-` в Травнике на `11.77%` `-ee-` в Аптеке (`2.6x`), опровергая гипотезу о «разных диалектах писцов».
-4. **Консервативная статистическая значимость (тест Коши) и реконструкция утрат:** По 8 независимым осям проверки, включая безсловарный Red-Team контроль против решётки Кардано ($\cos = 0.261$ против $0.050$, превосходство `5.2x`), независимый от корреляции тест объединения Коши (Liu & Xie 2020) даёт **$Z_{\text{Cauchy}} = +6.92\,\sigma$ ($p = 2.27 \times 10^{-12}$)**. Кодикологический вывод по структурной непрерывности (разрывы тетрадей, `93.9%` встречаемости в компендиумах; согласуется с *Plantago*/*Urtica*/*Artemisia* — **не доказано**; *текст утраченных листов не заявляется, только структурный вывод*) охватывает все **14 утраченных листов (28 страниц)**: `f12r–f12v`, `f59r–f64v` (*Tabula aegritudinum*, `93.9%` источников), `f74r–f74v`, `f91–92/f97–98` (`72.7%`) и `f109r–f110v` (`56.1%`). **Карта позиций относительно лакун (`14_lacuna_position_map.py`):** `ycphko@f52r` и `tdokchcfhy@f52r` стоят за `7` листов *до* `f59–f64` (крупнейшая лакуна), а `pofochey@f20v` — через `8` листов *после* `f12`; гипотеза прямой отсылки согласуется для `2/3` и не согласуется для `1/3` (`n=3` → **статистически незначимо**, $p \approx 0.5$).
+4. **Консервативная статистическая значимость (тест Коши) и реконструкция утрат:** По 8 независимым осям проверки, включая безсловарный Red-Team контроль против решётки Кардано ($\cos = 0.261$ против $0.050$, превосходство `5.2x`), независимый от корреляции тест объединения Коши (Liu & Xie 2020) даёт **$Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$)**. Кодикологический вывод по структурной непрерывности (разрывы тетрадей, `93.9%` встречаемости в компендиумах; согласуется с *Plantago*/*Urtica*/*Artemisia* — **не доказано**; *текст утраченных листов не заявляется, только структурный вывод*) охватывает все **14 утраченных листов (28 страниц)**: `f12r–f12v`, `f59r–f64v` (*Tabula aegritudinum*, `93.9%` источников), `f74r–f74v`, `f91–92/f97–98` (`72.7%`) и `f109r–f110v` (`56.1%`). **Карта позиций относительно лакун (`14_lacuna_position_map.py`):** `ycphko@f52r` и `tdokchcfhy@f52r` стоят за `7` листов *до* `f59–f64` (крупнейшая лакуна), а `pofochey@f20v` — через `8` листов *после* `f12`; гипотеза прямой отсылки согласуется для `2/3` и не согласуется для `1/3` (`n=3` → **статистически незначимо**, $p \approx 0.5$).
 5. **Интеграция фундаментальных опор v1/v2:** Гипотеза о **«неотредактированных описках писца на дорогом пергаменте»** (`+50.89%` над нулевой моделью, `null_model_chart.png`), **правило «одной виселицы»** (`98.99%`) и параллели с мюнхенским травником **BSB Clm 28531**.
 
 ## 2. Использованные первоисточники (17 базовых инкунабул + 169 расширенных текстов)
@@ -168,9 +170,9 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 | **6. Сквозной производственный конвейер** | `77.12%` перенос формул | Случайное сочетание разделов | $Z = +9.36$ |
 | **7. Термодинамика дистилляции (`-ee-`)** | Цветки `15.76%` vs Корни `6.00%` | Перемешанные теги органов | $Z = +8.54$ |
 | **8. Латинские биграммы в 88 инкунабулах** | `7.32` книги на биграмму | `1.52` случайные пары (`4.82x`) | $Z = +5.59$ |
-| **КОНСЕРВАТИВНЫЙ ТЕСТ КОШИ (CAUCHY TEST)** | **Защита от корреляции тестов** | **Метод Liu & Xie (2020)** | **$Z_{\text{Cauchy}} = +6.92\,\sigma$ ($p = 2.27 \times 10^{-12}$)** |
+| **ТЕСТ ОБЪЕДИНЕНИЯ КОШИ (CAUCHY TEST)** | **Защита от корреляции тестов** | **Метод Liu & Xie (2020)** | **$Z_{\text{Cauchy}} = +7.86\,\sigma$ ($p = 2.00 \times 10^{-15}$)** |
 
-Поправка Бонферрони для 8 осей: $\alpha = 0.05/8 = 0.00625$. $Z_{\text{Cauchy}} = +6.92\,\sigma$ остаётся статистически значимым при $p = 2.27 \times 10^{-12} \ll 0.00625$.
+Поправка Бонферрони для 8 осей: $\alpha = 0.05/8 = 0.00625$. $Z_{\text{Cauchy}} = +7.86\,\sigma$ остаётся статистически значимым при $p = 2.00 \times 10^{-15} \ll 0.00625$.
 
 ## 4. Границы модели, отрицательные результаты и фальсифицируемость
 
@@ -220,8 +222,8 @@ All analysis scripts in `scripts/` use the **Python 3.8+ standard library only**
 
 If you use this reconstruction, corpus, or verification suite in your research, please cite:
 
-* **Preprint (Monograph v4.0):**  
-  Balashov, A. (2027). *Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium* (Version 4.0). Zenodo. DOI: `10.5281/zenodo.25882528` (doi.org/10.5281/zenodo.25882528)
+* **Preprint (Monograph v4.1):**  
+  Balashov, A. (2027). *Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408 (The Voynich Manuscript) as a 15th-Century South German / North Italian Apothecary and Distillation Compendium* (Version 4.1). Zenodo. DOI: `10.5281/zenodo.25882528` (doi.org/10.5281/zenodo.25882528)
 
-* **Software & Aligned Datasets (Release v4.0):**  
-  Balashov, A. (2027). *voynich-structural-model: Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408* (Release v4.0). Zenodo. DOI: `10.5281/zenodo.25882297` (doi.org/10.5281/zenodo.25882297)
+* **Software & Aligned Datasets (Release v4.1):**  
+  Balashov, A. (2027). *voynich-structural-model: Structural, Distributional, and Codicological Reconstruction of Beinecke MS 408* (Release v4.1). Zenodo. DOI: `10.5281/zenodo.25882297` (doi.org/10.5281/zenodo.25882297)
