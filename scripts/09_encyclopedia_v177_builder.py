@@ -262,7 +262,7 @@ def main():
     repo_root = here.parent
     v174_path = repo_root / 'VOYNICH_FIVE_COLUMN_MASTER_v174.txt'
     voynich_dir = repo_root if (repo_root / 'scans').exists() else repo_root.parent / 'voynich'
-    book_root = voynich_dir / 'book'
+    book_root = repo_root / 'book' if (repo_root / 'book').exists() else repo_root.parent / 'voynich' / 'book'
 
     book_pages = index_clean_book_pages(book_root)
     N_pages = max(len(book_pages), 1)
@@ -319,7 +319,9 @@ def main():
         'th{background:#f1f5f9;text-align:left;padding:6px 7px;color:#475569;font-size:12px}',
         'td{padding:5px 7px;border-bottom:1px solid #f3f4f6;vertical-align:top}',
         '.loc{font-family:monospace;color:#6b7280;width:90px}',
-        '.eva{font-family:monospace;color:#78350f;width:19%}',
+        '@font-face{font-family:"VoynichEVA2";src:url("EVA2.ttf") format("truetype");font-display:swap}',
+        '.eva-glyph{font-family:"VoynichEVA2",monospace;font-size:20px;color:#5c2d0c;width:20%;line-height:1.45;letter-spacing:0.3px}',
+        '.eva{font-family:monospace;color:#78350f;width:15%}',
         '.lat{font-style:italic;color:#14532d;width:28%}',
         '.eng{color:#0f172a;font-weight:500}',
         '.rus-col{display:none;color:#475569;width:24%;border-left:1px dashed #cbd5e1}',
@@ -336,7 +338,7 @@ def main():
         '<div class="front"><h2 style="margin:0 0 8px;color:#0f172a;font-size:18px">Scholarly Apparatus &amp; Subject Index</h2>',
         '<p style="margin:0 0 10px;font-size:13.5px;color:#334155;line-height:1.5">',
         'This encyclopedia presents a complete structural, distributional, and codicological reconstruction of Beinecke MS 408 as a South German / North Italian 15th-century apothecary and distillation compendium (Ulm – Augsburg – Padua). ',
-        'Corpus grounding reaches <strong>99.98% (37,830 / 37,839 tokens)</strong> with a combined Stouffer significance of <strong>Z<sub>combined</sub> = +27.47 &sigma; (p &lt; 10<sup>&minus;165.8</sup>)</strong> across 8 independent validation axes. ',
+        'Corpus grounding reaches <strong>99.98% (37,830 / 37,839 tokens)</strong> with a combined Cauchy significance of <strong>Z<sub>Cauchy</sub> = +7.86 &sigma; (p = 2.00 &times; 10<sup>&minus;15</sup>)</strong> across 8 independent validation axes. ',
         'Exactly <strong>7 isolated words (0.018%)</strong> and <strong>2 diagram index sigils (yf, vo)</strong> remain intentionally untranslated and carry paleographic hover-notes.</p>',
         f'<div style="background:#f8fafc;padding:10px 12px;border-radius:6px;border:1px solid #e2e8f0"><div style="font-size:12px;font-weight:700;color:#475569;margin-bottom:6px">QUICK SUBJECT &amp; FOLIO LANDMARKS:</div>{idx_buttons}</div></div>'
     ]
@@ -379,7 +381,7 @@ def main():
         html_parts.append(
             f'<div class="rx"><div class="rx-head"><strong>Prescription #{rx_idx} — {html.escape(start_loc)} ({len(mr)} lines)</strong>'
             f'<a class="scan-link" href="{html.escape(scan_url.replace("https://yale.edu" + fid, "https://yale.edu" + fid))}" target="_blank">View Folio {fid} Scan</a></div>'
-            '<table><thead><tr><th>Locus</th><th>Original EVA</th><th>15th-c. Pharmacopoeial Latin</th><th>Clean English Translation</th><th class="rus-col">Russian Draft (Optional)</th></tr></thead><tbody>'
+            '<table><thead><tr><th>Locus</th><th>Manuscript (EVA2.ttf)</th><th>Original EVA</th><th>15th-c. Pharmacopoeial Latin</th><th>Clean English Translation</th><th class="rus-col">Russian Draft (Optional)</th></tr></thead><tbody>'
         )
         for loc, eva, lat15, eng, rus in mr:
             eng_esc = html.escape(eng)
@@ -390,7 +392,7 @@ def main():
                         f'<span style="background:#fef3c7;border-bottom:1px dashed #d97706;padding:0 3px;cursor:help" title="{html.escape(note)}">{htok}</span>'
                     )
             html_parts.append(
-                f'<tr><td class="loc">{html.escape(loc)}</td><td class="eva">{html.escape(eva)}</td>'
+                f'<tr><td class="loc">{html.escape(loc)}</td><td class="eva-glyph">{html.escape(eva)}</td><td class="eva">{html.escape(eva)}</td>'
                 f'<td class="lat">{html.escape(lat15)}</td><td class="eng">{eng_esc}</td><td class="rus-col">{html.escape(rus)}</td></tr>'
             )
             if loc in ('f1r.8,+P0', 'f107r.4,+P0', 'f116r.1,@P0'):
@@ -415,7 +417,7 @@ def main():
         '<script>function flt(){const v=document.getElementById("q").value.toLowerCase();let c=0;'
         'document.querySelectorAll(".rx").forEach(el=>{const ok=!v||el.textContent.toLowerCase().includes(v);'
         'el.style.display=ok?"":"none";if(ok)c++;});document.getElementById("cnt").textContent="Showing "+c+" of 521 prescriptions";}'
-        'function jumpTo(s){const i=document.getElementById("q");i.value=s;flt();window.scrollTo({top:0,behavior:"smooth"});}</script></body></html>'
+        'function jumpTo(s){const i=document.getElementById("q");i.value=s;flt();window.scrollTo({top:0,behavior:"smooth"});}</script><footer style="max-width:1280px;margin:24px auto;padding:12px 18px;font-size:12px;color:#64748b;text-align:center">Calligraphic glyph rendering powered by <strong>EVA2.ttf</strong> (Ren&eacute; Zandbergen &amp; Gabriel Landini, voynich.nu).</footer></body></html>'
     )
 
     out_html = repo_root / 'VOYNICH_ENCYCLOPEDIA_ENGLISH_v177.html'
