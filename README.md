@@ -2,7 +2,7 @@
 
 **Русская версия описания ниже / Russian version below**
 
-[![Preprint DOI](https://shields.io)](https://doi.org/10.5281/zenodo.25884489) [![Code DOI](https://shields.io)](https://doi.org/10.5281/zenodo.25884445) ![Release](https://img.shields.io/badge/Release-v4.2-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B7.86_sigma_(p%3D2.00e--15)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
+[![Preprint DOI](https://img.shields.io/static/v1?label=Preprint_DOI&message=10.5281/zenodo.25884489&color=1e40af)](https://doi.org/10.5281/zenodo.25884489) [![Code DOI](https://img.shields.io/static/v1?label=Code_DOI&message=10.5281/zenodo.25884445&color=blue)](https://doi.org/10.5281/zenodo.25884445) ![Release](https://img.shields.io/badge/Release-v4.2-8b2e1d) ![Grounding](https://img.shields.io/badge/Corpus_Grounding-99.98%25_(37%2C830%2F37%2C839)-2e7d32) ![Significance](https://img.shields.io/badge/Cauchy_Z-%2B7.86_sigma_(p%3D2.00e--15)-1e40af) ![Python](https://img.shields.io/badge/Python-3.8%2B_Zero_Dependencies-3776ab) ![License](https://img.shields.io/badge/License-MIT_%2F_CC_BY_4.0-blue)
 
 ## 1. Core Scientific Findings (Release v4.2)
 
