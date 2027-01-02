@@ -1,0 +1,9 @@
+{
+  "version": "4.3",
+  "preprint_doi": "10.5281/zenodo.25905969",
+  "code_doi": "10.5281/zenodo.25905758",
+  "expected_prescriptions": 521,
+  "expected_footnotes": 998,
+  "expected_indexed_pages": 3563,
+  "expected_tsv_rules": 7760
+}

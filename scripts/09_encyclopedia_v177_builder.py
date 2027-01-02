@@ -265,6 +265,8 @@ def main():
     book_root = repo_root / 'book' if (repo_root / 'book').exists() else repo_root.parent / 'voynich' / 'book'
 
     book_pages = index_clean_book_pages(book_root)
+    if len(book_pages) < 3000:
+        raise RuntimeError(f"Aborting HTML rebuild: found only {len(book_pages)} book pages in {book_root} (expected  Refusing to overwrite footnotes!")
     N_pages = max(len(book_pages), 1)
 
     concept_to_pages = defaultdict(list)
