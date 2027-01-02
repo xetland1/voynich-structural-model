@@ -77,6 +77,9 @@ def main():
     manifest.append("=" * 94)
     bundle_text = '\n'.join(manifest) + '\n\n' + '\n'.join(sections)
     out_path.write_text(bundle_text, encoding='utf-8')
+    hm = Path(__file__).resolve().parent.parent.parent / "HANDOFF_MASTER_v43.md"
+    if hm.exists() and "HANDOFF_MASTER_v43.md" not in out_path.read_text("utf-8"):
+        out_path.write_text(out_path.read_text("utf-8") + nl + "=" * 94 + nl + "FILE: ../HANDOFF_MASTER_v43.md" + nl + "=" * 94 + nl + hm.read_text("utf-8"), "utf-8")
     print(f'VERIFICATION BUNDLE BUILT: {out_path} ({out_path.stat().st_size / 1024.0:.1f} KB | {len(candidates)} files)')
 
 if __name__ == '__main__':
