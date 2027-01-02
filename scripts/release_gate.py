@@ -104,9 +104,15 @@ def main():
     lic_txt = read_or_fail('LICENSE', 'LICENSE')
 
     # 1. Single Source of Truth (Version & Optional Post-Zenodo DOI Check)
+    for old_id in RETIRED_V42_DOIS:
+        check(old_id not in str(meta.get('preprint_doi', '')), f'[DOI] release_meta preprint_doi still uses retired v4.2 ID {old_id}')
+        check(old_id not in str(meta.get('code_doi', '')), f'[DOI] release_meta code_doi still uses retired v4.2 ID {old_id}')
+        for label, text in [('README.md', readme), ('Monograph.md', mono_md), ('Monograph.html', mono_html)]:
+            check(old_id not in text, f'[DOI] Retired v4.2 DOI {old_id} still present in {label}')
     if args.check_doi:
-        check('TBD' not in str(meta.get('preprint_doi', 'TBD')), '[META] preprint_doi in release_meta.json is still TBD')
-        check('TBD' not in str(meta.get('code_doi', 'TBD')), '[META] code_doi in release_meta.json is still TBD')
+        has_tbd = 'TBD' in str(meta.get('preprint_doi', '')) or 'TBD' in str(meta.get('code_doi', ''))
+        if has_tbd:
+            failures.append('[META] DOIs are TBD — fill in release_meta.json before --check-doi')
 
         for old_id in RETIRED_V42_DOIS:
             check(old_id not in meta.get('preprint_doi', ''), f'[DOI] release_meta preprint_doi still uses retired v4.2 ID {old_id}')
@@ -178,8 +184,12 @@ def main():
     check('across Davis (2020, Table 1)' not in readme, '[FIX_2] Forbidden overclaim "across Davis (2020, Table 1)" in README.md')
     check('consolidating earlier V134/V170 induction' in readme and 'no runtime read of' in readme, '[FIX_3] Missing Script 19 provenance wording in README.md')
     check('zero dependency on legacy' not in readme, '[FIX_3] Forbidden "zero dependency on legacy" claim in README.md')
-    en_sec1 = readme.split('## 2.')[0] if '## 2.' in readme else readme
+    m_s2 = re.search(r'^## 2\.', readme, re.MULTILINE)
+    en_sec1 = readme[:m_s2.start()] if m_s2 else readme[:10000]
     check('+125.18' not in en_sec1, '[FIX_4] Z=+125.18 leaked into §1 headline')
+    check('прямая сверка с оригинальной Table 1' in readme, '[FIX_2-RU] Missing Davis Table 1 pending caveat in RU README section')
+    check('консолидирующей раннюю индукцию' in readme and 'без обращения к папкам' in readme, '[FIX_3-RU] Missing Script 19 provenance wording in RU README section')
+    check('6,944' in mono_html, '[FIX_8-HTML] Missing Hand 2 = 6,944 in Monograph.html')
     check('6,944' in mono_md and '6,944' in rep51 and '6,954' not in readme and '6,954' not in mono_md, '[FIX_8] Hand 2 Balneology token count must be 6,944 (not 6,954)')
 
 
@@ -232,7 +242,8 @@ def main():
         leaked_t4 = [l.split('\t')[0] for l in tsv_lines if l.split('\t')[0] in TIER4_ISOLATES]
         check(len(leaked_t4) == 0, f"[TSV] Tier-4 isolates leaked into declarative TSV: {leaked_t4}")
 
-    check('MIT' in lic_txt, '[LICENSE] Missing MIT license text in LICENSE')
+    check('MIT' in lic_txt or 'Permission is hereby granted, free of charge' in lic_txt, '[LICENSE] Missing MIT license text')
+    check('CC BY 4.0' in readme, '[LICENSE] Missing CC BY 4.0 declaration in README.md')
     gi_path = repo / '.gitignore'
     if gi_path.exists():
         check('release_meta.json' not in gi_path.read_text('utf-8'), '[HYGIENE] release_meta.json must not be in .gitignore')
@@ -272,6 +283,8 @@ def main():
             lines.append(f'    {idx:02d}. {err}')
         lines.append('=' * 94)
         out = '\n'.join(lines)
+    (repo / 'reports').mkdir(parents=True, exist_ok=True)
+    if failures:
         (repo / 'reports' / 'release_gate_report.txt').write_text(out + '\n', encoding='utf-8')
         print(out)
         sys.exit(0 if args.dry_run else 1)
@@ -284,6 +297,8 @@ def main():
             '=' * 94,
         ])
         out = '\n'.join(lines)
+    (repo / 'reports').mkdir(parents=True, exist_ok=True)
+    if failures:
         (repo / 'reports' / 'release_gate_report.txt').write_text(out + '\n', encoding='utf-8')
         print(out)
         sys.exit(0)

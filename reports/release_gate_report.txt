@@ -1,8 +1,8 @@
 ==============================================================================================
   VOYNICH MS 408 — RELEASE GATE & REGRESSION SUITE (v4.3)
 ==============================================================================================
-  STATUS: PASS (0 blocking issues | All 8 release invariants + FIX_1..8 verified)
-    * Encyclopedia : 521 prescriptions | 998 footnotes | 3,563 pages (339 unique) | EVA2.ttf OK
-    * TSV Lexicon  : 7,760 rules | 0 Tier-4 leaks
-    * DOIs & Docs  : 10.5281/zenodo.25905969 & 10.5281/zenodo.25905758 | EN/RU parity OK | 0 hardcodes
+  STATUS: FAILED (2 blocking issue(s) found)
+
+    01. [FIX_8-README] Missing Hand 2 = 6,944 in README.md
+    02. [LICENSE] Missing CC BY 4.0 license text
 ==============================================================================================
