@@ -2,7 +2,7 @@
 # Copyright (c) 2026 Andrey Balashov (@xetland1)
 # Code licensed under MIT; text, translations, and datasets licensed under CC BY 4.0.
 r"""
-51_davis_hands_and_academic_html.py
+51_davis_hands_and_preprint_report.txt
 
 1. Paleographic Control across Lisa Fagin Davis's 5 Scribal Hands (Hand 1–5):
    Tests whether vocabulary and thermal/process markers shift WITHIN the same
@@ -14,7 +14,7 @@ r"""
    (VOYNICH_ACADEMIC_MONOGRAPH_v4.html) suitable for PDF export (Zenodo / arXiv).
 
 Usage:
-  python scripts/51_davis_hands_and_academic_html.py
+  python scripts/51_davis_hands_and_preprint_report.txt
 
 Standard library only. Python 3.8+.
 """
@@ -252,6 +252,30 @@ def main():
         heat_k = st['heat_proc'] / n * 1000.0
         summary_rows.append((grp, n, ee_p, edy_p, crude_k, heat_k))
 
+    # 2,000-кратный пермутационный тест на уровне фолио для сдвига Писца 1 (Davis 2020, Table 1)
+    import random, math
+    rng = random.Random(42)
+    h1_fols = []
+    for loc, etoks in locus_map.items():
+        grp = classify_hand_and_domain(loc)
+        if grp.startswith('Hand 1') and etoks:
+            fid = loc.split('.')[0]
+            h1_fols.append((fid, grp, len(etoks), sum(1 for w in etoks if 'ee' in w), sum(1 for w in etoks if w.endswith(('edy','eedy')))))
+    by_f = {}
+    for fid, grp, n_t, n_e, n_d in h1_fols:
+        r = by_f.setdefault(fid, [grp, 0, 0, 0])
+        r[1] += n_t; r[2] += n_e; r[3] += n_d
+    flist = list(by_f.values())
+    na = sum(1 for x in flist if 'Herbal A' in x[0])
+    obs_ee = (sum(x[2] for x in flist if 'Pharma' in x[0])/max(sum(x[1] for x in flist if 'Pharma' in x[0]),1) - sum(x[2] for x in flist if 'Herbal A' in x[0])/max(sum(x[1] for x in flist if 'Herbal A' in x[0]),1))*100.0
+    nulls = []
+    for _ in range(2000):
+        sh = list(flist); rng.shuffle(sh); pa, pb = sh[:na], sh[na:]
+        nulls.append((sum(x[2] for x in pb)/max(sum(x[1] for x in pb),1) - sum(x[2] for x in pa)/max(sum(x[1] for x in pa),1))*100.0)
+    mu = sum(nulls)/len(nulls); sd = math.sqrt(sum((v-mu)**2 for v in nulls)/len(nulls))
+    z_h1 = (obs_ee - mu)/max(sd, 1e-9)
+    p_h1 = sum(1 for v in nulls if v >= obs_ee)/len(nulls)
+
     # Встраиваем таблицу контроля 5 писцов Дэвис в монографию и генерируем HTML для PDF-экспорта
     if mono_path.exists():
         m_txt = mono_path.read_text(encoding='utf-8')
@@ -279,6 +303,7 @@ def main():
         out.append(f'  {grp:40s} | {n:6,d} |   {ee_p:5.2f}%  |   {edy_p:5.2f}%  |  {crude_k:6.2f}  |   {heat_k:6.2f}')
     out.extend([
         '=' * 94,
+        f'  Hand 1 (-ee-) 2000x Folio Permutation Shift : +{obs_ee:.2f}% | Z = +{z_h1:.2f} (perm p = {p_h1:.4f})',
         '  Generated Print-Ready Academic HTML : VOYNICH_ACADEMIC_MONOGRAPH_v4.html (Ctrl+P -> Save as PDF)'
     ])
 

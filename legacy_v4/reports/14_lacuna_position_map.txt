@@ -1,0 +1,32 @@
+14 — LACUNA POSITION MAP
+corpus tokens: 44300
+
+LACUNAE:
+  f12r-f12v: folios 12-12
+  f59r-f64v: folios 59-64
+  f74r-f74v: folios 74-74
+  f91-f98: folios 91-98
+  f109r-f110v: folios 109-110
+
+TARGET POSITIONS:
+
+ycphko (1):
+  f52 -> before f59r-f64v (dist=7)
+
+pofochey (1):
+  f20 -> after f12r-f12v (dist=8)
+
+tdokchcfhy (1):
+  f52 -> before f59r-f64v (dist=7)
+
+peshy (1):
+  f26 -> after f12r-f12v (dist=14)
+
+toeoky (1):
+  f9 -> before f12r-f12v (dist=3)
+
+oaorar (1):
+  f16 -> after f12r-f12v (dist=4)
+
+opailo (1):
+  f114 -> after f109r-f110v (dist=4)

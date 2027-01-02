@@ -15,9 +15,9 @@ from pathlib import Path
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
-BASE    = Path(r'C:\Users\Andrey\Downloads\voynich-structural-model')
+BASE    = Path(r'./../voynich-structural-model')
 V174    = BASE / 'VOYNICH_FIVE_COLUMN_MASTER_v174.txt'
-BOOKS   = Path(r'C:\Users\Andrey\Downloads\voynich\book')
+BOOKS   = Path(r'./../voynich\book')
 REPORTS = BASE / 'reports'
 OUT     = REPORTS / '13_ed1_books_null_baseline.txt'
 LOCUS_RE = re.compile(r'^f\d+[rv]\d*\.\d+')

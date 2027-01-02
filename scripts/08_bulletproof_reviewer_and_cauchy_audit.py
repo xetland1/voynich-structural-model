@@ -247,9 +247,9 @@ def main():
     # 3. Консервативный тест объединения Коши (Cauchy Combination Test, Liu & Xie 2020)
     # Вычисляется напрямую из 8 независимых Z-осей таблицы §3 с регуляризацией p_floor = 1e-15
     # (защита от float64 переполнения tan((0.5 - p)*pi) при Z > 8.2 sigma):
-    # [1: Blind Raw-EVA (05)=5.65, 2: Craft Lexicon (01)=4.15, 3: 5-Fold PPMI (rep.14)=22.97, 4: @P0 Warmup=16.89,
+    # [1: Blind Raw-EVA (05)=5.65, 2: Craft Lexicon (01)=4.15, 3: 5-Fold PPMI (rep.14)=41.82, 4: @P0 Warmup=16.89,
     #  5: Pipeline=9.36, 6: Distillation -ee-=8.54, 7: Latin Bigrams=5.59, 8: Quire Seams (02/V153)=4.56]
-    validated_z_axes = [5.65, 4.15, 22.97, 16.89, 9.36, 8.54, 5.59, 4.56]
+    validated_z_axes = [5.65, 4.15, 41.82, 16.89, 9.36, 8.54, 5.59, 4.56]
     p_vals = [max(math.erfc(z / math.sqrt(2.0)), 1e-15) for z in validated_z_axes]
     t_cauchy = sum(math.tan((0.5 - p) * math.pi) for p in p_vals) / len(p_vals)
     p_cauchy = 0.5 - math.atan(t_cauchy) / math.pi

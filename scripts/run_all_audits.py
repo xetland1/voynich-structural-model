@@ -2,10 +2,10 @@
 # Copyright (c) 2026 Andrey Balashov (@xetland1)
 # Code licensed under MIT; text, translations, and datasets licensed under CC BY 4.0.
 r"""
-run_all_audits.py (Release v4.1) — One-Command Verification Suite for Reviewers
+run_all_audits.py (Release v4.3) — One-Command Verification Suite for Reviewers
 
 Sequentially executes the full reproducible audit pipeline (`01`, `02`, `05`–`08`, `10`–`14`)
-and verifies that all key reports and v4.1 artifacts are intact.
+and verifies that all key reports and v4.3 artifacts are intact.
 
 Usage:
   python scripts/run_all_audits.py [optional/path/to/ZL_ivtff_2b.txt]
@@ -33,6 +33,11 @@ AUDIT_PIPELINE = [
     ('12_last_resort_audit.py', 'ZL Flags, Book ED=1 Hits, 3-Grams, Endings & Substring Audit'),
     ('13_ed1_books_null_baseline.py', 'ED=1-to-Books Null Distribution Baseline (mean 1.64, median 0, p90=6)'),
     ('14_lacuna_position_map.py', 'Before/After Quire Lacuna Position Map (2/3 before, n=3 not sig)'),
+    ('15_distributional_svd_and_cv_audit.py', '5-Fold Folio-Disjoint PPMI Cross-Validation (Z_blind = +41.33 / Z_semi = +21.74)'),
+    ('16_markov_and_scribal_invariants_audit.py', '2nd-Order Markov Pseudo-Voynich Benchmark (+1.14% vs -0.52%, 2.04x)'),
+    ('17_v43_confidence_pyramid_audit.py', 'Release v4.3 Four-Tier Confidence Pyramid and 9 Tier-4 Isolates Audit (99.98%)'),
+    ('18_algorithmic_zl_parser_audit.py', 'Zero-Hardcode Algorithmic Parser from Raw ZL + 186 Books (89.00%, Z = +100.17)'),
+    ('19_end_to_end_zl_reconstructor.py', 'Full End-to-End Zero-Hardcode Corpus Synthesizer (3,885 lines / 33,778 tokens)'),
 ]
 
 ZL_AWARE_SCRIPTS = {
@@ -45,6 +50,10 @@ ZL_AWARE_SCRIPTS = {
     '12_last_resort_audit.py',
     '13_ed1_books_null_baseline.py',
     '14_lacuna_position_map.py',
+    '15_distributional_svd_and_cv_audit.py',
+    '16_markov_and_scribal_invariants_audit.py',
+    '18_algorithmic_zl_parser_audit.py',
+    '19_end_to_end_zl_reconstructor.py',
 }
 
 def main():
@@ -53,7 +62,7 @@ def main():
     extra_args = sys.argv[1:]
 
     print('=' * 94)
-    print('  VOYNICH STRUCTURAL MODEL (RELEASE v4.1) — FULL REPRODUCIBILITY AUDIT SUITE (01–14)')
+    print('  VOYNICH STRUCTURAL MODEL (RELEASE v4.3) — FULL REPRODUCIBILITY AUDIT SUITE (01–19)')
     print('=' * 94)
 
     t0 = time.time()

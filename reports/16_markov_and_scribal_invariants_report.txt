@@ -1,0 +1,9 @@
+==============================================================================================
+  16 — MARKOV PSEUDO-VOYNICH, MORPHOSYNTACTIC MI AND CONFIDENCE CALIBRATION
+==============================================================================================
+  1. Single-gallows law (<=1 ktpf/word, N=3241 lines) : Real = 98.94% vs Markov = 96.17%
+  2. Directed recipe line-flow (qo- -> -am/-ol/-or)    : Real = +1.14% vs Markov = -0.52%
+  3. Adjacent lexical reduplication (chol chol)        : Real = 0.94% vs Markov = 0.46% (2.04x)
+  4. Prefix-Suffix Mutual Information (N=31295 words)  : Real = 0.4026 bits vs Shuffled = 0.1196 bits (Z = +125.18)
+  5. Continuous Token Confidence Calibration (N=38282) : mean = 0.802 | high-conf (>=0.75) = 62.51%
+==============================================================================================

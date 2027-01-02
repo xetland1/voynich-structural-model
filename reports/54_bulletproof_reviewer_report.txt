@@ -9,6 +9,6 @@
      * Raw-ZL >=4-Consonant Stems (N=364) : 37.09% attested vs 21.30% shuffled null -> Lift = 1.74x | Z = +7.36
 
   3. DEPENDENCE-PROOF CAUCHY COMBINATION TEST (LIU & XIE 2020):
-     * Conservative Cauchy Combined Z-score : Z_Cauchy = +7.86 sigma (p = 2.00e-15)
+     * Dependence-Proof Cauchy Z (8 validated axes) : Z_Cauchy = +7.86 sigma (p = 2.00e-15)
      * Monograph & HTML Preprint Updated    : VOYNICH_ACADEMIC_MONOGRAPH_v4.md & VOYNICH_ACADEMIC_MONOGRAPH_v4.html
 ==============================================================================================

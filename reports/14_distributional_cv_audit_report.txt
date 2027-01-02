@@ -3,7 +3,8 @@
 ==============================================================================================
   1. STRICT 5-FOLD FOLIO-DISJOINT CROSS-VALIDATION (OUT-OF-SAMPLE GENERALIZATION):
      * Evaluated held-out tokens : 15126
-     * PPMI Context Accuracy     : 27.03% vs 19.62% random baseline (Lift = 1.38x | Z = +22.97)
+     * Blind EVA-Only Accuracy   : 33.40% vs 19.97% random baseline (Lift = 1.67x | Z_blind = +41.33)
+     * Semi-Supervised Accuracy  : 27.03% vs 19.97% random baseline (Lift = 1.35x | Z_semi  = +21.74)
 
   2. RESOLUTION OF REMAINING NON-DIRECT TOKENS (⟦...⟧):
      * Direct / Shift Anchors    : 23788 (62.87%)

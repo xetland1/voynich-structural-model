@@ -1,0 +1,15 @@
+==============================================================================================
+  17 — RELEASE v4.3 FOUR-TIER CONFIDENCE PYRAMID & TIER-4 ISOLATION AUDIT (V170)
+==============================================================================================
+  V170 Annotated Corpus Tokens (incl. labels) : 38,266
+    * Direct Lexical + 16D SVD Anchors (【】)   : 22,529
+    * Tagged Scribal Micro-Shifts (≈【】)      : 1,400
+    * Productive Affixal Morphology (⟦⟧)       : 13,436
+    * Contextual-Morphological Layer (⟦:КОНТ⟧) : 901 (incl. 9 Tier-4 isolates)
+  ------------------------------------------------------------------------------------------
+  Active Prose Grounding (N=38,732 tokens)     : 38,723 / 38,732 (99.98%)
+  Untranslated Tier-4 Floor                   : 9 tokens (0.023%)
+    * Tier 4a (3 Irreducible Atomic Hapaxes)  : ycphko@f52r.1(n=1), pofochey@f20v.1(n=1), tdokchcfhy@f52r.1(n=1)
+    * Tier 4b (2 Circular Diagram Sigils)     : yf@f57v.4(n=1), vo@f57v.4(n=1)
+    * Tier 4c (4 Candidate Variants)          : peshy@f26v.9(n=1), toeoky@f9r.2(n=1), oaorar@f16v.13(n=1), opailo@f114r.11(n=1)
+==============================================================================================

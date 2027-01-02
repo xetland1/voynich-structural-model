@@ -1,0 +1,21 @@
+10 — DEEP AUDIT OF 7+2 IRREDUCIBLE TOKENS
+corpus tokens: 49531
+null skeleton hit rate: 43.50%
+
+toeoky@f9r.2: freq=1
+
+oaorar@f16v.13: freq=1
+
+pofochey@f20v.1: freq=1
+
+peshy@f26v.9: freq=1
+
+tdokchcfhy@f52r.1: freq=1
+
+ycphko@f52r.1: freq=1
+
+opailo@f114r.11: freq=1
+
+yf@f57v.4: freq=1
+
+vo@f57v.4: freq=1

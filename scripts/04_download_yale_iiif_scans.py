@@ -10,7 +10,7 @@ Part of Voynich Structural-Functional Model v3.0 (Uncorrected Scribal Error Key 
 V168_download_voynich_scans.py
 
 Скачивает цельные сканы всех сохранившихся страниц Манускрипта Войнича
-(Beinecke MS 408) в локальную папку C:\Users\Andrey\Downloads\voynich\scans\
+(Beinecke MS 408) в локальную папку ./../voynich\scans\
 из официального IIIF-манифеста Йельской библиотеки (collections.library.yale.edu/manifests/2002046)
 и собирает автономную книгу VOYNICH_ILLUSTRATED_BOOK_v168.html.
 

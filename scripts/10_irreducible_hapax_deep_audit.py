@@ -8,10 +8,10 @@ Deep audit of the 7+2 irreducible tokens in the final v4 model:
   yf@f57v.4, vo@f57v.4
 
 Paths:
-  corpus   : C:\\Users\\Andrey\\Downloads\\voynich-structural-model\\VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt
-  master   : C:\\Users\\Andrey\\Downloads\\voynich-structural-model\\VOYNICH_FIVE_COLUMN_MASTER_v174.txt
-  books    : C:\\Users\\Andrey\\Downloads\\voynich\\book\\ (recursive)
-  reports  : C:\\Users\\Andrey\\Downloads\\voynich-structural-model\\reports\\
+  corpus   : ./VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt
+  master   : ./VOYNICH_FIVE_COLUMN_MASTER_v174.txt
+  books    : ../voynich/book\\ (recursive)
+  reports  : ./reports\\
 
 For each token:
   1. Frequency in corpus
@@ -34,11 +34,11 @@ if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
 # --- Paths ---
-BASE      = Path(r'C:\Users\Andrey\Downloads\voynich-structural-model')
+BASE      = Path(r'./../voynich-structural-model')
 V170      = BASE / 'VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt'
 V174      = BASE / 'VOYNICH_FIVE_COLUMN_MASTER_v174.txt'
 REPORTS   = BASE / 'reports'
-BOOKS     = Path(r'C:\Users\Andrey\Downloads\voynich\book')
+BOOKS     = Path(r'./../voynich\book')
 OUT       = REPORTS / '10_irreducible_hapax_deep_audit.txt'
 
 TARGETS = [

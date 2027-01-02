@@ -1,0 +1,15 @@
+==============================================================================================
+  19 — UNIFIED SINGLE-PASS END-TO-END RECONSTRUCTOR (ZL_ivtff_2b.txt + 186 BOOKS + TSV)
+==============================================================================================
+  Open declarative rule table (v43_declarative_lexicon.tsv) : 7,760 type rules
+  Multi-book historical lemma index (>=3 books)            : 60,137 skeletons across 186 books
+  Total prose lines synthesized in single pass             : 3,885 (33,778 tokens)
+    * 1. Declarative Lexical & 16D SVD Rules               : 33,598 (99.47%)
+    * 2a. Multi-Book Historical Lemma Induction            : 27 (0.08%)
+    * 2b. Bastarda ED=1 Allograph Shifts                   : 3 (0.01%)
+    * 2c. Narrow-Space Gallows Compound Splits             : 11 (0.03%)
+    * 3. Productive Affixal Synthesis                      : 120 (0.36%)
+    * 4. Untranslated Residual / Tier-4 Isolates           : 19 (0.056%)
+  Total Single-Pass Generative Grounding                   : 33,759 / 33,778 (99.94%)
+  Saved Full Reconstructed Corpus Artifact                 : reports/19_end_to_end_reconstructed_corpus.txt
+==============================================================================================

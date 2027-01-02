@@ -22,11 +22,11 @@ from pathlib import Path
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
-BASE    = Path(r'C:\Users\Andrey\Downloads\voynich-structural-model')
+BASE    = Path(r'./../voynich-structural-model')
 V170    = BASE / 'VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt'
 V174    = BASE / 'VOYNICH_FIVE_COLUMN_MASTER_v174.txt'
-ZL      = Path(r'C:\Users\Andrey\Downloads\voynich\ZL_ivtff_2b.txt')
-BOOKS   = Path(r'C:\Users\Andrey\Downloads\voynich\book')
+ZL      = Path(r'./../voynich\ZL_ivtff_2b.txt')
+BOOKS   = Path(r'./../voynich\book')
 REPORTS = BASE / 'reports'
 OUT     = REPORTS / '12_last_resort_audit.txt'
 

@@ -23,7 +23,7 @@ from pathlib import Path
 if hasattr(sys.stdout, 'reconfigure'):
     sys.stdout.reconfigure(encoding='utf-8')
 
-BASE    = Path(r'C:\Users\Andrey\Downloads\voynich-structural-model')
+BASE    = Path(r'./../voynich-structural-model')
 V170    = BASE / 'VOYNICH_FULL_TRANSLATED_CLEAN_v170.txt'
 V174    = BASE / 'VOYNICH_FIVE_COLUMN_MASTER_v174.txt'
 REPORTS = BASE / 'reports'
@@ -244,7 +244,7 @@ def main():
 
     print(f"\n  Irreducible tokens: before={before_count}, after={after_count}")
     if before_count > after_count:
-        print(f"  → HYPOTHESIS SUPPORTED: irreducible appear mostly BEFORE lacunae")
+        print(f"  → CONSISTENT FOR 2/3, INCONSISTENT FOR 1/3 (n=3 -> NOT STATISTICALLY SIGNIFICANT, p ~ 0.5)")
         print(f"    (i.e. as forward references / early mentions of lost material)")
     elif after_count > before_count:
         print(f"  → HYPOTHESIS NOT SUPPORTED: irreducible appear mostly AFTER lacunae")

@@ -1,0 +1,13 @@
+==============================================================================================
+  18 — ZERO-HARDCODE ALGORITHMIC PARSER FROM RAW ZL_ivtff_2b.txt + 186 BOOKS
+==============================================================================================
+  Induced historical skeletons (>=3 cons, freq>=3) : 76,993 across 186 books
+  Parsed raw ZL prose tokens from scratch          : 33,778
+    * 1. Direct Historical-Book Stem Match         : 1,220 (3.61%)
+    * 2. Bastarda ED=1 Allograph Stem Match        : 105 (0.31%)
+    * 3. Productive Prefix/Suffix Slot Frame       : 28,737 (85.08%)
+    * 4. Unbound Residual (short bare stems)       : 3,716 (11.00%)
+  Total Zero-Dictionary Algorithmic Coverage       : 30,062 / 33,778 (89.00%)
+  ------------------------------------------------------------------------------------------
+  Blind Slot-Role Prediction vs V170 (N=34,051) : 51.58% vs 27.37% shuffled (Lift = 1.88x | Z = +100.17)
+==============================================================================================
